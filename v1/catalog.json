@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 9,
-  "generated": 1795886384,
-  "expires": 1798478384,
+  "sequence": 10,
+  "generated": 1795903563,
+  "expires": 1798495563,
   "plugins": [
     {
       "id": "plugin.dashledge.download-clients",
@@ -152,6 +152,97 @@
           ],
           "notes": "First release: SABnzbd, NZBGet and qBittorrent in one placement, with pause and resume per client and per download.",
           "published": 1795857365
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.frigate",
+      "publisher": "dgruhin-hrizn",
+      "title": "Frigate",
+      "summary": "Live video from your Frigate cameras: one full size or several in a grid, with detections. Optionally on an old CRT security monitor.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/frigate",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.frigate/1.0.0.svg",
+        "sha256": "bde5a66127a0f11546066efd2fdf64ce19112b1c9104fecf2d6632b246c11a86"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.frigate/1.0.0.zip",
+          "sha256": "b6b7ec1282a67c4143e12b3ec2e1a40d9aee52a800b686463bcebe8e73477de6",
+          "size": 35862,
+          "minAppVersion": "0.11.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "open: none"
+            },
+            {
+              "kind": "auth",
+              "value": "signin: {\"login\":{\"body\":\"json\",\"fields\":{\"password\":\"{key}\",\"user\":\"{user}\"},\"path\":\"api/login\",\"session\":\"cookie\"}}"
+            },
+            {
+              "kind": "command",
+              "value": "focus"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "open"
+            },
+            {
+              "kind": "connectionType",
+              "value": "signin"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/*/latest.jpg"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "live live/mse/api/ws?src={stream}"
+            }
+          ],
+          "notes": "First release: live video and snapshots for one camera or several, detections, and the CRT security monitor look.",
+          "published": 1795903563
         }
       ]
     },
