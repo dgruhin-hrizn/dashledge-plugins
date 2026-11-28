@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.frigate",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "frigate-v1.0.0",
+    "asset": "frigate-1.0.0.zip"
+  },
+  "sha256": "b6b7ec1282a67c4143e12b3ec2e1a40d9aee52a800b686463bcebe8e73477de6",
+  "summary": "Live video from your Frigate cameras: one camera full size, or several in a grid, with what each one detected. Optionally on an old CRT security monitor.",
+  "notes": "First release: live video and snapshots for one camera or several, detections, and the CRT security monitor look."
+}
