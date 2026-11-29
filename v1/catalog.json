@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 13,
-  "generated": 1795922228,
-  "expires": 1798514228,
+  "sequence": 14,
+  "generated": 1795922919,
+  "expires": 1798514919,
   "plugins": [
     {
       "id": "plugin.dashledge.dispatcharr",
@@ -539,10 +539,86 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/frigate",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.frigate/1.0.0.svg",
+        "path": "icons/plugin.dashledge.frigate/1.0.1.svg",
         "sha256": "bde5a66127a0f11546066efd2fdf64ce19112b1c9104fecf2d6632b246c11a86"
       },
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.frigate/1.0.1.zip",
+          "sha256": "0036fd4e0ed4197c2bfa5879374b1c80cf2645bccfd3e00f61fdd9dd89ed0589",
+          "size": 36577,
+          "minAppVersion": "0.11.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "open: none"
+            },
+            {
+              "kind": "auth",
+              "value": "signin: {\"login\":{\"body\":\"json\",\"fields\":{\"password\":\"{key}\",\"user\":\"{user}\"},\"path\":\"api/login\",\"session\":\"cookie\"}}"
+            },
+            {
+              "kind": "command",
+              "value": "focus"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "open"
+            },
+            {
+              "kind": "connectionType",
+              "value": "signin"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/*/latest.jpg"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "live live/mse/api/ws?src={stream}"
+            }
+          ],
+          "notes": "In the standard look, live video is the camera's `<video>` itself, composited by macOS at the camera's own frame rate, so it plays smoothly on the Edge. It was drawn onto a canvas, which WebKit updates unevenly in a widget's frame; the video had shown black because the view cloned it from a template, which leaves a WebKit `<video>` without its video layer. The blurred backdrop, the frame held while video reconnects, and the monitor looks are unchanged.",
+          "published": 1795922919
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.frigate/1.0.0.zip",
