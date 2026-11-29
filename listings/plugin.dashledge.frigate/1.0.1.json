@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.frigate",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "frigate-v1.0.1",
+    "asset": "frigate-1.0.1.zip"
+  },
+  "sha256": "0036fd4e0ed4197c2bfa5879374b1c80cf2645bccfd3e00f61fdd9dd89ed0589",
+  "summary": "Live video from your Frigate cameras: one full size or several in a grid, with detections. Optionally on an old CRT security monitor.",
+  "notes": "In the standard look, live video is the camera's `<video>` itself, composited by macOS at the camera's own frame rate, so it plays smoothly on the Edge. It was drawn onto a canvas, which WebKit updates unevenly in a widget's frame; the video had shown black because the view cloned it from a template, which leaves a WebKit `<video>` without its video layer. The blurred backdrop, the frame held while video reconnects, and the monitor looks are unchanged."
+}
