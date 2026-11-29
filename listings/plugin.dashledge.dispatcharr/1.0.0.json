@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.dispatcharr",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "dispatcharr-v1.0.0",
+    "asset": "dispatcharr-1.0.0.zip"
+  },
+  "sha256": "5a3ea7d9ba53ab2634357d558d372cd69921bc3bd55f54b9262e0636a20f4f11",
+  "summary": "Live TV from your Dispatcharr: one channel or two side by side, the channel guide, who's watching what, and controls to manage streams.",
+  "notes": "First release: live TV, two channels side by side, the channel guide with recording, what's streaming now, a streaming stats dashboard, and playlist and guide refreshes."
+}
