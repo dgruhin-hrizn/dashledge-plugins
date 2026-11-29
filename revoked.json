@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "plugin.dgruhin-hrizn.crowdsec",
+    "version": "1.0.0",
+    "reason": "CrowdSec moved to Dashledge's own plugin. Install CrowdSec by Dashledge from the Marketplace."
+  },
+  {
+    "id": "plugin.dgruhin-hrizn.crowdsec",
+    "version": "1.2.0",
+    "reason": "CrowdSec moved to Dashledge's own plugin. Install CrowdSec by Dashledge from the Marketplace."
+  },
+  {
+    "id": "plugin.dgruhin-hrizn.crowdsec",
+    "version": "1.2.1",
+    "reason": "CrowdSec moved to Dashledge's own plugin. Install CrowdSec by Dashledge from the Marketplace."
+  },
+  {
+    "id": "plugin.dgruhin-hrizn.crowdsec",
+    "version": "1.2.2",
+    "reason": "CrowdSec moved to Dashledge's own plugin. Install CrowdSec by Dashledge from the Marketplace."
+  },
+  {
+    "id": "plugin.dgruhin-hrizn.crowdsec",
+    "version": "1.3.0",
+    "reason": "CrowdSec moved to Dashledge's own plugin. Install CrowdSec by Dashledge from the Marketplace."
+  },
+  {
+    "id": "plugin.dgruhin-hrizn.scorebug",
+    "version": "1.0.2",
+    "reason": "Scorebug moved to Dashledge's own plugin. Install Scorebug by Dashledge from the Marketplace."
+  }
+]

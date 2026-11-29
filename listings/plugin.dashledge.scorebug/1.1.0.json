@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.scorebug",
+  "version": "1.1.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "scorebug-v1.1.0",
+    "asset": "scorebug-1.1.0.zip"
+  },
+  "sha256": "6fece25147384810dc6d46df46919bb76652bfb62937d10292e1972d077f65b8",
+  "summary": "Live NFL, NBA, NHL, MLB and college scores from ESPN: a broadcast-style ticker, the closest games, and game detail with highlights.",
+  "screenshots": [
+    "ticker.jpg",
+    "detail.jpg",
+    "tile.png"
+  ],
+  "notes": "Scorebug is now a Dashledge plugin, `plugin.dashledge.scorebug`, built in Dashledge's official plugins."
+}
