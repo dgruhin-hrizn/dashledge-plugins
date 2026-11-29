@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 12,
-  "generated": 1795920145,
-  "expires": 1798512145,
+  "sequence": 13,
+  "generated": 1795922228,
+  "expires": 1798514228,
   "plugins": [
     {
       "id": "plugin.dashledge.dispatcharr",
@@ -13,10 +13,130 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/dispatcharr",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.dispatcharr/1.0.1.svg",
+        "path": "icons/plugin.dashledge.dispatcharr/1.0.2.svg",
         "sha256": "9204aeb401fadcae974677dad189870a931f575c0f1d9410be23b04ee432ca92"
       },
       "versions": [
+        {
+          "version": "1.0.2",
+          "path": "packages/plugin.dashledge.dispatcharr/1.0.2.zip",
+          "sha256": "2fd4496f45935c5541260914f270d606d39c4bed01d0997bddd1aef872dc14b0",
+          "size": 86454,
+          "minAppVersion": "0.12.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-API-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "cancelRecording"
+            },
+            {
+              "kind": "command",
+              "value": "catalog"
+            },
+            {
+              "kind": "command",
+              "value": "details"
+            },
+            {
+              "kind": "command",
+              "value": "guide"
+            },
+            {
+              "kind": "command",
+              "value": "nextStream"
+            },
+            {
+              "kind": "command",
+              "value": "record"
+            },
+            {
+              "kind": "command",
+              "value": "refreshGuide"
+            },
+            {
+              "kind": "command",
+              "value": "refreshPlaylists"
+            },
+            {
+              "kind": "command",
+              "value": "remember"
+            },
+            {
+              "kind": "command",
+              "value": "stopChannel"
+            },
+            {
+              "kind": "command",
+              "value": "stopClient"
+            },
+            {
+              "kind": "command",
+              "value": "stopRecording"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://logos.json.schedulesdirect.org"
+            },
+            {
+              "kind": "image",
+              "value": "api/channels/logos/*/cache"
+            },
+            {
+              "kind": "image",
+              "value": "api/epg/programs/*/poster"
+            },
+            {
+              "kind": "image",
+              "value": "https://logos.json.schedulesdirect.org/stationLogos/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "tv proxy/ts/stream/{channel}?output_format={format}&skip_redirect=true (http)"
+            },
+            {
+              "kind": "stream",
+              "value": "tv-profile proxy/ts/stream/{channel}?output_format={format}&output_profile={profile}&skip_redirect=true (http)"
+            }
+          ],
+          "notes": "The picture is the video itself, composited by macOS at the channel's own frame rate, so it plays as smoothly on the Edge as on any display. It was drawn onto a canvas, which WebKit updated unevenly in a widget's frame; the video had shown black because the view cloned it from a template, which leaves a WebKit `<video>` without its video layer.",
+          "published": 1795922228
+        },
         {
           "version": "1.0.1",
           "path": "packages/plugin.dashledge.dispatcharr/1.0.1.zip",
