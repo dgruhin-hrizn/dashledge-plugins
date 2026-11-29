@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 16,
-  "generated": 1795924669,
-  "expires": 1798516669,
+  "sequence": 17,
+  "generated": 1795925879,
+  "expires": 1798517879,
   "plugins": [
     {
       "id": "plugin.dashledge.dispatcharr",
@@ -1230,10 +1230,62 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-crowdsec",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dgruhin-hrizn.crowdsec/1.0.0.svg",
+        "path": "icons/plugin.dgruhin-hrizn.crowdsec/1.2.0.svg",
         "sha256": "ffce729aab83abf484af5ac8e3580903c799c7c86d13fac80941d4b3b6d9ebb5"
       },
       "versions": [
+        {
+          "version": "1.2.0",
+          "path": "packages/plugin.dgruhin-hrizn.crowdsec/1.2.0.zip",
+          "sha256": "70f9ea729698f91dc9b83b4ce6aa836ef470b5753b09e4137814aacc70756197",
+          "size": 340142,
+          "minAppVersion": "0.12.2",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"login\":{\"body\":\"json\",\"fields\":{\"machine_id\":\"{user}\",\"password\":\"{key}\"},\"path\":\"v1/watchers/login\",\"session\":{\"format\":\"Bearer {token}\",\"header\":\"Authorization\",\"token\":\"/token\"}}}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "set-home"
+            },
+            {
+              "kind": "command",
+              "value": "unban"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "speech"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Place your server by typing its city or a US ZIP code on the widget, instead of coordinates in settings. It starts from this Mac's time zone. The war board's map now takes the full height. New grants since 1.0.0: keyboard, for the search, and the set-home command, which keeps the place in the widget's own storage.",
+          "published": 1795925879
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dgruhin-hrizn.crowdsec/1.0.0.zip",
