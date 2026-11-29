@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dgruhin-hrizn.crowdsec",
+  "version": "1.2.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-crowdsec",
+    "tag": "v1.2.0",
+    "asset": "crowdsec-1.2.0.zip"
+  },
+  "sha256": "70f9ea729698f91dc9b83b4ce6aa836ef470b5753b09e4137814aacc70756197",
+  "summary": "Live CrowdSec attacks: a glowing threat map, a missile-warning board with a DEFCON level, and an intel view with Unban.",
+  "notes": "Place your server by typing its city or a US ZIP code on the widget, instead of coordinates in settings. It starts from this Mac's time zone. The war board's map now takes the full height. New grants since 1.0.0: keyboard, for the search, and the set-home command, which keeps the place in the widget's own storage."
+}
