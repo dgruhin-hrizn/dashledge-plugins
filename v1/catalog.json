@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 15,
-  "generated": 1795924313,
-  "expires": 1798516313,
+  "sequence": 16,
+  "generated": 1795924669,
+  "expires": 1798516669,
   "plugins": [
     {
       "id": "plugin.dashledge.dispatcharr",
@@ -1218,6 +1218,65 @@
           ],
           "notes": "First Marketplace release of the example widget.",
           "published": 1795796446
+        }
+      ]
+    },
+    {
+      "id": "plugin.dgruhin-hrizn.crowdsec",
+      "publisher": "dgruhin-hrizn",
+      "title": "CrowdSec",
+      "summary": "Live CrowdSec attacks: a glowing threat map, a missile-warning board with a DEFCON level, and an intel view with Unban.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-crowdsec",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dgruhin-hrizn.crowdsec/1.0.0.svg",
+        "sha256": "ffce729aab83abf484af5ac8e3580903c799c7c86d13fac80941d4b3b6d9ebb5"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dgruhin-hrizn.crowdsec/1.0.0.zip",
+          "sha256": "9b76cc384944dd55b124f04d9ecbd64e612b062014ef9d64952c05356d261ee1",
+          "size": 93792,
+          "minAppVersion": "0.12.2",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"login\":{\"body\":\"json\",\"fields\":{\"machine_id\":\"{user}\",\"password\":\"{key}\"},\"path\":\"v1/watchers/login\",\"session\":{\"format\":\"Bearer {token}\",\"header\":\"Authorization\",\"token\":\"/token\"}}}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "unban"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "speech"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release: threat map, war board with DEFCON, and Intel with Unban. Needs Dashledge 0.12.2 or later, which sends the User-Agent CrowdSec's Local API requires to sign in.",
+          "published": 1795924669
         }
       ]
     }
