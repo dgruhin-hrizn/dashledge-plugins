@@ -1,9 +1,76 @@
 {
   "schema": 1,
-  "sequence": 22,
-  "generated": 1795971646,
-  "expires": 1798563646,
+  "sequence": 23,
+  "generated": 1795978369,
+  "expires": 1798570369,
   "plugins": [
+    {
+      "id": "plugin.dashledge.crowdsec",
+      "publisher": "dgruhin-hrizn",
+      "title": "CrowdSec",
+      "summary": "Live attacks on your servers from CrowdSec: a glowing threat map, a Cold War board with a DEFCON level, and top attackers and bans.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/crowdsec",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.crowdsec/1.4.0.svg",
+        "sha256": "ffce729aab83abf484af5ac8e3580903c799c7c86d13fac80941d4b3b6d9ebb5"
+      },
+      "versions": [
+        {
+          "version": "1.4.0",
+          "path": "packages/plugin.dashledge.crowdsec/1.4.0.zip",
+          "sha256": "a65d88eba4a321e43ad3af995e2b6dbb805236d440d009a4ab8f25c465015ed6",
+          "size": 343033,
+          "minAppVersion": "0.12.2",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"login\":{\"body\":\"json\",\"fields\":{\"machine_id\":\"{user}\",\"password\":\"{key}\"},\"path\":\"v1/watchers/login\",\"session\":{\"format\":\"Bearer {token}\",\"header\":\"Authorization\",\"token\":\"/token\"}}}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "set-home"
+            },
+            {
+              "kind": "command",
+              "value": "unban"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "speech"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "CrowdSec is now a Dashledge plugin, `plugin.dashledge.crowdsec`, built in Dashledge's official plugins.",
+          "published": 1795978369
+        }
+      ]
+    },
     {
       "id": "plugin.dashledge.dispatcharr",
       "publisher": "dgruhin-hrizn",
@@ -1049,6 +1116,123 @@
       ]
     },
     {
+      "id": "plugin.dashledge.scorebug",
+      "publisher": "dgruhin-hrizn",
+      "title": "Scorebug",
+      "summary": "Live NFL, NBA, NHL, MLB and college scores from ESPN: a broadcast-style ticker, the closest games, and game detail with highlights.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/scorebug",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.scorebug/1.1.0.svg",
+        "sha256": "1fd4cee2ab489ae44f72b2e8d4b088580999e0a536eaaf896eb585999ac72bfd"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.scorebug/1.1.0-1.jpg",
+          "sha256": "cbfc8756f690cf260c93f82b741c4eb6317c6400afb2f2b933c14b72861e676b"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.scorebug/1.1.0-2.jpg",
+          "sha256": "b5d6c99bf35dbf5d5b12639714fa3a281467ea58266bff6de9ab75cf4277e219"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.scorebug/1.1.0-3.png",
+          "sha256": "ede29851f5da3268625136aabe4a7a1e2d6c96ece3dbb9b4771278bedfbaf17a"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "path": "packages/plugin.dashledge.scorebug/1.1.0.zip",
+          "sha256": "6fece25147384810dc6d46df46919bb76652bfb62937d10292e1972d077f65b8",
+          "size": 106888,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://game-thumbs.swvn.io"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/guid/*/logos/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/headshots/*/players/full/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/*/*/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/*/*/scoreboard/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://game-thumbs.swvn.io/*/*/*/thumb.png"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Scorebug is now a Dashledge plugin, `plugin.dashledge.scorebug`, built in Dashledge's official plugins.",
+          "published": 1795978369
+        }
+      ]
+    },
+    {
       "id": "plugin.dashledge.sonarr",
       "publisher": "dgruhin-hrizn",
       "title": "Sonarr",
@@ -1770,5 +1954,36 @@
       ]
     }
   ],
-  "revoked": []
+  "revoked": [
+    {
+      "id": "plugin.dgruhin-hrizn.crowdsec",
+      "version": "1.0.0",
+      "reason": "CrowdSec moved to Dashledge's own plugin. Install CrowdSec by Dashledge from the Marketplace."
+    },
+    {
+      "id": "plugin.dgruhin-hrizn.crowdsec",
+      "version": "1.2.0",
+      "reason": "CrowdSec moved to Dashledge's own plugin. Install CrowdSec by Dashledge from the Marketplace."
+    },
+    {
+      "id": "plugin.dgruhin-hrizn.crowdsec",
+      "version": "1.2.1",
+      "reason": "CrowdSec moved to Dashledge's own plugin. Install CrowdSec by Dashledge from the Marketplace."
+    },
+    {
+      "id": "plugin.dgruhin-hrizn.crowdsec",
+      "version": "1.2.2",
+      "reason": "CrowdSec moved to Dashledge's own plugin. Install CrowdSec by Dashledge from the Marketplace."
+    },
+    {
+      "id": "plugin.dgruhin-hrizn.crowdsec",
+      "version": "1.3.0",
+      "reason": "CrowdSec moved to Dashledge's own plugin. Install CrowdSec by Dashledge from the Marketplace."
+    },
+    {
+      "id": "plugin.dgruhin-hrizn.scorebug",
+      "version": "1.0.2",
+      "reason": "Scorebug moved to Dashledge's own plugin. Install Scorebug by Dashledge from the Marketplace."
+    }
+  ]
 }
