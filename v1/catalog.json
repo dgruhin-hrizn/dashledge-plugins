@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 21,
-  "generated": 1795971191,
-  "expires": 1798563191,
+  "sequence": 22,
+  "generated": 1795971646,
+  "expires": 1798563646,
   "plugins": [
     {
       "id": "plugin.dashledge.dispatcharr",
@@ -388,10 +388,78 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/download-clients",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.download-clients/1.2.0.svg",
+        "path": "icons/plugin.dashledge.download-clients/1.2.1.svg",
         "sha256": "ee67baed28e636013336f055e54ee6e81dfa3e2f81481b206c08252a686e280c"
       },
       "versions": [
+        {
+          "version": "1.2.1",
+          "path": "packages/plugin.dashledge.download-clients/1.2.1.zip",
+          "sha256": "569cd12a6fb21c2671803f46600d3ca63ed8cbd67f8f9374bd1fdb7647ebb84f",
+          "size": 50251,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "nzbget: basic"
+            },
+            {
+              "kind": "auth",
+              "value": "qbittorrent: {\"login\":{\"body\":\"form\",\"fields\":{\"password\":\"{key}\",\"username\":\"{user}\"},\"path\":\"api/v2/auth/login\",\"session\":\"cookie\"}}"
+            },
+            {
+              "kind": "auth",
+              "value": "sabnzbd: {\"query\":\"apikey\"}"
+            },
+            {
+              "kind": "command",
+              "value": "pause"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "resume"
+            },
+            {
+              "kind": "connectionType",
+              "value": "nzbget"
+            },
+            {
+              "kind": "connectionType",
+              "value": "qbittorrent"
+            },
+            {
+              "kind": "connectionType",
+              "value": "sabnzbd"
+            },
+            {
+              "kind": "connections",
+              "value": "4"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Each client's own logo on its tile and behind its download cards, in place of the SAB, NZB and qB initials.",
+          "published": 1795971646
+        },
         {
           "version": "1.2.0",
           "path": "packages/plugin.dashledge.download-clients/1.2.0.zip",
@@ -782,10 +850,58 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/radarr",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.radarr/1.1.1.svg",
-        "sha256": "655648c78ee649802d8ea552499dbfc7fade106e5a712af5bc7221758a98e1be"
+        "path": "icons/plugin.dashledge.radarr/1.1.2.svg",
+        "sha256": "9173922a696f0a318f0b689a54da5f6023e570ecfdcbcc195abc8578f6d65824"
       },
       "versions": [
+        {
+          "version": "1.1.2",
+          "path": "packages/plugin.dashledge.radarr/1.1.2.zip",
+          "sha256": "513bdc3cda53677d406da1808660c57dc36a01c172c95256beaae706b24e7716",
+          "size": 39081,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "search"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/v3/mediacover/*/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Radarr's own logo, in the header and as the package icon, in place of a drawn film frame.",
+          "published": 1795971646
+        },
         {
           "version": "1.1.1",
           "path": "packages/plugin.dashledge.radarr/1.1.1.zip",
@@ -941,10 +1057,62 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/sonarr",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.sonarr/1.2.2.svg",
-        "sha256": "3fcec4648b8c9a0b0d4493c85cde5f83ec680343ca7f736a108abbebd627c9a2"
+        "path": "icons/plugin.dashledge.sonarr/1.2.3.svg",
+        "sha256": "ff6cbcf5a3ce1904a9815dedfc4ad6aedd19747913b2fd492f8341ed8cb58dae"
       },
       "versions": [
+        {
+          "version": "1.2.3",
+          "path": "packages/plugin.dashledge.sonarr/1.2.3.zip",
+          "sha256": "31f7046f77190c324fc76a9f8ec61d51c1a7881e3cd75c76a63e67556dac48fc",
+          "size": 40872,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "search"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/v3/mediacover/*/fanart*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "api/v3/mediacover/*/poster*.jpg"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Sonarr's own logo, in the header and as the package icon, in place of a drawn TV.",
+          "published": 1795971646
+        },
         {
           "version": "1.2.2",
           "path": "packages/plugin.dashledge.sonarr/1.2.2.zip",
