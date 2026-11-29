@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.dispatcharr",
+  "version": "1.0.2",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "dispatcharr-v1.0.2",
+    "asset": "dispatcharr-1.0.2.zip"
+  },
+  "sha256": "2fd4496f45935c5541260914f270d606d39c4bed01d0997bddd1aef872dc14b0",
+  "summary": "Live TV from your Dispatcharr: one channel or two side by side, the channel guide, who's watching what, and controls to manage streams.",
+  "notes": "The picture is the video itself, composited by macOS at the channel's own frame rate, so it plays as smoothly on the Edge as on any display. It was drawn onto a canvas, which WebKit updated unevenly in a widget's frame; the video had shown black because the view cloned it from a template, which leaves a WebKit `<video>` without its video layer."
+}
