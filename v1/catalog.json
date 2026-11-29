@@ -1,9 +1,144 @@
 {
   "schema": 1,
-  "sequence": 10,
-  "generated": 1795903563,
-  "expires": 1798495563,
+  "sequence": 11,
+  "generated": 1795918386,
+  "expires": 1798510386,
   "plugins": [
+    {
+      "id": "plugin.dashledge.dispatcharr",
+      "publisher": "dgruhin-hrizn",
+      "title": "Dispatcharr",
+      "summary": "Live TV from your Dispatcharr: one channel or two side by side, the channel guide, who's watching what, and controls to manage streams.",
+      "category": "Music & media",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/dispatcharr",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.dispatcharr/1.0.0.svg",
+        "sha256": "9204aeb401fadcae974677dad189870a931f575c0f1d9410be23b04ee432ca92"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.dispatcharr/1.0.0.zip",
+          "sha256": "5a3ea7d9ba53ab2634357d558d372cd69921bc3bd55f54b9262e0636a20f4f11",
+          "size": 85766,
+          "minAppVersion": "0.12.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-API-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "cancelRecording"
+            },
+            {
+              "kind": "command",
+              "value": "catalog"
+            },
+            {
+              "kind": "command",
+              "value": "details"
+            },
+            {
+              "kind": "command",
+              "value": "guide"
+            },
+            {
+              "kind": "command",
+              "value": "nextStream"
+            },
+            {
+              "kind": "command",
+              "value": "record"
+            },
+            {
+              "kind": "command",
+              "value": "refreshGuide"
+            },
+            {
+              "kind": "command",
+              "value": "refreshPlaylists"
+            },
+            {
+              "kind": "command",
+              "value": "remember"
+            },
+            {
+              "kind": "command",
+              "value": "stopChannel"
+            },
+            {
+              "kind": "command",
+              "value": "stopClient"
+            },
+            {
+              "kind": "command",
+              "value": "stopRecording"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://logos.json.schedulesdirect.org"
+            },
+            {
+              "kind": "image",
+              "value": "api/channels/logos/*/cache"
+            },
+            {
+              "kind": "image",
+              "value": "api/epg/programs/*/poster"
+            },
+            {
+              "kind": "image",
+              "value": "https://logos.json.schedulesdirect.org/stationLogos/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "tv proxy/ts/stream/{channel}?output_format={format}&skip_redirect=true (http)"
+            },
+            {
+              "kind": "stream",
+              "value": "tv-profile proxy/ts/stream/{channel}?output_format={format}&output_profile={profile}&skip_redirect=true (http)"
+            }
+          ],
+          "notes": "First release: live TV, two channels side by side, the channel guide with recording, what's streaming now, a streaming stats dashboard, and playlist and guide refreshes.",
+          "published": 1795918386
+        }
+      ]
+    },
     {
       "id": "plugin.dashledge.download-clients",
       "publisher": "dgruhin-hrizn",
