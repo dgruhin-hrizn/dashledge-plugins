@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 11,
-  "generated": 1795918386,
-  "expires": 1798510386,
+  "sequence": 12,
+  "generated": 1795920145,
+  "expires": 1798512145,
   "plugins": [
     {
       "id": "plugin.dashledge.dispatcharr",
@@ -13,10 +13,130 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/dispatcharr",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.dispatcharr/1.0.0.svg",
+        "path": "icons/plugin.dashledge.dispatcharr/1.0.1.svg",
         "sha256": "9204aeb401fadcae974677dad189870a931f575c0f1d9410be23b04ee432ca92"
       },
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.dispatcharr/1.0.1.zip",
+          "sha256": "ea1a99593a77c3d27f9f2a61d54cf6701b26acfeb6061097a5cb699a1e199f55",
+          "size": 86997,
+          "minAppVersion": "0.12.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-API-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "cancelRecording"
+            },
+            {
+              "kind": "command",
+              "value": "catalog"
+            },
+            {
+              "kind": "command",
+              "value": "details"
+            },
+            {
+              "kind": "command",
+              "value": "guide"
+            },
+            {
+              "kind": "command",
+              "value": "nextStream"
+            },
+            {
+              "kind": "command",
+              "value": "record"
+            },
+            {
+              "kind": "command",
+              "value": "refreshGuide"
+            },
+            {
+              "kind": "command",
+              "value": "refreshPlaylists"
+            },
+            {
+              "kind": "command",
+              "value": "remember"
+            },
+            {
+              "kind": "command",
+              "value": "stopChannel"
+            },
+            {
+              "kind": "command",
+              "value": "stopClient"
+            },
+            {
+              "kind": "command",
+              "value": "stopRecording"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://logos.json.schedulesdirect.org"
+            },
+            {
+              "kind": "image",
+              "value": "api/channels/logos/*/cache"
+            },
+            {
+              "kind": "image",
+              "value": "api/epg/programs/*/poster"
+            },
+            {
+              "kind": "image",
+              "value": "https://logos.json.schedulesdirect.org/stationLogos/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "tv proxy/ts/stream/{channel}?output_format={format}&skip_redirect=true (http)"
+            },
+            {
+              "kind": "stream",
+              "value": "tv-profile proxy/ts/stream/{channel}?output_format={format}&output_profile={profile}&skip_redirect=true (http)"
+            }
+          ],
+          "notes": "Smoother playback: the picture stays a fragment and a second behind live (about 3.5 s with Dispatcharr's usual 2.5 s fragments) and never jumps ahead, which had made it stall every few seconds. Frames are drawn once each, at no more than the video's own size. The guide follows a finger on the Edge again: it no longer smooth-scrolls, which made each touch move restart an animation. **✕** now stops a single picture too, closing only this widget's stream.",
+          "published": 1795920145
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.dispatcharr/1.0.0.zip",
