@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dgruhin-hrizn.crowdsec",
+  "version": "1.2.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-crowdsec",
+    "tag": "v1.2.1",
+    "asset": "crowdsec-1.2.1.zip"
+  },
+  "sha256": "b59b8f41b75ee43d61a34a19fb58d11918e6cc57847dc3a2f546eec0f1707b5e",
+  "summary": "Live CrowdSec attacks: a glowing threat map, a missile-warning board with a DEFCON level, and an intel view with Unban.",
+  "notes": "The war board no longer freezes now and then on the Edge. Its teletype types into one line instead of rebuilding every line each frame, and its glows are drawn once instead of every frame. No new grants."
+}
