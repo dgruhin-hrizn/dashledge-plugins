@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 18,
-  "generated": 1795967946,
-  "expires": 1798559946,
+  "sequence": 19,
+  "generated": 1795968997,
+  "expires": 1798560997,
   "plugins": [
     {
       "id": "plugin.dashledge.dispatcharr",
@@ -1230,10 +1230,62 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-crowdsec",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dgruhin-hrizn.crowdsec/1.2.0.svg",
+        "path": "icons/plugin.dgruhin-hrizn.crowdsec/1.2.1.svg",
         "sha256": "ffce729aab83abf484af5ac8e3580903c799c7c86d13fac80941d4b3b6d9ebb5"
       },
       "versions": [
+        {
+          "version": "1.2.1",
+          "path": "packages/plugin.dgruhin-hrizn.crowdsec/1.2.1.zip",
+          "sha256": "b59b8f41b75ee43d61a34a19fb58d11918e6cc57847dc3a2f546eec0f1707b5e",
+          "size": 340929,
+          "minAppVersion": "0.12.2",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"login\":{\"body\":\"json\",\"fields\":{\"machine_id\":\"{user}\",\"password\":\"{key}\"},\"path\":\"v1/watchers/login\",\"session\":{\"format\":\"Bearer {token}\",\"header\":\"Authorization\",\"token\":\"/token\"}}}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "set-home"
+            },
+            {
+              "kind": "command",
+              "value": "unban"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "speech"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The war board no longer freezes now and then on the Edge. Its teletype types into one line instead of rebuilding every line each frame, and its glows are drawn once instead of every frame. No new grants.",
+          "published": 1795968997
+        },
         {
           "version": "1.2.0",
           "path": "packages/plugin.dgruhin-hrizn.crowdsec/1.2.0.zip",
