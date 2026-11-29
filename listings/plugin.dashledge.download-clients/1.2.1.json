@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.download-clients",
+  "version": "1.2.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "download-clients-v1.2.1",
+    "asset": "download-clients-1.2.1.zip"
+  },
+  "sha256": "569cd12a6fb21c2671803f46600d3ca63ed8cbd67f8f9374bd1fdb7647ebb84f",
+  "summary": "SABnzbd, NZBGet and qBittorrent queues in one place: speed, what's left, and pause or resume.",
+  "notes": "Each client's own logo on its tile and behind its download cards, in place of the SAB, NZB and qB initials."
+}
