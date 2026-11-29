@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dgruhin-hrizn.crowdsec",
+  "version": "1.2.2",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-crowdsec",
+    "tag": "v1.2.2",
+    "asset": "crowdsec-1.2.2.zip"
+  },
+  "sha256": "eca2d1eba286169bcf61882731aa0931b084476145e179315bef087ac5adc174",
+  "summary": "Live CrowdSec attacks: a glowing threat map, a missile-warning board with a DEFCON level, and an intel view with Unban.",
+  "notes": "The war board runs at full speed on the Edge again; 1.2.1 had slowed it to about one frame a second. Its CRT scanlines and vignette are now drawn in the canvas instead of a CSS overlay that WebKit repainted every frame. No new grants."
+}
