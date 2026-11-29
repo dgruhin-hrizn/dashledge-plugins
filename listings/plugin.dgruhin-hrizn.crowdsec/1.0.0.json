@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dgruhin-hrizn.crowdsec",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-crowdsec",
+    "tag": "v1.0.0",
+    "asset": "crowdsec-1.0.0.zip"
+  },
+  "sha256": "9b76cc384944dd55b124f04d9ecbd64e612b062014ef9d64952c05356d261ee1",
+  "summary": "Live CrowdSec attacks: a glowing threat map, a missile-warning board with a DEFCON level, and an intel view with Unban.",
+  "notes": "First release: threat map, war board with DEFCON, and Intel with Unban. Needs Dashledge 0.12.2 or later, which sends the User-Agent CrowdSec's Local API requires to sign in."
+}
