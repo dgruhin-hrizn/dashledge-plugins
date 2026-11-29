@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 14,
-  "generated": 1795922919,
-  "expires": 1798514919,
+  "sequence": 15,
+  "generated": 1795924313,
+  "expires": 1798516313,
   "plugins": [
     {
       "id": "plugin.dashledge.dispatcharr",
@@ -539,10 +539,86 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/frigate",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.frigate/1.0.1.svg",
+        "path": "icons/plugin.dashledge.frigate/1.0.2.svg",
         "sha256": "bde5a66127a0f11546066efd2fdf64ce19112b1c9104fecf2d6632b246c11a86"
       },
       "versions": [
+        {
+          "version": "1.0.2",
+          "path": "packages/plugin.dashledge.frigate/1.0.2.zip",
+          "sha256": "cf53440bbcc495cbd5c74e5ec250dd08bca0d1b9c9428a75a56f1a98ae71a29e",
+          "size": 36651,
+          "minAppVersion": "0.11.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "open: none"
+            },
+            {
+              "kind": "auth",
+              "value": "signin: {\"login\":{\"body\":\"json\",\"fields\":{\"password\":\"{key}\",\"user\":\"{user}\"},\"path\":\"api/login\",\"session\":\"cookie\"}}"
+            },
+            {
+              "kind": "command",
+              "value": "focus"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "open"
+            },
+            {
+              "kind": "connectionType",
+              "value": "signin"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/*/latest.jpg"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "live live/mse/api/ws?src={stream}"
+            }
+          ],
+          "notes": "A shorter description, within the 140 characters a Marketplace listing allows, so the release's listing is used as it is.",
+          "published": 1795924313
+        },
         {
           "version": "1.0.1",
           "path": "packages/plugin.dashledge.frigate/1.0.1.zip",
