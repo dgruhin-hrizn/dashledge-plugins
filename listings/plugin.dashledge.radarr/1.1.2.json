@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.radarr",
+  "version": "1.1.2",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "radarr-v1.1.2",
+    "asset": "radarr-1.1.2.zip"
+  },
+  "sha256": "513bdc3cda53677d406da1808660c57dc36a01c172c95256beaae706b24e7716",
+  "summary": "Your Radarr download queue with progress and time left, beside the movies coming out soon, with posters.",
+  "notes": "Radarr's own logo, in the header and as the package icon, in place of a drawn film frame."
+}

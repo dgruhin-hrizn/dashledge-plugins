@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.sonarr",
+  "version": "1.2.3",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "sonarr-v1.2.3",
+    "asset": "sonarr-1.2.3.zip"
+  },
+  "sha256": "31f7046f77190c324fc76a9f8ec61d51c1a7881e3cd75c76a63e67556dac48fc",
+  "summary": "Your Sonarr download queue over each series' artwork, beside a shelf of the episodes coming up. Search for a missed episode from the Edge.",
+  "notes": "Sonarr's own logo, in the header and as the package icon, in place of a drawn TV."
+}
