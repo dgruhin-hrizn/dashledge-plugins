@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.crowdsec",
+  "version": "1.4.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "crowdsec-v1.4.0",
+    "asset": "crowdsec-1.4.0.zip"
+  },
+  "sha256": "a65d88eba4a321e43ad3af995e2b6dbb805236d440d009a4ab8f25c465015ed6",
+  "summary": "Live attacks on your servers from CrowdSec: a glowing threat map, a Cold War board with a DEFCON level, and top attackers and bans.",
+  "notes": "CrowdSec is now a Dashledge plugin, `plugin.dashledge.crowdsec`, built in Dashledge's official plugins."
+}
