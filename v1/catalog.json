@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 19,
-  "generated": 1795968997,
-  "expires": 1798560997,
+  "sequence": 20,
+  "generated": 1795970727,
+  "expires": 1798562727,
   "plugins": [
     {
       "id": "plugin.dashledge.dispatcharr",
@@ -1230,10 +1230,62 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-crowdsec",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dgruhin-hrizn.crowdsec/1.2.1.svg",
+        "path": "icons/plugin.dgruhin-hrizn.crowdsec/1.2.2.svg",
         "sha256": "ffce729aab83abf484af5ac8e3580903c799c7c86d13fac80941d4b3b6d9ebb5"
       },
       "versions": [
+        {
+          "version": "1.2.2",
+          "path": "packages/plugin.dgruhin-hrizn.crowdsec/1.2.2.zip",
+          "sha256": "eca2d1eba286169bcf61882731aa0931b084476145e179315bef087ac5adc174",
+          "size": 341373,
+          "minAppVersion": "0.12.2",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"login\":{\"body\":\"json\",\"fields\":{\"machine_id\":\"{user}\",\"password\":\"{key}\"},\"path\":\"v1/watchers/login\",\"session\":{\"format\":\"Bearer {token}\",\"header\":\"Authorization\",\"token\":\"/token\"}}}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "set-home"
+            },
+            {
+              "kind": "command",
+              "value": "unban"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "speech"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The war board runs at full speed on the Edge again; 1.2.1 had slowed it to about one frame a second. Its CRT scanlines and vignette are now drawn in the canvas instead of a CSS overlay that WebKit repainted every frame. No new grants.",
+          "published": 1795970727
+        },
         {
           "version": "1.2.1",
           "path": "packages/plugin.dgruhin-hrizn.crowdsec/1.2.1.zip",
