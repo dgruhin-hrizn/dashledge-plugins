@@ -1,0 +1,14 @@
+{
+  "id": "plugin.dgruhin-hrizn.scorebug",
+  "version": "1.0.2",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-scorebug",
+    "tag": "v1.0.2",
+    "asset": "scorebug-1.0.2.zip"
+  },
+  "sha256": "6f190e910a054ae11f8b4a3511df3ea56ddb9a01784538ea07413082368dfc4a",
+  "summary": "Live NFL, NBA, NHL, MLB and college scores from ESPN: a broadcast-style ticker, tap-through game detail and highlight clips.",
+  "screenshots": ["ticker.jpg", "detail.jpg", "tile.png"],
+  "notes": "First release. Team-colour ticker with possession and down and distance, a spotlight on the closest games, and a game detail with line score, leaders, win probability, scoring plays and ESPN highlight clips. No connection or key. Needs Dashledge 0.13.0 or later."
+}
