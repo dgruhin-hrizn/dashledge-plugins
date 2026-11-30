@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.scorebug",
+  "version": "1.2.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "scorebug-v1.2.0",
+    "asset": "scorebug-1.2.0.zip"
+  },
+  "sha256": "26fdf0aee7a7cbce01406d0d3319495bb95d891a6c092586e5510b3deb0ca16a",
+  "summary": "Live NFL, NBA, NHL, MLB and college scores from ESPN: a broadcast-style ticker, the closest games, and game detail with highlights.",
+  "screenshots": [
+    "ticker.jpg",
+    "detail.jpg",
+    "tile.png"
+  ],
+  "notes": "Favorite teams. Pick teams per league; their games lead the ticker, the column and the spotlight, with a gold star, and a favorite's college game shows even when the placement shows only Top 25 games. An option shows only your favorites' games. Needs a new grant, `settings.choices`, to list each league's teams."
+}
