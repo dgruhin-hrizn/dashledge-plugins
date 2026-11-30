@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.scorebug",
+  "version": "1.1.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "scorebug-v1.1.1",
+    "asset": "scorebug-1.1.1.zip"
+  },
+  "sha256": "da057035ff180d6056c003aecc583688ca3c2f573118ef84fd1f7c00c67a8c71",
+  "summary": "Live NFL, NBA, NHL, MLB and college scores from ESPN: a broadcast-style ticker, the closest games, and game detail with highlights.",
+  "screenshots": [
+    "ticker.jpg",
+    "detail.jpg",
+    "tile.png"
+  ],
+  "notes": "Three-digit scores shrink to fit the featured card, so they no longer run over the team logos."
+}
