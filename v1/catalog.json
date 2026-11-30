@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 25,
-  "generated": 1796011206,
-  "expires": 1798603206,
+  "sequence": 26,
+  "generated": 1796011966,
+  "expires": 1798603966,
   "plugins": [
     {
       "id": "plugin.dashledge.crowdsec",
@@ -1124,24 +1124,116 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/scorebug",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.scorebug/1.1.2.svg",
+        "path": "icons/plugin.dashledge.scorebug/1.2.0.svg",
         "sha256": "1fd4cee2ab489ae44f72b2e8d4b088580999e0a536eaaf896eb585999ac72bfd"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.scorebug/1.1.2-1.jpg",
+          "path": "screenshots/plugin.dashledge.scorebug/1.2.0-1.jpg",
           "sha256": "cbfc8756f690cf260c93f82b741c4eb6317c6400afb2f2b933c14b72861e676b"
         },
         {
-          "path": "screenshots/plugin.dashledge.scorebug/1.1.2-2.jpg",
+          "path": "screenshots/plugin.dashledge.scorebug/1.2.0-2.jpg",
           "sha256": "b5d6c99bf35dbf5d5b12639714fa3a281467ea58266bff6de9ab75cf4277e219"
         },
         {
-          "path": "screenshots/plugin.dashledge.scorebug/1.1.2-3.png",
+          "path": "screenshots/plugin.dashledge.scorebug/1.2.0-3.png",
           "sha256": "ede29851f5da3268625136aabe4a7a1e2d6c96ece3dbb9b4771278bedfbaf17a"
         }
       ],
       "versions": [
+        {
+          "version": "1.2.0",
+          "path": "packages/plugin.dashledge.scorebug/1.2.0.zip",
+          "sha256": "26fdf0aee7a7cbce01406d0d3319495bb95d891a6c092586e5510b3deb0ca16a",
+          "size": 110116,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://game-thumbs.swvn.io"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/guid/*/logos/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/headshots/*/players/full/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/*/*/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/*/*/scoreboard/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://game-thumbs.swvn.io/*/*/*/thumb.png"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Favorite teams. Pick teams per league; their games lead the ticker, the column and the spotlight, with a gold star, and a favorite's college game shows even when the placement shows only Top 25 games. An option shows only your favorites' games. Needs a new grant, `settings.choices`, to list each league's teams.",
+          "published": 1796011966
+        },
         {
           "version": "1.1.2",
           "path": "packages/plugin.dashledge.scorebug/1.1.2.zip",
