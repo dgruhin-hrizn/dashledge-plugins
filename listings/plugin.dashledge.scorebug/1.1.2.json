@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.scorebug",
+  "version": "1.1.2",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "scorebug-v1.1.2",
+    "asset": "scorebug-1.1.2.zip"
+  },
+  "sha256": "11b96f8fded09a54d65e67e5f7b75a60fafea123f87411f45baf563b55e09f58",
+  "summary": "Live NFL, NBA, NHL, MLB and college scores from ESPN: a broadcast-style ticker, the closest games, and game detail with highlights.",
+  "screenshots": [
+    "ticker.jpg",
+    "detail.jpg",
+    "tile.png"
+  ],
+  "notes": "In the column, every card's status takes the same width, so the scores line up. In a game's detail, nothing runs past its panel: a line score too wide for its space leaves out its earliest periods (keeping the latest and the total), and long info chips end in an ellipsis."
+}
