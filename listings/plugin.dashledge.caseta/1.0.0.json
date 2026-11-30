@@ -1,0 +1,14 @@
+{
+  "id": "plugin.dashledge.caseta",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "caseta-v1.0.0",
+    "asset": "caseta-1.0.0.zip"
+  },
+  "sha256": "621b8bacf81996d583876959af8b2f99969c6205b67bb232cb123ad98d27cf95",
+  "summary": "Your Caseta home by room, drawn as its dimmers, switches and Pico remotes: press them like the real ones, plus scenes and fans.",
+  "screenshots": ["edge.png", "compact.png"],
+  "notes": "First release. Rooms of Caseta hardware: wall and plug-in dimmers, switches, fan controls, shades and Pico remotes you can press, in four finishes, plus scenes and occupancy, over a paired LEAP session. Needs Dashledge 0.22.0 or later."
+}
