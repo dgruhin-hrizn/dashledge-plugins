@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.snmp",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "snmp-v1.0.0",
+    "asset": "snmp-1.0.0.zip"
+  },
+  "sha256": "39b40d8252b43aefc8f2310c8d7ed7b8a9fdf987111557e4caec5b3e5977649e",
+  "summary": "Traffic, load, memory, storage and health from switches, servers, UPSes and printers over SNMP v2c or v3.",
+  "notes": "First release."
+}
