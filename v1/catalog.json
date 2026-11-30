@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 27,
-  "generated": 1796052519,
-  "expires": 1798644519,
+  "sequence": 28,
+  "generated": 1796066347,
+  "expires": 1798658347,
   "plugins": [
     {
       "id": "plugin.dashledge.crowdsec",
@@ -1497,6 +1497,89 @@
           ],
           "notes": "Scorebug is now a Dashledge plugin, `plugin.dashledge.scorebug`, built in Dashledge's official plugins.",
           "published": 1795978369
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.snmp",
+      "publisher": "dgruhin-hrizn",
+      "title": "SNMP Monitor",
+      "summary": "Traffic, load, memory, storage and health from switches, servers, UPSes and printers over SNMP v2c or v3.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/snmp",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.snmp/1.0.0.svg",
+        "sha256": "5bdf4919a4a7f32741b060e8a32911ebea2f4baffb96b20f3cabc35125d8ff31"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.snmp/1.0.0.zip",
+          "sha256": "39b40d8252b43aefc8f2310c8d7ed7b8a9fdf987111557e4caec5b3e5977649e",
+          "size": 21955,
+          "minAppVersion": "0.20.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "snmp-community"
+            },
+            {
+              "kind": "auth",
+              "value": "v3: snmp-usm"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "v2c"
+            },
+            {
+              "kind": "connectionType",
+              "value": "v3"
+            },
+            {
+              "kind": "connections",
+              "value": "8"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "snmp"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "snmp",
+              "value": "1.3.6.1.2.1"
+            },
+            {
+              "kind": "snmp",
+              "value": "1.3.6.1.4.1"
+            }
+          ],
+          "notes": "First release.",
+          "published": 1796066347
         }
       ]
     },
