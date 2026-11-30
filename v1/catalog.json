@@ -1,9 +1,98 @@
 {
   "schema": 1,
-  "sequence": 28,
-  "generated": 1796066347,
-  "expires": 1798658347,
+  "sequence": 29,
+  "generated": 1796077326,
+  "expires": 1798669326,
   "plugins": [
+    {
+      "id": "plugin.dashledge.caseta",
+      "publisher": "dgruhin-hrizn",
+      "title": "Lutron Caseta",
+      "summary": "Your Caseta home by room, drawn as its dimmers, switches and Pico remotes: press them like the real ones, plus scenes and fans.",
+      "category": "Home",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/caseta",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.caseta/1.0.0.svg",
+        "sha256": "1698491529f6a6a1c5aa2370f53c08c64794481858926595686d29ce508223b1"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.caseta/1.0.0-1.png",
+          "sha256": "f6e82464dafd6c14dc41f365e02cafc0cf60591f4e4f52dc76ca596df7994a98"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.caseta/1.0.0-2.png",
+          "sha256": "ea2445bb65409338cbf70fc0d44d988cb4d327eb1a3248955d5b16ee2348c3a7"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.caseta/1.0.0.zip",
+          "sha256": "621b8bacf81996d583876959af8b2f99969c6205b67bb232cb123ad98d27cf95",
+          "size": 25592,
+          "minAppVersion": "0.22.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "lutron-leap"
+            },
+            {
+              "kind": "command",
+              "value": "press"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "scene"
+            },
+            {
+              "kind": "command",
+              "value": "setFan"
+            },
+            {
+              "kind": "command",
+              "value": "setLevel"
+            },
+            {
+              "kind": "command",
+              "value": "shade"
+            },
+            {
+              "kind": "command",
+              "value": "toggle"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Rooms of Caseta hardware: wall and plug-in dimmers, switches, fan controls, shades and Pico remotes you can press, in four finishes, plus scenes and occupancy, over a paired LEAP session. Needs Dashledge 0.22.0 or later.",
+          "published": 1796077326
+        }
+      ]
+    },
     {
       "id": "plugin.dashledge.crowdsec",
       "publisher": "dgruhin-hrizn",
