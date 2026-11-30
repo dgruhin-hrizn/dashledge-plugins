@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 26,
-  "generated": 1796011966,
-  "expires": 1798603966,
+  "sequence": 27,
+  "generated": 1796052519,
+  "expires": 1798644519,
   "plugins": [
     {
       "id": "plugin.dashledge.crowdsec",
