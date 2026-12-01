@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.truenas",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "truenas-v1.0.0",
+    "asset": "truenas-1.0.0.zip"
+  },
+  "sha256": "4cc0063bc423157d73b91a158baba42084ff84077316b46129312f20f13fbd77",
+  "summary": "Your TrueNAS pools’ health, space and scrubs first, then alerts, CPU and memory, disk temperatures, apps and failed backup tasks.",
+  "notes": "First release, in a modern light and dark design that keeps TrueNAS's identity.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.cloudflare",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "cloudflare-v1.0.0",
+    "asset": "cloudflare-1.0.0.zip"
+  },
+  "sha256": "f942f9be023f78dcb6ed7440bb35d334e04ec95f4da51c9221177a7c34a9131d",
+  "summary": "Your Cloudflare zones with requests, cache rate and threats, beside your Cloudflare Tunnels. A zone or tunnel in trouble comes first.",
+  "notes": "First release. Zones with their status and traffic beside Cloudflare Tunnels and failed Pages builds, problems first, each opening its page in the Cloudflare dashboard, in the Cloudflare dashboard's own light and dark design, with an Analytics overview on the full Edge and an Appearance setting.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

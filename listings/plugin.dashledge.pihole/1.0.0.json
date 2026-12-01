@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.pihole",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "pihole-v1.0.0",
+    "asset": "pihole-1.0.0.zip"
+  },
+  "sha256": "e6fcca4523abf7c41c09c018ccc0c04133a0dfa16d83449d8f711f868191de33",
+  "summary": "Whether your Pi-hole is blocking, its queries and blocks over 24 hours, top blocked domains and clients, and a pause button.",
+  "notes": "First release. Blocking on, paused or off first, the share blocked, queries and blocks over 24 hours, a 24-hour chart, the top blocked domains and clients, gravity's size and age, and Pause and Resume, in a modern light and dark design that keeps Pi-hole's identity.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.vercel",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "vercel-v1.0.0",
+    "asset": "vercel-1.0.0.zip"
+  },
+  "sha256": "d7ffda6ffdb6a9160a6130b5712a8b37b6c3bb8f38aab3c84637ff25324c2972",
+  "summary": "Your Vercel deployments as they build, with failures flagged, beside each project's production state. Tap one to open it.",
+  "notes": "First release. What's building with a live timer, recent deployments with failures flagged, and each project's production state, for every team the token can see. Rows open the deployment in the browser, and each placement chooses its teams, projects and whether previews show.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

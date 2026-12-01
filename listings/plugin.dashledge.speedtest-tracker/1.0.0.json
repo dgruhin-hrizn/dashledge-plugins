@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.speedtest-tracker",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "speedtest-tracker-v1.0.0",
+    "asset": "speedtest-tracker-1.0.0.zip"
+  },
+  "sha256": "526555b442306c9fc8f0ed6af0fc8e54a45f343e98645d6671a6e3f1f509e548",
+  "summary": "Your internet speed from Speedtest Tracker: the latest download, upload and ping, and a chart of the last day or week.",
+  "notes": "First release. The latest download, upload and ping, with jitter, packet loss and server, beside a chart of the last 24 hours or 7 days. It marks results below your expected speeds, or Speedtest Tracker's own thresholds, and tells a failed, running, overdue or unreachable test apart. It can also run a test on request.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

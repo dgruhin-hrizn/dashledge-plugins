@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.synology",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "synology-v1.0.0",
+    "asset": "synology-1.0.0.zip"
+  },
+  "sha256": "55a6e36075f0701ac5a05b2f905b4863fde5c31b1fbc0281b4746b5a62cab523",
+  "summary": "Your Synology NAS at a glance: how full each volume is, CPU, memory, network, drive health and temperatures, and DSM updates.",
+  "notes": "First release. Volumes first, with how full each is, its RAID type and health; CPU, memory and network with filled charts; each drive's health and temperature; the model, DSM version, uptime and any DSM update. Drawn in DSM's look, light and dark, with Storage Manager's status words and an **Appearance** setting.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.github",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "github-v1.0.0",
+    "asset": "github-1.0.0.zip"
+  },
+  "sha256": "1b250d7592a4ddc43611b1632f1e7e4ee88f37c446276e7c71fc745138f95ad7",
+  "summary": "Pull requests waiting on your review, your own with their checks, and GitHub Actions runs going or just failed. Tap to open.",
+  "notes": "First release. Review requests, your pull requests with their checks, and Actions runs going or failed, from GitHub.com or Enterprise Server, each opening on GitHub with a tap, in GitHub's own Primer look, light and dark, with an Appearance setting.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}
