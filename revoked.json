@@ -28,5 +28,10 @@
     "id": "plugin.dgruhin-hrizn.scorebug",
     "version": "1.0.2",
     "reason": "Scorebug moved to Dashledge's own plugin. Install Scorebug by Dashledge from the Marketplace."
+  },
+  {
+    "id": "plugin.dashledge.jellyseerr",
+    "version": "1.0.0",
+    "reason": "Jellyseerr is now Seerr. Install Seerr by Dashledge from the Marketplace: it works with Seerr, Jellyseerr and Overseerr."
   }
 ]
