@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.lights-out",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "lights-out-v1.0.0",
+    "asset": "lights-out-1.0.0.zip"
+  },
+  "sha256": "1e9ba0ea4d1a00cb2bcba866be664413261f23fd4bf901639f731252007068aa",
+  "summary": "Formula 1 on the Edge: countdown to the next session, the weekend schedule, timing-tower results and both championships.",
+  "screenshots": [
+    "weekend.png",
+    "results.png",
+    "standings.png",
+    "tile.png"
+  ],
+  "notes": "First release: the weekend countdown and schedule with where to watch, race and qualifying timing towers, driver and team standings, the next race out of season, light and dark looks, and a spoiler-free option."
+}
