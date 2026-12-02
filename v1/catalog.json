@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 36,
-  "generated": 1796184987,
-  "expires": 1798776987,
+  "sequence": 37,
+  "generated": 1796186013,
+  "expires": 1798778013,
   "plugins": [
     {
       "id": "plugin.dashledge.caseta",
@@ -1328,6 +1328,91 @@
           ],
           "notes": "First release. My work grouped by status with due dates and overdue flags, beside Reported by me, Watching, a board's current sprint or your own JQL. Tap an issue to open it in the browser. Drawn in Jira's own look, with the Atlassian Design System's light and dark colours.",
           "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.lights-out",
+      "publisher": "dgruhin-hrizn",
+      "title": "Lights Out",
+      "summary": "Formula 1 on the Edge: countdown to the next session, the weekend schedule, timing-tower results and both championships.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/lights-out",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.lights-out/1.0.0.svg",
+        "sha256": "2891d69e35fc6921a6ed52fd8e2f3e511b669d5f89043658676a0100dd2cd12c"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.lights-out/1.0.0-1.png",
+          "sha256": "73b63b7f73d4a34de90d34c75595eb6cc46b19353cd2a3e28a188a3edf242893"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.lights-out/1.0.0-2.png",
+          "sha256": "998f468c24b306000a631aa108fa84bb6281778faff2a3c73502c7917290ccc7"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.lights-out/1.0.0-3.png",
+          "sha256": "4a44a8481c96b1f18ddc81e6d6945776c4879f7e91c780eb8312a6bdb1045439"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.lights-out/1.0.0-4.png",
+          "sha256": "220f47ca604324dc87ed7cf6c3b09e47b82a8bfbf8543ee68812267d42bdbebc"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.lights-out/1.0.0.zip",
+          "sha256": "1e9ba0ea4d1a00cb2bcba866be664413261f23fd4bf901639f731252007068aa",
+          "size": 91427,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://api.jolpi.ca"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/leagues/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release: the weekend countdown and schedule with where to watch, race and qualifying timing towers, driver and team standings, the next race out of season, light and dark looks, and a spoiler-free option.",
+          "published": 1796186013
         }
       ]
     },
