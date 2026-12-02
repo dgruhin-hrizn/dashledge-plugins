@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 39,
-  "generated": 1796188679,
-  "expires": 1798780679,
+  "sequence": 40,
+  "generated": 1796190723,
+  "expires": 1798782723,
   "plugins": [
     {
       "id": "plugin.dashledge.caseta",
@@ -3549,6 +3549,75 @@
           ],
           "notes": "First release.",
           "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.tautulli",
+      "publisher": "dgruhin-hrizn",
+      "title": "Tautulli",
+      "summary": "Plex activity from Tautulli: who's watching, direct play or transcode and why, bandwidth, plays over time, top users and titles.",
+      "category": "Music & media",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/tautulli",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.tautulli/1.0.0.svg",
+        "sha256": "7e9fbff8f64c8061b74eb445299100bca571e18e42ab101d35498d2b4557e105"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.tautulli/1.0.0-1.jpg",
+          "sha256": "8e086b00121860d4125a3a9ab8296d0f3e6e23d31d500770746b8bd78d36aeb3"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.tautulli/1.0.0-2.png",
+          "sha256": "9658e70b3144b876e3476ad072bc26722b43975c51f030c33c41f0b96f6c2fb4"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.tautulli/1.0.0.zip",
+          "sha256": "bb1e1edba53ac5297a728d870fee6a15eee96c69f4031a7ac49aa50cd371a445",
+          "size": 81216,
+          "minAppVersion": "0.29.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"query\":\"apikey\"}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/v2?cmd=pms_image_proxy"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Needs Dashledge 0.29.0 for pinned image routes. Tautulli's home page on the Edge: activity cards with its detail lines (Direct Play, Direct Stream or Transcode and why, quality, container, video, audio, subtitles, location, bandwidth), watch statistics and recently added; or an Overview of streams, bandwidth and Tautulli's plays-by-date graph. Shows when Tautulli can't reach Plex. Dark like Tautulli, or light. Each placement chooses its look, appearance and whether user names show.",
+          "published": 1796190723
         }
       ]
     },
