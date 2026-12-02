@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.docker",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "docker-v1.0.0",
+    "asset": "docker-1.0.0.zip"
+  },
+  "sha256": "35985e2988c5d0d35dd7533dbafb4cb27faa849b31f5f0d649deff2e532029b9",
+  "summary": "Your Docker hosts’ containers by Compose project: state, health, uptime, restarts, CPU and memory, with Start, Stop and Restart.",
+  "notes": "First release. Containers by Compose project with state, health, uptime, restarts, CPU and memory; each host's counts, engine and disk use; Start, Stop and Restart with a second tap for Stop and Restart; several hosts side by side; Containers and Tiles looks, each light and dark.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
