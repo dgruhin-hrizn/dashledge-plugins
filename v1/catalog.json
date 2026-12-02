@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 49,
-  "generated": 1796246247,
-  "expires": 1798838247,
+  "sequence": 50,
+  "generated": 1796246680,
+  "expires": 1798838680,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -84,26 +84,162 @@
     {
       "id": "plugin.dashledge.audiobookshelf",
       "publisher": "dgruhin-hrizn",
-      "title": "Audiobookshelf",
-      "summary": "Play Audiobookshelf books and podcasts on this Mac, with chapters, speed and sleep, beside who's listening and Continue Listening.",
+      "title": "ChapterCue",
+      "summary": "An audiobook player for Audiobookshelf: your library, series and authors, and chapters, bookmarks, speed and sleep, played on this Mac.",
       "category": "Music & media",
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/audiobookshelf",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.audiobookshelf/1.2.0.svg",
+        "path": "icons/plugin.dashledge.audiobookshelf/2.0.0.svg",
         "sha256": "5043d5c436467542e91d573e1b33d3447ee9d0d37bba43c0d1b7d0c3c267be12"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.audiobookshelf/1.2.0-1.jpg",
-          "sha256": "937ac886a8eba173814e814f11cb9128ed0fad46175663a29bd10f012fcb8307"
+          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-1.jpg",
+          "sha256": "b4085117e596c0da80061d4d587e30ee7b10dcdb70746866c3613a1466972179"
         },
         {
-          "path": "screenshots/plugin.dashledge.audiobookshelf/1.2.0-2.png",
+          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-2.jpg",
+          "sha256": "6bd6f1a0bbe8c3623d783d66cfb58ac9f2dd7abaac3bb824362d824130dd1e95"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-3.jpg",
+          "sha256": "46886776aae28fe0265f387e58e7dd841d87e55a64f5367df22873993ffe5f9e"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-4.png",
           "sha256": "a1e6e40792f5b227865b7b03fddfb3013ae364f91c5dd9d01519c9d90304a019"
         }
       ],
       "versions": [
+        {
+          "version": "2.0.0",
+          "path": "packages/plugin.dashledge.audiobookshelf/2.0.0.zip",
+          "sha256": "c235b9bd1eb61cdf4a6063d7b2715728e3d7fa606eb4950298be065df4e77634",
+          "size": 106052,
+          "minAppVersion": "0.31.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "authors"
+            },
+            {
+              "kind": "command",
+              "value": "bookmark"
+            },
+            {
+              "kind": "command",
+              "value": "bookmarks"
+            },
+            {
+              "kind": "command",
+              "value": "books"
+            },
+            {
+              "kind": "command",
+              "value": "browse"
+            },
+            {
+              "kind": "command",
+              "value": "editBookmark"
+            },
+            {
+              "kind": "command",
+              "value": "finish"
+            },
+            {
+              "kind": "command",
+              "value": "history"
+            },
+            {
+              "kind": "command",
+              "value": "nextInSeries"
+            },
+            {
+              "kind": "command",
+              "value": "prepare"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "related"
+            },
+            {
+              "kind": "command",
+              "value": "restore"
+            },
+            {
+              "kind": "command",
+              "value": "series"
+            },
+            {
+              "kind": "command",
+              "value": "stream"
+            },
+            {
+              "kind": "command",
+              "value": "transcript"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/authors/*/image"
+            },
+            {
+              "kind": "image",
+              "value": "api/items/*/cover"
+            },
+            {
+              "kind": "media",
+              "value": "api/items/*/file/*"
+            },
+            {
+              "kind": "media",
+              "value": "hls/*/*"
+            },
+            {
+              "kind": "permission",
+              "value": "audio"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "ChapterCue. On a wide placement, such as the whole Edge, the widget is a whole audiobook app: a rail of screens with your daily goal, Now Playing with the chapters, bookmarks and history beside it, a Library home with Continue listening cards in each cover's colour and the device each book last played on, a page for every book with its description, Series and Authors, Search, and a dock for what plays here. Read along, for books with a timed transcript (.vtt, .srt or .lrc) in their folder. The background and accent follow the cover. Speed up to 2.5×. Narrower placements keep the Now Playing and Library looks. Needs Dashledge 0.31.1.",
+          "published": 1796246680
+        },
         {
           "version": "1.2.0",
           "path": "packages/plugin.dashledge.audiobookshelf/1.2.0.zip",
