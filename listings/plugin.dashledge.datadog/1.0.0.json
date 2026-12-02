@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.datadog",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "datadog-v1.0.0",
+    "asset": "datadog-1.0.0.zip"
+  },
+  "sha256": "99830264ed5d04400171e76d1c37e7199b57721ba959b9afcb9e2187a8bfed5f",
+  "summary": "Your Datadog at a glance: what is alerting and for how long, active incidents, SLO error budgets and live metric graphs.",
+  "notes": "First release. Monitor counts with their trend over two hours, the triggered monitors with their tags, priority and how long, or every monitor as a status map; active incidents; SLOs with their error budget; and up to eight metric graphs, picked from the metrics your org reports, paged with touch controls. Works on every Datadog site with a personal or service access token. Dark in Datadog purple, or light. Each placement chooses its look, monitor filter and metrics, and taps open Datadog on your site.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
