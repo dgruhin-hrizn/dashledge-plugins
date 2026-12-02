@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 32,
-  "generated": 1796181440,
-  "expires": 1798773440,
+  "sequence": 33,
+  "generated": 1796182158,
+  "expires": 1798774158,
   "plugins": [
     {
       "id": "plugin.dashledge.caseta",
@@ -2541,20 +2541,60 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/speedtest-tracker",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.speedtest-tracker/1.0.0.svg",
+        "path": "icons/plugin.dashledge.speedtest-tracker/1.1.0.svg",
         "sha256": "0c61f192f132830cc6c64dd6fe5318e1af7a6108d2e2fc654afd101f609f138f"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.speedtest-tracker/1.0.0-1.png",
-          "sha256": "f33aa14622a69c24d5d348c342af0aa61dde7c8126d1b3f2ab64145481080f2e"
+          "path": "screenshots/plugin.dashledge.speedtest-tracker/1.1.0-1.png",
+          "sha256": "0d2fb891a46a16a289209325bd2f8a39a41e1bf781b3623a2efd6689dc9095f6"
         },
         {
-          "path": "screenshots/plugin.dashledge.speedtest-tracker/1.0.0-2.png",
-          "sha256": "0008ecea1675dc768ee4845b2ad8545e348f7cc001d6fac160c53f2d394ad2c0"
+          "path": "screenshots/plugin.dashledge.speedtest-tracker/1.1.0-2.png",
+          "sha256": "feed2068b6304f4c0bd47a4b2869478b94138078b07db7ba84ddad97aca50881"
         }
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "path": "packages/plugin.dashledge.speedtest-tracker/1.1.0.zip",
+          "sha256": "fa75a8b2925b072deda236e0f64b8110f3cd3721dd2197def920ac3c41199e68",
+          "size": 83341,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "run"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "No more speedometer. Speedtest Tracker records a test only when it finishes, so the gauge only ever showed the last result again. The history takes its room instead, and now shows in a featured placement and one of three too. A running test shows its stage, step 1 to 4, read every 4 seconds while it runs.",
+          "published": 1796182158
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.speedtest-tracker/1.0.0.zip",
