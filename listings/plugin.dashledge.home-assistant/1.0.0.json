@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.home-assistant",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "home-assistant-v1.0.0",
+    "asset": "home-assistant-1.0.0.zip"
+  },
+  "sha256": "3608220530ff82bd84b7d5adb0edfdccc20b78bb56aef5efc8b6d6dc6f2ca51c",
+  "summary": "The Home Assistant entities you pick, as tiles by room: lights, climate, covers, locks, media, sensors with history, scenes and people.",
+  "notes": "First release. Needs Dashledge 0.31.0 for grouped, longer entity lists. Pick entities per placement from a searchable list grouped by area, in your own order. On the Edge: people and alert badges, a thermostat dial, the media player, light bars and a column per room; or Home Assistant's tiles, or its entities card. Lights, switches, fans, climate, covers, locks, media players, sensors with history, binary sensors, scenes, scripts, buttons and people. Taps call Home Assistant's services, and unlocking asks first. Connects with a long-lived access token. Dark or light.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
