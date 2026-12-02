@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 38,
-  "generated": 1796186059,
-  "expires": 1798778059,
+  "sequence": 39,
+  "generated": 1796188679,
+  "expires": 1798780679,
   "plugins": [
     {
       "id": "plugin.dashledge.caseta",
@@ -167,6 +167,131 @@
           ],
           "notes": "First release. Zones with their status and traffic beside Cloudflare Tunnels and failed Pages builds, problems first, each opening its page in the Cloudflare dashboard, in the Cloudflare dashboard's own light and dark design, with an Analytics overview on the full Edge and an Appearance setting.",
           "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.crease",
+      "publisher": "dgruhin-hrizn",
+      "title": "Crease",
+      "summary": "Live lacrosse: the PLL, the NLL and NCAA men's and women's, with quarters, polls, standings and highlights.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/crease",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.crease/1.0.0.svg",
+        "sha256": "775f878062133c5df9c5e1e56f032fe06ad534778aef2871b72779b6b5eb5b49"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.crease/1.0.0-1.png",
+          "sha256": "b7d72163f1b43bde525ec17da781dc9426616cf8582a55973bc97d3bca381fc5"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.crease/1.0.0-2.png",
+          "sha256": "e1de6d0581ed4248adac2fb0fe7ce05c8e06ed6cab81232aeb20e17167584065"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.crease/1.0.0-3.png",
+          "sha256": "c0409f2b10a24b8b9567fb656fa080fa57f94728486e96704fb02a52d8515689"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.crease/1.0.0-4.png",
+          "sha256": "f2b9cd571abea0e4974b7d49d4d5ce87c76cc86e98a405ca8a03864bacc51770"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.crease/1.0.0.zip",
+          "sha256": "3f1928408bc51cf07d6f1ae543b705a68e762aac8f974f448ed2b9aae9442f9c",
+          "size": 39916,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/nll/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/nll/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/pll/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/pll/500/scoreboard/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release: the PLL, NLL and NCAA men's and women's lacrosse; the featured game with its quarters, results and fixtures, college rankings and polls, standings, highlights with two-point goals marked, teams to follow, the off-season, and three looks (Night Crease, Sideline Paper and Stick).",
+          "published": 1796188679
         }
       ]
     },
@@ -1071,6 +1196,95 @@
           ],
           "notes": "First release: live video and snapshots for one camera or several, detections, and the CRT security monitor look.",
           "published": 1795903563
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.gainline",
+      "publisher": "dgruhin-hrizn",
+      "title": "Gainline",
+      "summary": "Live rugby union and league: Six Nations, Premiership, URC, Top 14, Super Rugby, NRL and more, with sin-bins and tables.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/gainline",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.gainline/1.0.0.svg",
+        "sha256": "688129f9f10463289a8eee425280e3a0138bd8eea6dac374e47a3d539792c0c3"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.gainline/1.0.0-1.png",
+          "sha256": "67650c3996e9a37fb5b016d3c177ed4ec80f8fe8d66069c1498271030a741da3"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.gainline/1.0.0-2.png",
+          "sha256": "5b2acf5d1026bb4f20f54e3f3e4206983be2bc78599bef2103f13a0acf1793a9"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.gainline/1.0.0-3.png",
+          "sha256": "39d8d11d27bb60a54b52a2378aeef554491b5e99e51b8c15129f84efceeb2007"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.gainline/1.0.0-4.png",
+          "sha256": "accda7ff700c08ff5a264737bcf83d7ef7dfb4f52a86068aaebd85e50c170bce"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.gainline/1.0.0.zip",
+          "sha256": "81a0b524964caf3743c8b17398b1bed404d3d99d48c61f68b525e6059150cab8",
+          "size": 33055,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Live rugby union and the NRL, with tries, kicks, sin-bins, tables, line-ups, teams to follow, and three looks: Chalk, Clubhouse and Programme.",
+          "published": 1796188679
         }
       ]
     },
@@ -3619,6 +3833,83 @@
           ],
           "notes": "First release. What's building with a live timer, recent deployments with failures flagged, and each project's production state, for every team the token can see. Rows open the deployment in the browser, and each placement chooses its teams, projects and whether previews show.",
           "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.victory-lane",
+      "publisher": "dgruhin-hrizn",
+      "title": "Victory Lane",
+      "summary": "IndyCar and NASCAR from a free public sports feed: countdown to green, the running order in big car numbers, results and points.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/victory-lane",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.victory-lane/1.0.0.svg",
+        "sha256": "2d06708523e8b71459604e26c7a679c1abfdff96b61caf203541335d925c5ef6"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.victory-lane/1.0.0-1.png",
+          "sha256": "f418bfeb0eb5dc7188f36f4638bc96f056d45e1469e626a1ce7d756119feadda"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.victory-lane/1.0.0-2.png",
+          "sha256": "167f725fab11a66b9c6b3d8b0bc6963d7aee3bac5f44e16bb91b6a326c2cda1b"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.victory-lane/1.0.0-3.png",
+          "sha256": "dbf07f7b5f5145a7ac1893e61e200e7352c96ac6082042cb4f9b99a1152a7dec"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.victory-lane/1.0.0-4.png",
+          "sha256": "eae8701dbb2524bf5f1e214b4186d39cc8b10c092e7d2355d4a0ad5cfa3e40d8"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.victory-lane/1.0.0.zip",
+          "sha256": "566da31e764e34f29a1fd5211109f8e0b1a4cd387b098b65c43aa0ae14b29739",
+          "size": 27088,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://sports.core.api.espn.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release: IndyCar, Cup, O'Reilly and Truck series in three looks.",
+          "published": 1796188679
         }
       ]
     },
