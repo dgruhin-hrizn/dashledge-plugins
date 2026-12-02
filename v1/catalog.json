@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 47,
-  "generated": 1796233813,
-  "expires": 1798825813,
+  "sequence": 48,
+  "generated": 1796234009,
+  "expires": 1798826009,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -602,6 +602,91 @@
           ],
           "notes": "CrowdSec is now a Dashledge plugin, `plugin.dashledge.crowdsec`, built in Dashledge's official plugins.",
           "published": 1795978369
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.datadog",
+      "publisher": "dgruhin-hrizn",
+      "title": "Datadog",
+      "summary": "Your Datadog at a glance: what is alerting and for how long, active incidents, SLO error budgets and live metric graphs.",
+      "category": "AI & development",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/datadog",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.datadog/1.0.0.svg",
+        "sha256": "bbc95672dc56f61ab2b8791bdbb7de2660c8353bc6302a699f1da43044b54477"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.datadog/1.0.0-1.jpg",
+          "sha256": "d13f09f2b860afd76116846466445632814ded89a8417953b475d12753543156"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.datadog/1.0.0-2.png",
+          "sha256": "e404bb4d7d80a0fcfdc4966a82eb83cc74bc8f36b72f5d638bfe2a40b638771e"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.datadog/1.0.0.zip",
+          "sha256": "99830264ed5d04400171e76d1c37e7199b57721ba959b9afcb9e2187a8bfed5f",
+          "size": 115393,
+          "minAppVersion": "0.20.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "link",
+              "value": "https://*.datadoghq.com"
+            },
+            {
+              "kind": "link",
+              "value": "https://*.datadoghq.eu"
+            },
+            {
+              "kind": "link",
+              "value": "https://*.ddog-gov.com"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Monitor counts with their trend over two hours, the triggered monitors with their tags, priority and how long, or every monitor as a status map; active incidents; SLOs with their error budget; and up to eight metric graphs, picked from the metrics your org reports, paged with touch controls. Works on every Datadog site with a personal or service access token. Dark in Datadog purple, or light. Each placement chooses its look, monitor filter and metrics, and taps open Datadog on your site.",
+          "published": 1796234009
         }
       ]
     },
