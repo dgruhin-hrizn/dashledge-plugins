@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.docker",
+  "version": "1.1.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "docker-v1.1.0",
+    "asset": "docker-1.1.0.zip"
+  },
+  "sha256": "89f2ffea66e2af413ae08b83485dafc7facd65f97ac8067915419fb44ba99e8c",
+  "summary": "Your Docker hosts’ containers by Compose project: state, health, uptime, restarts, CPU and memory, with Start, Stop and Restart.",
+  "notes": "Three looks: Command center (the new default), Stacks board and Live table, with a CPU sparkline for every running container and a CPU graph for each host. Type in Inter and Geist Mono, the closest open faces to docker.com's.",
+  "screenshots": [
+    "command.jpg",
+    "stacks.jpg",
+    "table.jpg",
+    "command-compact.png"
+  ]
+}
