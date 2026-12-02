@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 35,
-  "generated": 1796183824,
-  "expires": 1798775824,
+  "sequence": 36,
+  "generated": 1796184987,
+  "expires": 1798776987,
   "plugins": [
     {
       "id": "plugin.dashledge.caseta",
@@ -1420,33 +1420,125 @@
       "id": "plugin.dashledge.pitchside",
       "publisher": "dgruhin-hrizn",
       "title": "Pitchside",
-      "summary": "Live football from ESPN: Premier League, LaLiga, Bundesliga, Serie A, Ligue 1, MLS and Europe, with tables and highlights.",
+      "summary": "Live football scores: Premier League, LaLiga, Bundesliga, Serie A, Ligue 1, MLS and Europe, with tables and highlights.",
       "category": "Sports",
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/pitchside",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.pitchside/1.0.0.svg",
+        "path": "icons/plugin.dashledge.pitchside/1.0.1.svg",
         "sha256": "a7839220d8934247eedf2445ab14ce8b238e66ed0c3b191f0db4343a7f21cecc"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.pitchside/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.1-1.png",
           "sha256": "f151830bf5e94e028ebdbf4323e38b13c0f509b05aa63270f557215e69c0f562"
         },
         {
-          "path": "screenshots/plugin.dashledge.pitchside/1.0.0-2.png",
-          "sha256": "4488c27e9cbba482881e4893526fcbd5fa5c57deab15313fcb563afdcb1c88fd"
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.1-2.png",
+          "sha256": "990a0122068af9bcb49fb32059a25517824d6440a6c9df5f1c6d9848d7ab7d48"
         },
         {
-          "path": "screenshots/plugin.dashledge.pitchside/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.1-3.png",
           "sha256": "529b76da3178e2ef3158baf00e158f4cda5b42f651281f331cff791cac33fd90"
         },
         {
-          "path": "screenshots/plugin.dashledge.pitchside/1.0.0-4.png",
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.1-4.png",
           "sha256": "e67ff20b289567be85c0e267eda4737ecb81b7cefda0c87baff7653f2082e4fb"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.pitchside/1.0.1.zip",
+          "sha256": "52393932d0ba5dc9d74645f63ee1998a8e34e3c4f9ddcebda8c27d4c1d2c6c5b",
+          "size": 41980,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/leaguelogos/soccer/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/soccer/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.mp4"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Wording updates in the widget and its settings. No new permissions.",
+          "published": 1796184987
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.pitchside/1.0.0.zip",
@@ -1825,29 +1917,121 @@
       "id": "plugin.dashledge.scorebug",
       "publisher": "dgruhin-hrizn",
       "title": "Scorebug",
-      "summary": "Live NFL, NBA, WNBA, NHL, MLB and college scores from ESPN: a broadcast-style ticker, the closest games, and game detail with highlights.",
+      "summary": "Live NFL, NBA, WNBA, NHL, MLB and college scores: a broadcast-style ticker, the closest games, and game detail with highlights.",
       "category": "Sports",
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/scorebug",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.scorebug/1.3.0.svg",
+        "path": "icons/plugin.dashledge.scorebug/1.3.1.svg",
         "sha256": "1fd4cee2ab489ae44f72b2e8d4b088580999e0a536eaaf896eb585999ac72bfd"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.scorebug/1.3.0-1.jpg",
-          "sha256": "cbfc8756f690cf260c93f82b741c4eb6317c6400afb2f2b933c14b72861e676b"
+          "path": "screenshots/plugin.dashledge.scorebug/1.3.1-1.jpg",
+          "sha256": "89c17e15519cbc6921cad3ab2a0d834a1a57acf02a3718168742880102815db2"
         },
         {
-          "path": "screenshots/plugin.dashledge.scorebug/1.3.0-2.jpg",
+          "path": "screenshots/plugin.dashledge.scorebug/1.3.1-2.jpg",
           "sha256": "b5d6c99bf35dbf5d5b12639714fa3a281467ea58266bff6de9ab75cf4277e219"
         },
         {
-          "path": "screenshots/plugin.dashledge.scorebug/1.3.0-3.png",
+          "path": "screenshots/plugin.dashledge.scorebug/1.3.1-3.png",
           "sha256": "ede29851f5da3268625136aabe4a7a1e2d6c96ece3dbb9b4771278bedfbaf17a"
         }
       ],
       "versions": [
+        {
+          "version": "1.3.1",
+          "path": "packages/plugin.dashledge.scorebug/1.3.1.zip",
+          "sha256": "d0ec6b30ad3fad748be690262bebaa44cb3cb93aef9d3b3f52e9a2b52a423692",
+          "size": 110712,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://game-thumbs.swvn.io"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/guid/*/logos/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/headshots/*/players/full/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/*/*/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/*/*/scoreboard/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://game-thumbs.swvn.io/*/*/*/thumb.png"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Wording updates in the widget and its settings. No new permissions.",
+          "published": 1796184987
+        },
         {
           "version": "1.3.0",
           "path": "packages/plugin.dashledge.scorebug/1.3.0.zip",
