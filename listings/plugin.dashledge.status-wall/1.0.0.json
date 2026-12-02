@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.status-wall",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "status-wall-v1.0.0",
+    "asset": "status-wall-1.0.0.zip"
+  },
+  "sha256": "ab5a51c68fcdc3a6384764236eed1ca0399b649cb861d54ef7a019e0183c0f73",
+  "summary": "The health of the services you rely on, on one wall: live status, incidents and maintenance from GitHub, AWS, Slack and more.",
+  "notes": "First release. Needs Dashledge 0.31.0 for 48 connector hosts, optional connections and ordered, searchable lists. 39 built-in services in Statuspage, incident.io, status.io, Slack, Heroku, Google Cloud and AWS formats, plus your own Statuspage, incident.io, Instatus and Better Stack pages. Board, List and Spotlight looks in light and dark; tap a service for its incidents, maintenance and components. Each placement picks its services, their order, its look and its appearance.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
