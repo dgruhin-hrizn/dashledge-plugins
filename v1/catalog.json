@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 44,
-  "generated": 1796226246,
-  "expires": 1798818246,
+  "sequence": 45,
+  "generated": 1796231364,
+  "expires": 1798823364,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -965,20 +965,92 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/docker",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.docker/1.0.0.svg",
+        "path": "icons/plugin.dashledge.docker/1.1.0.svg",
         "sha256": "61e67d20c89c73a4376984140cddf75b90a2821315faba582b1210f3b302d4e6"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.docker/1.0.0-1.jpg",
-          "sha256": "a5dad113dbd97543f969f69294c06ddbb11beac14525a5fe182ad2c8d50f766a"
+          "path": "screenshots/plugin.dashledge.docker/1.1.0-1.jpg",
+          "sha256": "26250f72edc766c063770c2015a72328a2b7540672471b2d0ac8be82a7f45928"
         },
         {
-          "path": "screenshots/plugin.dashledge.docker/1.0.0-2.png",
-          "sha256": "d0b1fb6f6ad48464f835c5034a12da837e97d745a03e913fda79d3f4f7759dd1"
+          "path": "screenshots/plugin.dashledge.docker/1.1.0-2.jpg",
+          "sha256": "073980fd565a7eb6e58db797d2a62dc8dd5ddd6dc0b60f5e603c212100f37823"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.docker/1.1.0-3.jpg",
+          "sha256": "490e4eaa921ce18ce4eef13ccc47a3a438085d6d0e58c2d22eab31563364dcec"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.docker/1.1.0-4.png",
+          "sha256": "a40b2effd4ca8c83a5ca60a234ae086fb10fee1a2e05446428483e8cb1771ac4"
         }
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "path": "packages/plugin.dashledge.docker/1.1.0.zip",
+          "sha256": "89f2ffea66e2af413ae08b83485dafc7facd65f97ac8067915419fb44ba99e8c",
+          "size": 111719,
+          "minAppVersion": "0.30.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "reverse-proxy: basic"
+            },
+            {
+              "kind": "auth",
+              "value": "socket-proxy: none"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "restart"
+            },
+            {
+              "kind": "command",
+              "value": "start"
+            },
+            {
+              "kind": "command",
+              "value": "stop"
+            },
+            {
+              "kind": "connectionType",
+              "value": "reverse-proxy"
+            },
+            {
+              "kind": "connectionType",
+              "value": "socket-proxy"
+            },
+            {
+              "kind": "connections",
+              "value": "4"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Three looks: Command center (the new default), Stacks board and Live table, with a CPU sparkline for every running container and a CPU graph for each host. Type in Inter and Geist Mono, the closest open faces to docker.com's.",
+          "published": 1796231364
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.docker/1.0.0.zip",
