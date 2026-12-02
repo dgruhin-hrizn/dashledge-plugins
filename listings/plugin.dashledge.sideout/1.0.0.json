@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.sideout",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "sideout-v1.0.0",
+    "asset": "sideout-1.0.0.zip"
+  },
+  "sha256": "6509d069cb59e43c006b51b44b57059183e31402eedbe1b0c66d109c043ce95a",
+  "summary": "NCAA volleyball: live set scores, the AVCA Top 25, the NCAA bracket and your teams, on a hardwood, sand or arena court.",
+  "screenshots": [
+    "sideout-hardwood.png",
+    "sideout-sand.png",
+    "sideout-arena-night.png"
+  ],
+  "notes": "First release: live NCAA volleyball set by set, the AVCA Top 25, the NCAA bracket, teams to follow, highlights, and Hardwood, Sand and Arena Night looks."
+}

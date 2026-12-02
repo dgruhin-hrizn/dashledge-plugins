@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.deuce",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "deuce-v1.0.0",
+    "asset": "deuce-1.0.0.zip"
+  },
+  "sha256": "a79656ba675deeaeb35077a359143a92711e68f02413d0c3ba8b26d7436845df",
+  "summary": "Live ATP and WTA tennis: an umpire's scoreboard, the order of play by court, results and the players you follow.",
+  "screenshots": [
+    "deuce-centre-court.png",
+    "deuce-scoreboard.png",
+    "deuce-draw-sheet.png"
+  ],
+  "notes": "First release: live matches, the order of play, results, players to follow and the next tournament, in three looks (Centre Court, Scoreboard and Draw sheet), with the court in each tournament's surface colour."
+}
