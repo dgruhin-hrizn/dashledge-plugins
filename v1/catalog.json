@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 34,
-  "generated": 1796183774,
-  "expires": 1798775774,
+  "sequence": 35,
+  "generated": 1796183824,
+  "expires": 1798775824,
   "plugins": [
     {
       "id": "plugin.dashledge.caseta",
@@ -1413,6 +1413,131 @@
           ],
           "notes": "First release. Blocking on, paused or off first, the share blocked, queries and blocks over 24 hours, a 24-hour chart, the top blocked domains and clients, gravity's size and age, and Pause and Resume, in a modern light and dark design that keeps Pi-hole's identity.",
           "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.pitchside",
+      "publisher": "dgruhin-hrizn",
+      "title": "Pitchside",
+      "summary": "Live football from ESPN: Premier League, LaLiga, Bundesliga, Serie A, Ligue 1, MLS and Europe, with tables and highlights.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/pitchside",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.pitchside/1.0.0.svg",
+        "sha256": "a7839220d8934247eedf2445ab14ce8b238e66ed0c3b191f0db4343a7f21cecc"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.0-1.png",
+          "sha256": "f151830bf5e94e028ebdbf4323e38b13c0f509b05aa63270f557215e69c0f562"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.0-2.png",
+          "sha256": "4488c27e9cbba482881e4893526fcbd5fa5c57deab15313fcb563afdcb1c88fd"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.0-3.png",
+          "sha256": "529b76da3178e2ef3158baf00e158f4cda5b42f651281f331cff791cac33fd90"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.0-4.png",
+          "sha256": "e67ff20b289567be85c0e267eda4737ecb81b7cefda0c87baff7653f2082e4fb"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.pitchside/1.0.0.zip",
+          "sha256": "dfe36f29f1b75c7651cfdc6f7d6d53d24fca0b2047296d902a9dc6fcb241df58",
+          "size": 41942,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/leaguelogos/soccer/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/soccer/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.mp4"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release: the ticker, spotlight, match detail with highlights, league tables, clubs to follow, and Football or Soccer wording.",
+          "published": 1796183824
         }
       ]
     },
