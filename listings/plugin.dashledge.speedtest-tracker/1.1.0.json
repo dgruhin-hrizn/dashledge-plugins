@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.speedtest-tracker",
+  "version": "1.1.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "speedtest-tracker-v1.1.0",
+    "asset": "speedtest-tracker-1.1.0.zip"
+  },
+  "sha256": "fa75a8b2925b072deda236e0f64b8110f3cd3721dd2197def920ac3c41199e68",
+  "summary": "Your internet speed from Speedtest Tracker: the latest download, upload and ping, and a chart of the last day or week.",
+  "notes": "No more speedometer. Speedtest Tracker records a test only when it finishes, so the gauge only ever showed the last result again. The history takes its room instead, and now shows in a featured placement and one of three too. A running test shows its stage, step 1 to 4, read every 4 seconds while it runs.",
+  "screenshots": [
+    "edge-1.1.0.png",
+    "compact-1.1.0.png"
+  ]
+}
