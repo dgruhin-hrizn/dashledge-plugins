@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 29,
-  "generated": 1796077326,
-  "expires": 1798669326,
+  "sequence": 30,
+  "generated": 1796170387,
+  "expires": 1798762387,
   "plugins": [
     {
       "id": "plugin.dashledge.caseta",
@@ -90,6 +90,83 @@
           ],
           "notes": "First release. Rooms of Caseta hardware: wall and plug-in dimmers, switches, fan controls, shades and Pico remotes you can press, in four finishes, plus scenes and occupancy, over a paired LEAP session. Needs Dashledge 0.22.0 or later.",
           "published": 1796077326
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.cloudflare",
+      "publisher": "dgruhin-hrizn",
+      "title": "Cloudflare",
+      "summary": "Your Cloudflare zones with requests, cache rate and threats, beside your Cloudflare Tunnels. A zone or tunnel in trouble comes first.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/cloudflare",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.cloudflare/1.0.0.svg",
+        "sha256": "4df7ef72e355f4023a57eece20a0d3b6bb6bf87e52bd4fa5429475751e42e297"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.cloudflare/1.0.0-1.png",
+          "sha256": "8b0579dfb9745b7215b11d99db4db29ad04e68523a63de9171d2fe87fb0976fc"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.cloudflare/1.0.0-2.png",
+          "sha256": "f3fa793fa657868c60eb7fc16f1c420fc2c5e0f795d38197d32b5dc90d220e90"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.cloudflare/1.0.0.zip",
+          "sha256": "f942f9be023f78dcb6ed7440bb35d334e04ec95f4da51c9221177a7c34a9131d",
+          "size": 71606,
+          "minAppVersion": "0.20.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "link",
+              "value": "https://dash.cloudflare.com"
+            },
+            {
+              "kind": "link",
+              "value": "https://one.dash.cloudflare.com"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Zones with their status and traffic beside Cloudflare Tunnels and failed Pages builds, problems first, each opening its page in the Cloudflare dashboard, in the Cloudflare dashboard's own light and dark design, with an Analytics overview on the full Edge and an Appearance setting.",
+          "published": 1796170387
         }
       ]
     },
@@ -994,6 +1071,411 @@
           ],
           "notes": "First release: live video and snapshots for one camera or several, detections, and the CRT security monitor look.",
           "published": 1795903563
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.github",
+      "publisher": "dgruhin-hrizn",
+      "title": "GitHub",
+      "summary": "Pull requests waiting on your review, your own with their checks, and GitHub Actions runs going or just failed. Tap to open.",
+      "category": "AI & development",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/github",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.github/1.0.0.svg",
+        "sha256": "a42ffa88082729f49965d4d02e7ad2766b0f40ff1a9befa9c4b2dbbecfc23a84"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.github/1.0.0-1.png",
+          "sha256": "cc22e3ec72a77b5c4cc77f832e72feaabf6c03081cbd0ec4664d5168ab9444bd"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.github/1.0.0-2.png",
+          "sha256": "102ee0700a0f2da3e3b3231d6347514581f451bc396e10660a6845e5a3d8fbeb"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.github/1.0.0.zip",
+          "sha256": "1b250d7592a4ddc43611b1632f1e7e4ee88f37c446276e7c71fc745138f95ad7",
+          "size": 78992,
+          "minAppVersion": "0.20.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "enterprise"
+            },
+            {
+              "kind": "connectionType",
+              "value": "github"
+            },
+            {
+              "kind": "connections",
+              "value": "4"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "link",
+              "value": "connection"
+            },
+            {
+              "kind": "link",
+              "value": "https://github.com"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Review requests, your pull requests with their checks, and Actions runs going or failed, from GitHub.com or Enterprise Server, each opening on GitHub with a tap, in GitHub's own Primer look, light and dark, with an Appearance setting.",
+          "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.jellyseerr",
+      "publisher": "dgruhin-hrizn",
+      "title": "Jellyseerr",
+      "summary": "Media requests waiting in Jellyseerr or Overseerr, with posters and Approve or Decline, beside recent requests and counts.",
+      "category": "Music & media",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/jellyseerr",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.jellyseerr/1.0.0.svg",
+        "sha256": "3b3f58380748478ed2edb14d0e81e4ee8a532d3849498e2c34c30434b80c8086"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.jellyseerr/1.0.0.zip",
+          "sha256": "b3ebe4fd1dcd3cbb707f262cdf73c65c64dfcafbf333973b2e7398adee904475",
+          "size": 67839,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "jellyseerr: {\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "auth",
+              "value": "overseerr: {\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "approve"
+            },
+            {
+              "kind": "command",
+              "value": "decline"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connectionType",
+              "value": "jellyseerr"
+            },
+            {
+              "kind": "connectionType",
+              "value": "overseerr"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://image.tmdb.org"
+            },
+            {
+              "kind": "image",
+              "value": "https://image.tmdb.org/t/p/w300/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Pending requests as cards with posters, 4K and who asked, with Approve and a confirmed Decline. Beside them, recent requests with their status and the request counts. Pending and recent sit side by side on the Edge, or a tap apart in a small placement. It works with Jellyseerr, Seerr and Overseerr. Drawn in Jellyseerr's own dark look: its request cards over the title's backdrop, its status badges and its green Approve and red Decline.",
+          "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.jira",
+      "publisher": "dgruhin-hrizn",
+      "title": "Jira",
+      "summary": "Your open Jira issues by status, with due dates and overdue flags, beside what you reported, watch, a sprint or your own JQL.",
+      "category": "Productivity",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/jira",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.jira/1.0.0.svg",
+        "sha256": "c418640d6750f3cca71b9194296420c102a8677216321acfb7e29ba5bafd0fd4"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.jira/1.0.0-1.png",
+          "sha256": "5b35ad57dfee552bf49dd60396184aa778635105db99f7f7d7d0056dbae67f8d"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.jira/1.0.0-2.png",
+          "sha256": "feabb28253ed3349133c08238891eb17381c41d6e1382a80f144da91b250d8c3"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.jira/1.0.0.zip",
+          "sha256": "0cca18a6cb221068b1c83f8501037a94690bc2cf6dc6dddf383af23aa9f8052e",
+          "size": 71558,
+          "minAppVersion": "0.20.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "basic"
+            },
+            {
+              "kind": "command",
+              "value": "boards"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "link",
+              "value": "connection"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. My work grouped by status with due dates and overdue flags, beside Reported by me, Watching, a board's current sprint or your own JQL. Tap an issue to open it in the browser. Drawn in Jira's own look, with the Atlassian Design System's light and dark colours.",
+          "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.pihole",
+      "publisher": "dgruhin-hrizn",
+      "title": "Pi-hole",
+      "summary": "Whether your Pi-hole is blocking, its queries and blocks over 24 hours, top blocked domains and clients, and a pause button.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/pihole",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.pihole/1.0.0.svg",
+        "sha256": "21f5e94823a734855e2774e81028cdabe69ca1a69f6444a0d3a06bfb7bc14257"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.pihole/1.0.0-1.png",
+          "sha256": "b65e1807f64dcedb78f629bb14a53c7b6d0bc28a8b7c2cbd884d0d10a5db0a4a"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.pihole/1.0.0-2.png",
+          "sha256": "95083dff68ad61b67714b0d9c6296c3975a17d6d45b76880c9efd856697b5199"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.pihole/1.0.0.zip",
+          "sha256": "e6fcca4523abf7c41c09c018ccc0c04133a0dfa16d83449d8f711f868191de33",
+          "size": 66746,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "open: none"
+            },
+            {
+              "kind": "auth",
+              "value": "password: {\"login\":{\"body\":\"json\",\"fields\":{\"password\":\"{key}\"},\"path\":\"api/auth\",\"session\":{\"header\":\"X-FTL-SID\",\"token\":\"/session/sid\"}}}"
+            },
+            {
+              "kind": "command",
+              "value": "pause"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "resume"
+            },
+            {
+              "kind": "connectionType",
+              "value": "open"
+            },
+            {
+              "kind": "connectionType",
+              "value": "password"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Blocking on, paused or off first, the share blocked, queries and blocks over 24 hours, a 24-hour chart, the top blocked domains and clients, gravity's size and age, and Pause and Resume, in a modern light and dark design that keeps Pi-hole's identity.",
+          "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.plex",
+      "publisher": "dgruhin-hrizn",
+      "title": "Plex",
+      "summary": "Who's watching on your Plex server, with direct play or transcode and why, beside what was recently added, with posters.",
+      "category": "Music & media",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/plex",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.plex/1.0.0.svg",
+        "sha256": "9f77ce463a1640aa93a3fc84f7f99bd50c885f2bb6b1571bf63893cad3ae6308"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.plex/1.0.0.zip",
+          "sha256": "d794bbb955f01b8742da784faa659ee9640354169795341655a24640abe1e188",
+          "size": 32741,
+          "minAppVersion": "0.28.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-Plex-Token\"}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "library/metadata/*/art/*"
+            },
+            {
+              "kind": "image",
+              "value": "library/metadata/*/thumb/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Needs Dashledge 0.28.1, whose connection Test asks Plex for JSON. Laid out as Plex Web: Now Playing as its Dashboard's cards, with who is watching and Plex's stream detail lines (Direct Play, Direct Stream or Transcode, video, audio, subtitles, container and location) and progress in Plex's orange, beside its home hubs: Continue Watching from On Deck, then a Recently Added poster row per library. Dark, as Plex Web is, whatever Dashledge's theme. Each placement chooses the kinds of media it lists and whether user names show.",
+          "published": 1796170387
         }
       ]
     },
@@ -1940,6 +2422,477 @@
           ],
           "notes": "First release.",
           "published": 1795857365
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.speedtest-tracker",
+      "publisher": "dgruhin-hrizn",
+      "title": "Speedtest Tracker",
+      "summary": "Your internet speed from Speedtest Tracker: the latest download, upload and ping, and a chart of the last day or week.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/speedtest-tracker",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.speedtest-tracker/1.0.0.svg",
+        "sha256": "0c61f192f132830cc6c64dd6fe5318e1af7a6108d2e2fc654afd101f609f138f"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.speedtest-tracker/1.0.0-1.png",
+          "sha256": "f33aa14622a69c24d5d348c342af0aa61dde7c8126d1b3f2ab64145481080f2e"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.speedtest-tracker/1.0.0-2.png",
+          "sha256": "0008ecea1675dc768ee4845b2ad8545e348f7cc001d6fac160c53f2d394ad2c0"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.speedtest-tracker/1.0.0.zip",
+          "sha256": "526555b442306c9fc8f0ed6af0fc8e54a45f343e98645d6671a6e3f1f509e548",
+          "size": 84771,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "run"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. The latest download, upload and ping, with jitter, packet loss and server, beside a chart of the last 24 hours or 7 days. It marks results below your expected speeds, or Speedtest Tracker's own thresholds, and tells a failed, running, overdue or unreachable test apart. It can also run a test on request.",
+          "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.synology",
+      "publisher": "dgruhin-hrizn",
+      "title": "Synology DSM",
+      "summary": "Your Synology NAS at a glance: how full each volume is, CPU, memory, network, drive health and temperatures, and DSM updates.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/synology",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.synology/1.0.0.svg",
+        "sha256": "e1aeca59eb07b5954d4660c2850eb49a60bc4a07a5f6d95d4547742f4c7cdec7"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.synology/1.0.0-1.png",
+          "sha256": "335800083c57f6bafd92b0fa3d1f4566551c8d03deeda9c75b09b08a26491631"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.synology/1.0.0-2.png",
+          "sha256": "0114564ec94b4ba17ed9e81c9b186510fc5ad7790379d68286f882a07327da72"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.synology/1.0.0.zip",
+          "sha256": "55a6e36075f0701ac5a05b2f905b4863fde5c31b1fbc0281b4746b5a62cab523",
+          "size": 71659,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"login\":{\"body\":\"form\",\"fields\":{\"account\":\"{user}\",\"api\":\"SYNO.API.Auth\",\"format\":\"cookie\",\"method\":\"login\",\"passwd\":\"{key}\",\"session\":\"Dashledge\",\"version\":\"6\"},\"path\":\"webapi/entry.cgi\",\"session\":\"cookie\"}}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Volumes first, with how full each is, its RAID type and health; CPU, memory and network with filled charts; each drive's health and temperature; the model, DSM version, uptime and any DSM update. Drawn in DSM's look, light and dark, with Storage Manager's status words and an **Appearance** setting.",
+          "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.tailscale",
+      "publisher": "dgruhin-hrizn",
+      "title": "Tailscale",
+      "summary": "Your tailnet's devices, online first, flagging keys about to expire, updates, exit nodes, routes and devices gone quiet.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/tailscale",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.tailscale/1.0.0.svg",
+        "sha256": "625aa33c1c831a6cf54a4701187df90e21ce3f4bfa9f6b7171bd3e8d572be271"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.tailscale/1.0.0-1.png",
+          "sha256": "6d1c3f54b94e50f292433eb92aec312b40c6ebaad4222aa91f37847a4a14df02"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.tailscale/1.0.0-2.png",
+          "sha256": "d304eecda65ff0ed09a54f007bcc0b6305bdc99fbad35e083d1a333e472013dc"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.tailscale/1.0.0.zip",
+          "sha256": "7976d165bd7b34bd9dd504ff0c5e2eb85dd80a8d4f8e300b50d3cb61b216a240",
+          "size": 65373,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release.",
+          "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.truenas",
+      "publisher": "dgruhin-hrizn",
+      "title": "TrueNAS",
+      "summary": "Your TrueNAS pools’ health, space and scrubs first, then alerts, CPU and memory, disk temperatures, apps and failed backup tasks.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/truenas",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.truenas/1.0.0.svg",
+        "sha256": "4b3ff5a24a320074981cc408f1964ac9afff583cdfb724dc4b86ba6d95999da7"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.truenas/1.0.0-1.png",
+          "sha256": "2b93378388795b537a18b9b15e511ad781a983cde984bc633b3fa6990c5100c2"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.truenas/1.0.0-2.png",
+          "sha256": "6754bdf2d0e699fa3247489744ef735fe0390f8f13e5c9168ed7d29a889f0064"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.truenas/1.0.0.zip",
+          "sha256": "4cc0063bc423157d73b91a158baba42084ff84077316b46129312f20f13fbd77",
+          "size": 78597,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release, in a modern light and dark design that keeps TrueNAS's identity.",
+          "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.unifi",
+      "publisher": "dgruhin-hrizn",
+      "title": "UniFi Network",
+      "summary": "Your UniFi internet link and throughput, every gateway, switch and access point, and how many clients are on.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/unifi",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.unifi/1.0.0.svg",
+        "sha256": "1048569b34f6fcab5de493476c0c002c028e963aa917a9fbf7abd10a36bb1dd3"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.unifi/1.0.0-1.png",
+          "sha256": "2a77985670f98e2475b7fc6315ad7dbee0156acee1873dbf8245c45a0eeadc5a"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.unifi/1.0.0-2.png",
+          "sha256": "6b790be446243719b8da2ee7aca798f0ecd3b921effd5c7a26d3622ead48799b"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.unifi/1.0.0.zip",
+          "sha256": "1292986664a0975f18c769a35c0dfbc79759c16bf4a4822753181222f73566a3",
+          "size": 34566,
+          "minAppVersion": "0.11.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-API-KEY\"}"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. The internet link's health and throughput, every UniFi device with offline devices and firmware updates flagged, and the wired and wireless client count, for the site each placement chooses.",
+          "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.uptime-kuma",
+      "publisher": "dgruhin-hrizn",
+      "title": "Uptime Kuma",
+      "summary": "Your Uptime Kuma monitors at a glance: what's down first, then pending and up, with response times and certificate days left.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/uptime-kuma",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.uptime-kuma/1.0.0.svg",
+        "sha256": "0df274f62cdd28338f569fcc4e7a8963a0d061136b9e1dfef742ab4e10dde03c"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.uptime-kuma/1.0.0-1.png",
+          "sha256": "26f53f6885bbbea2224fd6701c4b29aac6033dad5d690c043f33643f8e104c9a"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.uptime-kuma/1.0.0-2.png",
+          "sha256": "aa52a878cee1e3544d7e985d53bf7db4b239997041bd2d9dfb89112ce67d4934"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.uptime-kuma/1.0.0.zip",
+          "sha256": "81c1704a0173f853888ce8e680e1289c6b0f380c35ca6311490e71001e2fa5dd",
+          "size": 29027,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "metrics: basic"
+            },
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "status: none"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "metrics"
+            },
+            {
+              "kind": "connectionType",
+              "value": "status"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Monitors worst first with Uptime Kuma's uptime pills and heartbeat bars, response times and certificate days, in a modern light and dark design that keeps Uptime Kuma's identity.",
+          "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.vercel",
+      "publisher": "dgruhin-hrizn",
+      "title": "Vercel",
+      "summary": "Your Vercel deployments as they build, with failures flagged, beside each project's production state. Tap one to open it.",
+      "category": "AI & development",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/vercel",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.vercel/1.0.0.svg",
+        "sha256": "8aef398db05abcc6907c8343bbf704864b4fad7c7938be544c6e32614c5c226f"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.vercel/1.0.0-1.png",
+          "sha256": "9aa0439defe8a2523f8f8a53615a2ca5cf6250cd48615eca9ff27a37dc24f2c7"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.vercel/1.0.0-2.png",
+          "sha256": "fe86a47f84adbb5fcb00e070613cb39f916bc6d389d19f2013aca28c29d83f61"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.vercel/1.0.0.zip",
+          "sha256": "d7ffda6ffdb6a9160a6130b5712a8b37b6c3bb8f38aab3c84637ff25324c2972",
+          "size": 91560,
+          "minAppVersion": "0.20.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "link",
+              "value": "https://*.vercel.app"
+            },
+            {
+              "kind": "link",
+              "value": "https://vercel.com"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. What's building with a live timer, recent deployments with failures flagged, and each project's production state, for every team the token can see. Rows open the deployment in the browser, and each placement chooses its teams, projects and whether previews show.",
+          "published": 1796170387
         }
       ]
     },
