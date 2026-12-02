@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 41,
-  "generated": 1796214983,
-  "expires": 1798806983,
+  "sequence": 42,
+  "generated": 1796216732,
+  "expires": 1798808732,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -248,6 +248,79 @@
       ]
     },
     {
+      "id": "plugin.dashledge.clubhouse",
+      "publisher": "dgruhin-hrizn",
+      "title": "Clubhouse",
+      "summary": "Live golf leaderboards for the PGA Tour, LPGA, LIV and DP World Tour, with the cut line, tee times and players you follow.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/clubhouse",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.clubhouse/1.0.0.svg",
+        "sha256": "b7d8cadd038ea5aa3dc9c6e776a55aac923b7b4e411787a9765018af345a44a5"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.clubhouse/1.0.0-1.png",
+          "sha256": "9da760c88838603a916df754c790ea13edd871d1c0c134938a109724aca7b4c4"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.clubhouse/1.0.0-2.png",
+          "sha256": "d9b5e3be5ccd16b91cf13e1b184a72a30683a0a50c0130f8b2844a487d2a1775"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.clubhouse/1.0.0-3.png",
+          "sha256": "875782385559ed7db62d46e79dc4be2f5196c507e0624d0aef638afce22bf4c2"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.clubhouse/1.0.0.zip",
+          "sha256": "d6ae00b7a6ed90ad60c81679bbaac9dfbfc10ff9d828c64003d2fb7cb17e0773",
+          "size": 31776,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "card"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release.",
+          "published": 1796216732
+        }
+      ]
+    },
+    {
       "id": "plugin.dashledge.crease",
       "publisher": "dgruhin-hrizn",
       "title": "Crease",
@@ -436,6 +509,75 @@
           ],
           "notes": "CrowdSec is now a Dashledge plugin, `plugin.dashledge.crowdsec`, built in Dashledge's official plugins.",
           "published": 1795978369
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.deuce",
+      "publisher": "dgruhin-hrizn",
+      "title": "Deuce",
+      "summary": "Live ATP and WTA tennis: an umpire's scoreboard, the order of play by court, results and the players you follow.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/deuce",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.deuce/1.0.0.svg",
+        "sha256": "789c4d7980a87ffaf3046a9c7789ac10befde03775a802798682fdd815bdbbd4"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.deuce/1.0.0-1.png",
+          "sha256": "baaae422dbe345378725793f016a799906a274db9c576473f66b4f39b5fac1ba"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.deuce/1.0.0-2.png",
+          "sha256": "9f23e35038e23d9f00e05952cc741c55a01cb1db10d139bf6ccbc6abfe809910"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.deuce/1.0.0-3.png",
+          "sha256": "431c173ab3cdbfc5e47658f3fbb10e664014c2a766ee85d6b615a9499d2d936d"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.deuce/1.0.0.zip",
+          "sha256": "a79656ba675deeaeb35077a359143a92711e68f02413d0c3ba8b26d7436845df",
+          "size": 32487,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release: live matches, the order of play, results, players to follow and the next tournament, in three looks (Centre Court, Scoreboard and Draw sheet), with the court in each tournament's surface colour.",
+          "published": 1796216732
         }
       ]
     },
@@ -1708,6 +1850,91 @@
       ]
     },
     {
+      "id": "plugin.dashledge.pavilion",
+      "publisher": "dgruhin-hrizn",
+      "title": "Pavilion",
+      "summary": "Live cricket on a pavilion scoreboard: Tests, ODIs, T20Is, the IPL, Big Bash, The Hundred and county cricket.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/pavilion",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.pavilion/1.0.0.svg",
+        "sha256": "f9b2bc344584811634c749cde054cdb61230a6a1498951a5be4aaed10d341718"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.pavilion/1.0.0-1.png",
+          "sha256": "e942d2ccb5c1c1248ec1bbad1c8ebb1edb388184b5b51411858c54f94074ab00"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.pavilion/1.0.0-2.png",
+          "sha256": "afcc38ea27490abe98ae077eb5aba50ae004a62b3ae3771a73131d4d7c02618f"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.pavilion/1.0.0-3.png",
+          "sha256": "7b5acf894b33e856d8a062c49b61da974ef0c04d72551174940b48e56b47dece"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.pavilion/1.0.0.zip",
+          "sha256": "d77868180d4c79ffb28d603d70a0cfe776c84bb550db4577c62490005a4f9c66",
+          "size": 28386,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/cricket/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release: the pavilion board with batters, bowler and chase, Test days and stumps, results with runs per over, the day's ledger, teams to follow, and three looks (Pavilion, Scoreboard, Scorecard).",
+          "published": 1796216732
+        }
+      ]
+    },
+    {
       "id": "plugin.dashledge.pihole",
       "publisher": "dgruhin-hrizn",
       "title": "Pi-hole",
@@ -2952,6 +3179,119 @@
           ],
           "notes": "First release. Pending requests as cards with posters, 4K and who asked, with Approve and a confirmed Decline. Beside them, recent requests with their status and the request counts. Pending and recent sit side by side on the Edge, or a tap apart in a small placement. It works with Seerr, Jellyseerr and Overseerr. Drawn in Seerr's own dark look: its request cards over the title's backdrop, its status badges and its green Approve and red Decline.",
           "published": 1796178978
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.sideout",
+      "publisher": "dgruhin-hrizn",
+      "title": "Sideout",
+      "summary": "NCAA volleyball: live set scores, the AVCA Top 25, the NCAA bracket and your teams, on a hardwood, sand or arena court.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/sideout",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.sideout/1.0.0.svg",
+        "sha256": "794433aeee043a9aa6255c8dcac5c2b6a0a2dadf91ac6ad25772a8e5ca846ac8"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.sideout/1.0.0-1.png",
+          "sha256": "1fb380cb08464cff9e31e1b54a368d957fc3bbbb7027b75ae2bb422f347143c3"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.sideout/1.0.0-2.png",
+          "sha256": "4e9c90e8190379d5f76e69d965db81b9dca929cb4888549ced4c1e4d20714820"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.sideout/1.0.0-3.png",
+          "sha256": "ce488cc79e86c1362b9d4efb2bbf6e551aa5f1be3756b28efc47599a77bbe4fe"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.sideout/1.0.0.zip",
+          "sha256": "6509d069cb59e43c006b51b44b57059183e31402eedbe1b0c66d109c043ce95a",
+          "size": 36404,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.mp4"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release: live NCAA volleyball set by set, the AVCA Top 25, the NCAA bracket, teams to follow, highlights, and Hardwood, Sand and Arena Night looks.",
+          "published": 1796216732
         }
       ]
     },
