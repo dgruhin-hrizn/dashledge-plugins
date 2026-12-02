@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 31,
-  "generated": 1796178978,
-  "expires": 1798770978,
+  "sequence": 32,
+  "generated": 1796181440,
+  "expires": 1798773440,
   "plugins": [
     {
       "id": "plugin.dashledge.caseta",
