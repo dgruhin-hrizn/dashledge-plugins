@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.tailscale",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "tailscale-v1.0.0",
+    "asset": "tailscale-1.0.0.zip"
+  },
+  "sha256": "7976d165bd7b34bd9dd504ff0c5e2eb85dd80a8d4f8e300b50d3cb61b216a240",
+  "summary": "Your tailnet's devices, online first, flagging keys about to expire, updates, exit nodes, routes and devices gone quiet.",
+  "notes": "First release.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

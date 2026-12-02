@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.jellyseerr",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "jellyseerr-v1.0.0",
+    "asset": "jellyseerr-1.0.0.zip"
+  },
+  "sha256": "b3ebe4fd1dcd3cbb707f262cdf73c65c64dfcafbf333973b2e7398adee904475",
+  "summary": "Media requests waiting in Jellyseerr or Overseerr, with posters and Approve or Decline, beside recent requests and counts.",
+  "notes": "First release. Pending requests as cards with posters, 4K and who asked, with Approve and a confirmed Decline. Beside them, recent requests with their status and the request counts. Pending and recent sit side by side on the Edge, or a tap apart in a small placement. It works with Jellyseerr, Seerr and Overseerr. Drawn in Jellyseerr's own dark look: its request cards over the title's backdrop, its status badges and its green Approve and red Decline."
+}

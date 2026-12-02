@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.unifi",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "unifi-v1.0.0",
+    "asset": "unifi-1.0.0.zip"
+  },
+  "sha256": "1292986664a0975f18c769a35c0dfbc79759c16bf4a4822753181222f73566a3",
+  "summary": "Your UniFi internet link and throughput, every gateway, switch and access point, and how many clients are on.",
+  "notes": "First release. The internet link's health and throughput, every UniFi device with offline devices and firmware updates flagged, and the wired and wireless client count, for the site each placement chooses.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

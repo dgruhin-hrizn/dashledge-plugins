@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.jira",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "jira-v1.0.0",
+    "asset": "jira-1.0.0.zip"
+  },
+  "sha256": "0cca18a6cb221068b1c83f8501037a94690bc2cf6dc6dddf383af23aa9f8052e",
+  "summary": "Your open Jira issues by status, with due dates and overdue flags, beside what you reported, watch, a sprint or your own JQL.",
+  "notes": "First release. My work grouped by status with due dates and overdue flags, beside Reported by me, Watching, a board's current sprint or your own JQL. Tap an issue to open it in the browser. Drawn in Jira's own look, with the Atlassian Design System's light and dark colours.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

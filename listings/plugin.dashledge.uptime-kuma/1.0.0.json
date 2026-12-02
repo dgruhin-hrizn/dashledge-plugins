@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.uptime-kuma",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "uptime-kuma-v1.0.0",
+    "asset": "uptime-kuma-1.0.0.zip"
+  },
+  "sha256": "81c1704a0173f853888ce8e680e1289c6b0f380c35ca6311490e71001e2fa5dd",
+  "summary": "Your Uptime Kuma monitors at a glance: what's down first, then pending and up, with response times and certificate days left.",
+  "notes": "First release. Monitors worst first with Uptime Kuma's uptime pills and heartbeat bars, response times and certificate days, in a modern light and dark design that keeps Uptime Kuma's identity.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

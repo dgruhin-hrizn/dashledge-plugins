@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.plex",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "plex-v1.0.0",
+    "asset": "plex-1.0.0.zip"
+  },
+  "sha256": "d794bbb955f01b8742da784faa659ee9640354169795341655a24640abe1e188",
+  "summary": "Who's watching on your Plex server, with direct play or transcode and why, beside what was recently added, with posters.",
+  "notes": "First release. Needs Dashledge 0.28.1, whose connection Test asks Plex for JSON. Laid out as Plex Web: Now Playing as its Dashboard's cards, with who is watching and Plex's stream detail lines (Direct Play, Direct Stream or Transcode, video, audio, subtitles, container and location) and progress in Plex's orange, beside its home hubs: Continue Watching from On Deck, then a Recently Added poster row per library. Dark, as Plex Web is, whatever Dashledge's theme. Each placement chooses the kinds of media it lists and whether user names show."
+}
