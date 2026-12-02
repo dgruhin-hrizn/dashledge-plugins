@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.pitchside",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "pitchside-v1.0.0",
+    "asset": "pitchside-1.0.0.zip"
+  },
+  "sha256": "dfe36f29f1b75c7651cfdc6f7d6d53d24fca0b2047296d902a9dc6fcb241df58",
+  "summary": "Live football from ESPN: Premier League, LaLiga, Bundesliga, Serie A, Ligue 1, MLS and Europe, with tables and highlights.",
+  "screenshots": [
+    "matchday.png",
+    "match-centre.png",
+    "table.png",
+    "tile.png"
+  ],
+  "notes": "First release: the ticker, spotlight, match detail with highlights, league tables, clubs to follow, and Football or Soccer wording."
+}
