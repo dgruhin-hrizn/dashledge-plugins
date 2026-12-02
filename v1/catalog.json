@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 50,
-  "generated": 1796246680,
-  "expires": 1798838680,
+  "sequence": 51,
+  "generated": 1796247635,
+  "expires": 1798839635,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -96,19 +96,19 @@
       "screenshots": [
         {
           "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-1.jpg",
-          "sha256": "b4085117e596c0da80061d4d587e30ee7b10dcdb70746866c3613a1466972179"
+          "sha256": "9808d36a31035490673278f9b22fc2b0e229578524b754b443499bd029fc27a7"
         },
         {
           "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-2.jpg",
-          "sha256": "6bd6f1a0bbe8c3623d783d66cfb58ac9f2dd7abaac3bb824362d824130dd1e95"
+          "sha256": "41f5d4f4bbe18d11f4ed5c950cd419701a590354b2e736cb262aed206eb8bcce"
         },
         {
           "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-3.jpg",
-          "sha256": "46886776aae28fe0265f387e58e7dd841d87e55a64f5367df22873993ffe5f9e"
+          "sha256": "1e2a7f363c0b6ee0f31329f607d120b75c14b94e93d2b72767a109456a1f16bb"
         },
         {
           "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-4.png",
-          "sha256": "a1e6e40792f5b227865b7b03fddfb3013ae364f91c5dd9d01519c9d90304a019"
+          "sha256": "28ba406a76f720a90621ca98ec9aad4c2e754807343ff3f3ade749efca503e68"
         }
       ],
       "versions": [
