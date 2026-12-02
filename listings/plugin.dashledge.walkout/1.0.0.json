@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.walkout",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "walkout-v1.0.0",
+    "asset": "walkout-1.0.0.zip"
+  },
+  "sha256": "8c8780636da6c34636c5d2cf093bb6c3c18ffa8d39c6a3713b24193aeba1b43b",
+  "summary": "Fight night: UFC and PFL cards with a countdown, live rounds, results by method and the tale of the tape.",
+  "screenshots": [
+    "fight-week.png",
+    "live.png",
+    "results.png",
+    "tile.png"
+  ],
+  "notes": "First release: the poster with countdown and running order, live rounds, results by method with judges' cards, the tale of the tape, and hidden results."
+}
