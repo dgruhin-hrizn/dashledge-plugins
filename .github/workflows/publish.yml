@@ -1,6 +1,8 @@
 # Builds and signs the Marketplace catalog, then publishes it to GitHub Pages from the
 # gh-pages branch. It runs on every merge and weekly, so the catalog is re-signed
 # before it expires and a stale copy can't hide pulled versions for long.
+# A merge also rebuilds dashledge.com, whose Marketplace page reads the listings here at build
+# time, so a newly listed or pulled plugin shows there within minutes.
 name: Publish catalog
 
 on:
@@ -64,3 +66,17 @@ jobs:
           git add -A
           git commit --quiet -m "Publish catalog $(jq .sequence v1/catalog.json)"
           git push origin gh-pages
+      # VERCEL_SITE_DEPLOY_HOOK is the dashledge.com Vercel project's deploy hook for `main`. It
+      # only starts a build of the site's own `main` and takes no input from here. The weekly
+      # re-sign changes no listing, so only merges and manual runs rebuild the site.
+      - name: Rebuild dashledge.com
+        if: github.event_name != 'schedule'
+        env:
+          HOOK: ${{ secrets.VERCEL_SITE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::warning::VERCEL_SITE_DEPLOY_HOOK is not set, so dashledge.com was not rebuilt."
+            exit 0
+          fi
+          curl --fail --silent --show-error --max-time 30 --retry 3 -X POST "$HOOK" -o /dev/null
+          echo "Started a dashledge.com production build."
