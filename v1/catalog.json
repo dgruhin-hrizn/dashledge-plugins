@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 45,
-  "generated": 1796231364,
-  "expires": 1798823364,
+  "sequence": 46,
+  "generated": 1796233752,
+  "expires": 1798825752,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -78,6 +78,99 @@
           ],
           "notes": "First release. Protection with Pause for 1 minute, 10 minutes or an hour, Resume and the switch; AdGuard Home's four cards, a queries chart and the average processing time; top blocked domains and clients, upstreams and the query log; several servers summed in one placement; AdGuard Home 1.0 and Classic looks, each light and dark.",
           "published": 1796214983
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.audiobookshelf",
+      "publisher": "dgruhin-hrizn",
+      "title": "Audiobookshelf",
+      "summary": "Play Audiobookshelf books and podcasts on this Mac, with chapters, speed and sleep, beside who's listening and Continue Listening.",
+      "category": "Music & media",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/audiobookshelf",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.audiobookshelf/1.1.0.svg",
+        "sha256": "5043d5c436467542e91d573e1b33d3447ee9d0d37bba43c0d1b7d0c3c267be12"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.audiobookshelf/1.1.0-1.jpg",
+          "sha256": "937ac886a8eba173814e814f11cb9128ed0fad46175663a29bd10f012fcb8307"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.audiobookshelf/1.1.0-2.png",
+          "sha256": "a1e6e40792f5b227865b7b03fddfb3013ae364f91c5dd9d01519c9d90304a019"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "path": "packages/plugin.dashledge.audiobookshelf/1.1.0.zip",
+          "sha256": "90a35e26e5dc22cb1081ec21c9274d3965a21cec0b711a3e506c2ccf730bbf2a",
+          "size": 68511,
+          "minAppVersion": "0.31.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "bookmark"
+            },
+            {
+              "kind": "command",
+              "value": "finish"
+            },
+            {
+              "kind": "command",
+              "value": "prepare"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/items/*/cover"
+            },
+            {
+              "kind": "media",
+              "value": "api/items/*/file/*"
+            },
+            {
+              "kind": "permission",
+              "value": "audio"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Needs Dashledge 0.31.0 for its audio player. Plays books and podcast episodes on this Mac, streamed as they play: Resume and Play, chapter and 15- and 30-second skips, speed, a sleep timer, bookmarks and Mark finished. Audiobookshelf gets a playback session synced about every 15 seconds, so your other apps keep your place. Two looks: Now Playing, with the book on stage, Continue listening and this week's listening; and Library, with large covers, a detail sheet and a mini player. Shows who else is listening. Light, dark or black, like Audiobookshelf's own themes.",
+          "published": 1796233752
         }
       ]
     },
