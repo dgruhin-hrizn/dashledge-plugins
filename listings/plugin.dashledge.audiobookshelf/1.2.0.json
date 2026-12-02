@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.audiobookshelf",
+  "version": "1.2.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "audiobookshelf-v1.2.0",
+    "asset": "audiobookshelf-1.2.0.zip"
+  },
+  "sha256": "f53b0e3084ba6ebf45d20e4960e082d8766c9df51d41ff9a6ee7775b1d7a0cf3",
+  "summary": "Play Audiobookshelf books and podcasts on this Mac, with chapters, speed and sleep, beside who's listening and Continue Listening.",
+  "notes": "Needs Dashledge 0.31.1. Books in any format play: what Dashledge can't play as it is, Audiobookshelf converts as it plays, and long M4B books with a large index now play. A button in the top bar switches between Now Playing and the Library. The Library browses every book by title, searches with Dashledge's keyboard, and opens a book's series, author or narrator. Contents: chapters, bookmarks you can rename and remove, and history to go back after a skip. Sleep at the end of the chapter, fading out. A little rewind on resume. Up next in the series when a book ends. A daily goal and streak beside This week. Stop keeps that book on the stage.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
