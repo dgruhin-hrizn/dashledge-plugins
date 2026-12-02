@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.ollama",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "ollama-v1.0.0",
+    "asset": "ollama-1.0.0.zip"
+  },
+  "sha256": "13939a4ee08b192f2658cca13cf7cecc045eadf5c60d92daee4ae28c4ea8ed97",
+  "summary": "What each of your Ollama servers has loaded, its memory on GPU and CPU and when it unloads, beside the models installed there.",
+  "notes": "First release. Loaded models per server with their size, GPU and CPU split, context and unload countdown, installed models with capabilities, size, family and age, Stop and Keep loaded, several servers per placement, and three looks, Dashboard (memory over the last hour, resident models with activity, tiles), Library and Terminal, each light and dark.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
