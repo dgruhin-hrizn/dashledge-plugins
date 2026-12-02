@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 43,
-  "generated": 1796219696,
-  "expires": 1798811696,
+  "sequence": 44,
+  "generated": 1796226246,
+  "expires": 1798818246,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -953,6 +953,95 @@
           ],
           "notes": "First release: live TV, two channels side by side, the channel guide with recording, what's streaming now, a streaming stats dashboard, and playlist and guide refreshes.",
           "published": 1795918386
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.docker",
+      "publisher": "dgruhin-hrizn",
+      "title": "Docker",
+      "summary": "Your Docker hosts’ containers by Compose project: state, health, uptime, restarts, CPU and memory, with Start, Stop and Restart.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/docker",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.docker/1.0.0.svg",
+        "sha256": "61e67d20c89c73a4376984140cddf75b90a2821315faba582b1210f3b302d4e6"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.docker/1.0.0-1.jpg",
+          "sha256": "a5dad113dbd97543f969f69294c06ddbb11beac14525a5fe182ad2c8d50f766a"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.docker/1.0.0-2.png",
+          "sha256": "d0b1fb6f6ad48464f835c5034a12da837e97d745a03e913fda79d3f4f7759dd1"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.docker/1.0.0.zip",
+          "sha256": "35985e2988c5d0d35dd7533dbafb4cb27faa849b31f5f0d649deff2e532029b9",
+          "size": 114889,
+          "minAppVersion": "0.30.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "reverse-proxy: basic"
+            },
+            {
+              "kind": "auth",
+              "value": "socket-proxy: none"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "restart"
+            },
+            {
+              "kind": "command",
+              "value": "start"
+            },
+            {
+              "kind": "command",
+              "value": "stop"
+            },
+            {
+              "kind": "connectionType",
+              "value": "reverse-proxy"
+            },
+            {
+              "kind": "connectionType",
+              "value": "socket-proxy"
+            },
+            {
+              "kind": "connections",
+              "value": "4"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Containers by Compose project with state, health, uptime, restarts, CPU and memory; each host's counts, engine and disk use; Start, Stop and Restart with a second tap for Stop and Restart; several hosts side by side; Containers and Tiles looks, each light and dark.",
+          "published": 1796226246
         }
       ]
     },
