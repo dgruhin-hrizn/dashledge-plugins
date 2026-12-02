@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.scorebug",
+  "version": "1.3.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "scorebug-v1.3.1",
+    "asset": "scorebug-1.3.1.zip"
+  },
+  "sha256": "d0ec6b30ad3fad748be690262bebaa44cb3cb93aef9d3b3f52e9a2b52a423692",
+  "summary": "Live NFL, NBA, WNBA, NHL, MLB and college scores: a broadcast-style ticker, the closest games, and game detail with highlights.",
+  "screenshots": [
+    "ticker-1.3.1.jpg",
+    "detail.jpg",
+    "tile.png"
+  ],
+  "notes": "Wording updates in the widget and its settings. No new permissions."
+}

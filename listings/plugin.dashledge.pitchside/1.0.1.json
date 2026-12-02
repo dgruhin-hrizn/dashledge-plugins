@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.pitchside",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "pitchside-v1.0.1",
+    "asset": "pitchside-1.0.1.zip"
+  },
+  "sha256": "52393932d0ba5dc9d74645f63ee1998a8e34e3c4f9ddcebda8c27d4c1d2c6c5b",
+  "summary": "Live football scores: Premier League, LaLiga, Bundesliga, Serie A, Ligue 1, MLS and Europe, with tables and highlights.",
+  "screenshots": [
+    "matchday.png",
+    "match-centre-1.0.1.png",
+    "table.png",
+    "tile.png"
+  ],
+  "notes": "Wording updates in the widget and its settings. No new permissions."
+}
