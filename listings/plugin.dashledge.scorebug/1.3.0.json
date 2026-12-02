@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.scorebug",
+  "version": "1.3.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "scorebug-v1.3.0",
+    "asset": "scorebug-1.3.0.zip"
+  },
+  "sha256": "df1e6c8d7acbfa4f95fd13ba7549f71882f21ffbf0062fd7872c29ac4266e798",
+  "summary": "Live NFL, NBA, WNBA, NHL, MLB and college scores from ESPN: a broadcast-style ticker, the closest games, and game detail with highlights.",
+  "screenshots": [
+    "ticker.jpg",
+    "detail.jpg",
+    "tile.png"
+  ],
+  "notes": "The WNBA and Division I women's college basketball. Both are off until you turn them on under Leagues, each with its own Favorite teams list: every WNBA team, and the women's college teams playing today, ranked first. Women's college games follow the College games setting. A league between seasons no longer shows its last final for months: it says so and asks ESPN twice a day."
+}
