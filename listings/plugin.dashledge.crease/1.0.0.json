@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.crease",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "crease-v1.0.0",
+    "asset": "crease-1.0.0.zip"
+  },
+  "sha256": "3f1928408bc51cf07d6f1ae543b705a68e762aac8f974f448ed2b9aae9442f9c",
+  "summary": "Live lacrosse: the PLL, the NLL and NCAA men's and women's, with quarters, polls, standings and highlights.",
+  "screenshots": [
+    "pll-live.png",
+    "nll-night.png",
+    "sideline-paper.png",
+    "tile.png"
+  ],
+  "notes": "First release: the PLL, NLL and NCAA men's and women's lacrosse; the featured game with its quarters, results and fixtures, college rankings and polls, standings, highlights with two-point goals marked, teams to follow, the off-season, and three looks (Night Crease, Sideline Paper and Stick)."
+}

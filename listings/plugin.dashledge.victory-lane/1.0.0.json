@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.victory-lane",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "victory-lane-v1.0.0",
+    "asset": "victory-lane-1.0.0.zip"
+  },
+  "sha256": "566da31e764e34f29a1fd5211109f8e0b1a4cd387b098b65c43aa0ae14b29739",
+  "summary": "IndyCar and NASCAR from a free public sports feed: countdown to green, the running order in big car numbers, results and points.",
+  "screenshots": [
+    "countdown.png",
+    "live.png",
+    "indy-500.png",
+    "tile.png"
+  ],
+  "notes": "First release: IndyCar, Cup, O'Reilly and Truck series in three looks."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.gainline",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "gainline-v1.0.0",
+    "asset": "gainline-1.0.0.zip"
+  },
+  "sha256": "81a0b524964caf3743c8b17398b1bed404d3d99d48c61f68b525e6059150cab8",
+  "summary": "Live rugby union and league: Six Nations, Premiership, URC, Top 14, Super Rugby, NRL and more, with sin-bins and tables.",
+  "screenshots": [
+    "chalk.png",
+    "clubhouse.png",
+    "rugby-league.png",
+    "tile.png"
+  ],
+  "notes": "First release. Live rugby union and the NRL, with tries, kicks, sin-bins, tables, line-ups, teams to follow, and three looks: Chalk, Clubhouse and Programme."
+}
