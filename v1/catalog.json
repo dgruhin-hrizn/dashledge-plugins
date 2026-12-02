@@ -1,9 +1,86 @@
 {
   "schema": 1,
-  "sequence": 40,
-  "generated": 1796190723,
-  "expires": 1798782723,
+  "sequence": 41,
+  "generated": 1796214983,
+  "expires": 1798806983,
   "plugins": [
+    {
+      "id": "plugin.dashledge.adguard-home",
+      "publisher": "dgruhin-hrizn",
+      "title": "AdGuard Home",
+      "summary": "AdGuard Home's protection with timed pauses, its 24-hour queries and blocks, top domains and clients, upstreams and query log.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/adguard-home",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.adguard-home/1.0.0.svg",
+        "sha256": "32815352467bd91eb86dd54652b4a6e846f8fba9a2e2cab3e33cba51e117c5ab"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.adguard-home/1.0.0-1.png",
+          "sha256": "f7904c8107c42b7eb9d692b1e95098dd481c884c996d24596d0ed9dcf25da11d"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.adguard-home/1.0.0-2.png",
+          "sha256": "96254b81e674505a6ffc95e079796e88ea9a50138ef542d4aeb7c3b13bf8529c"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.adguard-home/1.0.0-3.png",
+          "sha256": "2918df8c3cd83f8e55faa05428a0e9ab4a556ccd6612856e68cad1f046bd7970"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.adguard-home/1.0.0-4.png",
+          "sha256": "7364a891defa19dc608af622e64da1a56beaa1d776933ff8304e144259f3115b"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.adguard-home/1.0.0.zip",
+          "sha256": "05934995d2805a3806af0c40eea6917224a2e494da0f207aca9f626f09f2b700",
+          "size": 85412,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "basic"
+            },
+            {
+              "kind": "command",
+              "value": "pause"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "resume"
+            },
+            {
+              "kind": "connections",
+              "value": "4"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Protection with Pause for 1 minute, 10 minutes or an hour, Resume and the switch; AdGuard Home's four cards, a queries chart and the average processing time; top blocked domains and clients, upstreams and the query log; several servers summed in one placement; AdGuard Home 1.0 and Classic looks, each light and dark.",
+          "published": 1796214983
+        }
+      ]
+    },
     {
       "id": "plugin.dashledge.caseta",
       "publisher": "dgruhin-hrizn",
