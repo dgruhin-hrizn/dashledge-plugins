@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.tautulli",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "tautulli-v1.0.0",
+    "asset": "tautulli-1.0.0.zip"
+  },
+  "sha256": "bb1e1edba53ac5297a728d870fee6a15eee96c69f4031a7ac49aa50cd371a445",
+  "summary": "Plex activity from Tautulli: who's watching, direct play or transcode and why, bandwidth, plays over time, top users and titles.",
+  "notes": "First release. Needs Dashledge 0.29.0 for pinned image routes. Tautulli's home page on the Edge: activity cards with its detail lines (Direct Play, Direct Stream or Transcode and why, quality, container, video, audio, subtitles, location, bandwidth), watch statistics and recently added; or an Overview of streams, bandwidth and Tautulli's plays-by-date graph. Shows when Tautulli can't reach Plex. Dark like Tautulli, or light. Each placement chooses its look, appearance and whether user names show.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
