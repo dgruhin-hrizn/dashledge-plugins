@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 46,
-  "generated": 1796233752,
-  "expires": 1798825752,
+  "sequence": 47,
+  "generated": 1796233813,
+  "expires": 1798825813,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -1851,6 +1851,79 @@
       ]
     },
     {
+      "id": "plugin.dashledge.home-assistant",
+      "publisher": "dgruhin-hrizn",
+      "title": "Home Assistant",
+      "summary": "The Home Assistant entities you pick, as tiles by room: lights, climate, covers, locks, media, sensors with history, scenes and people.",
+      "category": "Home",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/home-assistant",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.home-assistant/1.0.0.svg",
+        "sha256": "cb549adebfa968ed7d121edea49fabe66da147086d6a3fe2e43b1068b807adfe"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.home-assistant/1.0.0-1.jpg",
+          "sha256": "b5edb1b5cb472b356ba1d841e79ce267e4f907153c0a1e39bff8bd748308c6c0"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.home-assistant/1.0.0-2.png",
+          "sha256": "2017f09cde2ac8d0172f92a3225d9d47e0af4c9389062d14dbb783a17f5d0e6e"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.home-assistant/1.0.0.zip",
+          "sha256": "3608220530ff82bd84b7d5adb0edfdccc20b78bb56aef5efc8b6d6dc6f2ca51c",
+          "size": 94205,
+          "minAppVersion": "0.31.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "call"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Needs Dashledge 0.31.0 for grouped, longer entity lists. Pick entities per placement from a searchable list grouped by area, in your own order. On the Edge: people and alert badges, a thermostat dial, the media player, light bars and a column per room; or Home Assistant's tiles, or its entities card. Lights, switches, fans, climate, covers, locks, media players, sensors with history, binary sensors, scenes, scripts, buttons and people. Taps call Home Assistant's services, and unlocking asks first. Connects with a long-lived access token. Dark or light.",
+          "published": 1796233813
+        }
+      ]
+    },
+    {
       "id": "plugin.dashledge.jellyseerr",
       "publisher": "dgruhin-hrizn",
       "title": "Jellyseerr",
@@ -2100,6 +2173,75 @@
           ],
           "notes": "First release: the weekend countdown and schedule with where to watch, race and qualifying timing towers, driver and team standings, the next race out of season, light and dark looks, and a spoiler-free option.",
           "published": 1796186013
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.ollama",
+      "publisher": "dgruhin-hrizn",
+      "title": "Ollama",
+      "summary": "What each of your Ollama servers has loaded, its memory on GPU and CPU and when it unloads, beside the models installed there.",
+      "category": "AI & development",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/ollama",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.ollama/1.0.0.svg",
+        "sha256": "b16b986e0caa3ec261e0c0b5722501f09475a0bb08f671fdd30fb06cd28b40d7"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.ollama/1.0.0-1.jpg",
+          "sha256": "8e4cdb05f95e8f3a4a0b2813bee4e8fd8eeae8b02b3ea27d6ba16e34af2a6e31"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.ollama/1.0.0-2.png",
+          "sha256": "1a1d42ffc71c65c4bbc99152c857e270f2db4006a907fa78d431fa746dc5aa55"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.ollama/1.0.0.zip",
+          "sha256": "13939a4ee08b192f2658cca13cf7cecc045eadf5c60d92daee4ae28c4ea8ed97",
+          "size": 39702,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "keep"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "stop"
+            },
+            {
+              "kind": "connections",
+              "value": "8"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Loaded models per server with their size, GPU and CPU split, context and unload countdown, installed models with capabilities, size, family and age, Stop and Keep loaded, several servers per placement, and three looks, Dashboard (memory over the last hour, resident models with activity, tiles), Library and Terminal, each light and dark.",
+          "published": 1796233813
         }
       ]
     },
@@ -4098,6 +4240,239 @@
           ],
           "notes": "First release. The latest download, upload and ping, with jitter, packet loss and server, beside a chart of the last 24 hours or 7 days. It marks results below your expected speeds, or Speedtest Tracker's own thresholds, and tells a failed, running, overdue or unreachable test apart. It can also run a test on request.",
           "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.status-wall",
+      "publisher": "dgruhin-hrizn",
+      "title": "Status Wall",
+      "summary": "The health of the services you rely on, on one wall: live status, incidents and maintenance from GitHub, AWS, Slack and more.",
+      "category": "AI & development",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/status-wall",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.status-wall/1.0.0.svg",
+        "sha256": "515815de8a6f933402608c9b65425b33ea7d5112e3304f18be8e5abfefcf42a4"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.status-wall/1.0.0-1.jpg",
+          "sha256": "e44535d60385500a2aca4de4d4e2d3e6f6ba5b483df31da929840aa49d1a64f5"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.status-wall/1.0.0-2.png",
+          "sha256": "017160b5446a89099c9098ee6ca2430557692202ac3cf5460568711cb9344897"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.status-wall/1.0.0.zip",
+          "sha256": "ab5a51c68fcdc3a6384764236eed1ca0399b649cb861d54ef7a019e0183c0f73",
+          "size": 29134,
+          "minAppVersion": "0.31.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "betterstack"
+            },
+            {
+              "kind": "connectionType",
+              "value": "instatus"
+            },
+            {
+              "kind": "connectionType",
+              "value": "statuspage"
+            },
+            {
+              "kind": "connections",
+              "value": "20"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://api.status.io"
+            },
+            {
+              "kind": "host",
+              "value": "https://bitbucket.status.atlassian.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://confluence.status.atlassian.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://discordstatus.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://health.aws.amazon.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://jira-software.status.atlassian.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://linearstatus.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://slack-status.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.1password.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.box.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.circleci.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.claude.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.cloud.google.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.digitalocean.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.dropbox.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.figma.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.flyio.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.grafana.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.hashicorp.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.heroku.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.mongodb.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.npmjs.org"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.openai.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.postman.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.render.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.sentry.io"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.supabase.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.tailscale.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://status.twilio.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://trello.status.atlassian.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://www.cloudflarestatus.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://www.dockerstatus.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://www.githubstatus.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://www.netlifystatus.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://www.notion-status.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://www.redditstatus.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://www.shopifystatus.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://www.vercel-status.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://www.zoomstatus.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. Needs Dashledge 0.31.0 for 48 connector hosts, optional connections and ordered, searchable lists. 39 built-in services in Statuspage, incident.io, status.io, Slack, Heroku, Google Cloud and AWS formats, plus your own Statuspage, incident.io, Instatus and Better Stack pages. Board, List and Spotlight looks in light and dark; tap a service for its incidents, maintenance and components. Each placement picks its services, their order, its look and its appearance.",
+          "published": 1796233813
         }
       ]
     },
