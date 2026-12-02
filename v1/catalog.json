@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 42,
-  "generated": 1796216732,
-  "expires": 1798808732,
+  "sequence": 43,
+  "generated": 1796219696,
+  "expires": 1798811696,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
