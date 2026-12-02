@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.audiobookshelf",
+  "version": "2.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "audiobookshelf-v2.0.0",
+    "asset": "audiobookshelf-2.0.0.zip"
+  },
+  "sha256": "c235b9bd1eb61cdf4a6063d7b2715728e3d7fa606eb4950298be065df4e77634",
+  "summary": "An audiobook player for Audiobookshelf: your library, series and authors, and chapters, bookmarks, speed and sleep, played on this Mac.",
+  "notes": "ChapterCue. On a wide placement, such as the whole Edge, the widget is a whole audiobook app: a rail of screens with your daily goal, Now Playing with the chapters, bookmarks and history beside it, a Library home with Continue listening cards in each cover's colour and the device each book last played on, a page for every book with its description, Series and Authors, Search, and a dock for what plays here. Read along, for books with a timed transcript (.vtt, .srt or .lrc) in their folder. The background and accent follow the cover. Speed up to 2.5×. Narrower placements keep the Now Playing and Library looks. Needs Dashledge 0.31.1.",
+  "screenshots": [
+    "chaptercue-now.jpg",
+    "chaptercue-library.jpg",
+    "chaptercue-book.jpg",
+    "compact.png"
+  ]
+}
