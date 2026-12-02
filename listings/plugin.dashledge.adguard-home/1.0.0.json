@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.adguard-home",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "adguard-home-v1.0.0",
+    "asset": "adguard-home-1.0.0.zip"
+  },
+  "sha256": "05934995d2805a3806af0c40eea6917224a2e494da0f207aca9f626f09f2b700",
+  "summary": "AdGuard Home's protection with timed pauses, its 24-hour queries and blocks, top domains and clients, upstreams and query log.",
+  "notes": "First release. Protection with Pause for 1 minute, 10 minutes or an hour, Resume and the switch; AdGuard Home's four cards, a queries chart and the average processing time; top blocked domains and clients, upstreams and the query log; several servers summed in one placement; AdGuard Home 1.0 and Classic looks, each light and dark.",
+  "screenshots": [
+    "edge.png",
+    "classic.png",
+    "paused.png",
+    "tile.png"
+  ]
+}
