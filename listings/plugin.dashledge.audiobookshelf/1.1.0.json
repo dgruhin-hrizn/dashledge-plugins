@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.audiobookshelf",
+  "version": "1.1.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "audiobookshelf-v1.1.0",
+    "asset": "audiobookshelf-1.1.0.zip"
+  },
+  "sha256": "90a35e26e5dc22cb1081ec21c9274d3965a21cec0b711a3e506c2ccf730bbf2a",
+  "summary": "Play Audiobookshelf books and podcasts on this Mac, with chapters, speed and sleep, beside who's listening and Continue Listening.",
+  "notes": "First release. Needs Dashledge 0.31.0 for its audio player. Plays books and podcast episodes on this Mac, streamed as they play: Resume and Play, chapter and 15- and 30-second skips, speed, a sleep timer, bookmarks and Mark finished. Audiobookshelf gets a playback session synced about every 15 seconds, so your other apps keep your place. Two looks: Now Playing, with the book on stage, Continue listening and this week's listening; and Library, with large covers, a detail sheet and a mini player. Shows who else is listening. Light, dark or black, like Audiobookshelf's own themes.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
