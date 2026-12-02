@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 37,
-  "generated": 1796186013,
-  "expires": 1798778013,
+  "sequence": 38,
+  "generated": 1796186059,
+  "expires": 1798778059,
   "plugins": [
     {
       "id": "plugin.dashledge.caseta",
@@ -2665,6 +2665,99 @@
       ]
     },
     {
+      "id": "plugin.dashledge.siren",
+      "publisher": "dgruhin-hrizn",
+      "title": "Siren",
+      "summary": "Live AFL scores from a free public feed: scores as goals.behinds (total), the quarter and margin, each round's fixtures and the ladder.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/siren",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.siren/1.0.0.svg",
+        "sha256": "85d558bb8a45c8897bfeac048a01a01a928f02bdb6578d9f3d936ca28639de05"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.siren/1.0.0-1.png",
+          "sha256": "c754ce2bc26fd244b1fdc2e8413828a2f32b30cdf3e23017f65b03d5b51cb95c"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.siren/1.0.0-2.png",
+          "sha256": "ff9a7836e425f09794a40ec072b878fc6e827d8082b19470a91e1554bc6f4efe"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.siren/1.0.0-3.png",
+          "sha256": "2290a2bcd3653d633ca0ffffd589b6759c835163223f18fa55efe872b7e59fb5"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.siren/1.0.0-4.png",
+          "sha256": "4c29eb70daf757e08fea377ba748ed0bbe38a93125eff1aa40589225640eb88f"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.siren/1.0.0.zip",
+          "sha256": "9d816aa62e459d404fa8eabf956c22fa74ea564d5392ffe27c2183c49c0c8694",
+          "size": 36944,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/afl/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/afl/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. AFL scores in goals.behinds (total), the quarter, the clock and the margin. Each round's fixtures, the ladder with its finals lines, a margin worm, match detail, clubs to follow and the off-season. Three looks: Big Ground, The Oval and Match-day Record.",
+          "published": 1796186059
+        }
+      ]
+    },
+    {
       "id": "plugin.dashledge.snmp",
       "publisher": "dgruhin-hrizn",
       "title": "SNMP Monitor",
@@ -3526,6 +3619,91 @@
           ],
           "notes": "First release. What's building with a live timer, recent deployments with failures flagged, and each project's production state, for every team the token can see. Rows open the deployment in the browser, and each placement chooses its teams, projects and whether previews show.",
           "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.walkout",
+      "publisher": "dgruhin-hrizn",
+      "title": "Walkout",
+      "summary": "Fight night: UFC and PFL cards with a countdown, live rounds, results by method and the tale of the tape.",
+      "category": "Sports",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/walkout",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.walkout/1.0.0.svg",
+        "sha256": "9009c3d44e16249a4beaacead5f5195297de8ad49f3316ad3e9d6ea74eb2fc15"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.walkout/1.0.0-1.png",
+          "sha256": "b4e37d34a27e0cb437b3d34deaa2e0b5006822dc4b7418e8005e71eb9007a992"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.walkout/1.0.0-2.png",
+          "sha256": "3d651c6589807f625a5dd40ff63a2598b232b7684446eb40ecccf7a6c268167c"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.walkout/1.0.0-3.png",
+          "sha256": "892763fd1e54e00770d50d365f971577ee58518f1114ac240c73eb20a9312229"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.walkout/1.0.0-4.png",
+          "sha256": "b33c58374b31c99b116c0605101d9b6b1d4aafd0f051f4d076864f29696275ac"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.walkout/1.0.0.zip",
+          "sha256": "8c8780636da6c34636c5d2cf093bb6c3c18ffa8d39c6a3713b24193aeba1b43b",
+          "size": 26292,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/headshots/mma/players/full/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/countries/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release: the poster with countdown and running order, live rounds, results by method with judges' cards, the tale of the tape, and hidden results.",
+          "published": 1796186059
         }
       ]
     },
