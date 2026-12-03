@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.home-assistant",
+  "version": "2.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "home-assistant-v2.0.0",
+    "asset": "home-assistant-2.0.0.zip"
+  },
+  "sha256": "1fa24a49d75589158280e4230ebb4170905daa3b34e58b97eb87bc034011db53",
+  "summary": "Home Assistant rooms as tabs, a Favorites tab of rooms and groups you make, and your scenes: lights, climate, media and switches.",
+  "notes": "Redesigned around rooms. Needs Dashledge 0.33.0. A rail lists Favorites, each room in Home Assistant's order with what's on and its temperature, and Scenes. A room shows its lights as brightness bars, its thermostat dial, what's playing, its switches and its sensors; a device's own settings, such as a speaker's Loudness switch, are folded away. Favorites holds rooms you pin and groups you make, such as Movie night. Long-press anything to add it to a group or hide it. Pictures set in Home Assistant show on their tiles. New widget color and accent settings, and larger sizes for the Edge. 1.0's entity list doesn't carry over: placements open on their rooms with Favorites empty.",
+  "screenshots": [
+    "favorites.jpg",
+    "compact-rooms.png"
+  ]
+}
