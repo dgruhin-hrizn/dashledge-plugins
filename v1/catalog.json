@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 51,
-  "generated": 1796247635,
-  "expires": 1798839635,
+  "sequence": 52,
+  "generated": 1796307764,
+  "expires": 1798899764,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -2187,25 +2187,105 @@
       "id": "plugin.dashledge.home-assistant",
       "publisher": "dgruhin-hrizn",
       "title": "Home Assistant",
-      "summary": "The Home Assistant entities you pick, as tiles by room: lights, climate, covers, locks, media, sensors with history, scenes and people.",
+      "summary": "Home Assistant rooms as tabs, a Favorites tab of rooms and groups you make, and your scenes: lights, climate, media and switches.",
       "category": "Home",
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/home-assistant",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.home-assistant/1.0.0.svg",
+        "path": "icons/plugin.dashledge.home-assistant/2.0.0.svg",
         "sha256": "cb549adebfa968ed7d121edea49fabe66da147086d6a3fe2e43b1068b807adfe"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.home-assistant/1.0.0-1.jpg",
-          "sha256": "b5edb1b5cb472b356ba1d841e79ce267e4f907153c0a1e39bff8bd748308c6c0"
+          "path": "screenshots/plugin.dashledge.home-assistant/2.0.0-1.jpg",
+          "sha256": "d4b4a0a16bb21ddda5be85eff931f291d1cfd9153a241499d8be942ba6ac81ee"
         },
         {
-          "path": "screenshots/plugin.dashledge.home-assistant/1.0.0-2.png",
-          "sha256": "2017f09cde2ac8d0172f92a3225d9d47e0af4c9389062d14dbb783a17f5d0e6e"
+          "path": "screenshots/plugin.dashledge.home-assistant/2.0.0-2.png",
+          "sha256": "3cc29866c3ddbd5209d8fdf3b337cd95c5db985be69ab2d29fbb94f63433fe8a"
         }
       ],
       "versions": [
+        {
+          "version": "2.0.0",
+          "path": "packages/plugin.dashledge.home-assistant/2.0.0.zip",
+          "sha256": "1fa24a49d75589158280e4230ebb4170905daa3b34e58b97eb87bc034011db53",
+          "size": 104440,
+          "minAppVersion": "0.33.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "call"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/image/serve/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "api/image_proxy/*"
+            },
+            {
+              "kind": "image",
+              "value": "api/media_player_proxy/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*/*/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Redesigned around rooms. Needs Dashledge 0.33.0. A rail lists Favorites, each room in Home Assistant's order with what's on and its temperature, and Scenes. A room shows its lights as brightness bars, its thermostat dial, what's playing, its switches and its sensors; a device's own settings, such as a speaker's Loudness switch, are folded away. Favorites holds rooms you pin and groups you make, such as Movie night. Long-press anything to add it to a group or hide it. Pictures set in Home Assistant show on their tiles. New widget color and accent settings, and larger sizes for the Edge. 1.0's entity list doesn't carry over: placements open on their rooms with Favorites empty.",
+          "published": 1796307764
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.home-assistant/1.0.0.zip",
