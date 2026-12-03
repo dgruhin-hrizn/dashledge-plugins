@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 54,
-  "generated": 1796315141,
-  "expires": 1798907141,
+  "sequence": 55,
+  "generated": 1796328338,
+  "expires": 1798920338,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -2192,20 +2192,100 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/home-assistant",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.home-assistant/2.0.2.svg",
+        "path": "icons/plugin.dashledge.home-assistant/2.0.3.svg",
         "sha256": "cb549adebfa968ed7d121edea49fabe66da147086d6a3fe2e43b1068b807adfe"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.home-assistant/2.0.2-1.jpg",
+          "path": "screenshots/plugin.dashledge.home-assistant/2.0.3-1.jpg",
           "sha256": "d4b4a0a16bb21ddda5be85eff931f291d1cfd9153a241499d8be942ba6ac81ee"
         },
         {
-          "path": "screenshots/plugin.dashledge.home-assistant/2.0.2-2.png",
+          "path": "screenshots/plugin.dashledge.home-assistant/2.0.3-2.png",
           "sha256": "3cc29866c3ddbd5209d8fdf3b337cd95c5db985be69ab2d29fbb94f63433fe8a"
         }
       ],
       "versions": [
+        {
+          "version": "2.0.3",
+          "path": "packages/plugin.dashledge.home-assistant/2.0.3.zip",
+          "sha256": "d368ecad162df89dd8bf470334b37cf6eeefc62b14231516c408af94283211f8",
+          "size": 106955,
+          "minAppVersion": "0.33.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "call"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/image/serve/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "api/image_proxy/*"
+            },
+            {
+              "kind": "image",
+              "value": "api/media_player_proxy/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*/*/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Taps and slider changes show at once. A switch or light flips the moment you tap it, and a slider stays where you let go instead of jumping back. If Home Assistant refuses or nothing changes within 8 seconds, the control goes back to what Home Assistant reports. Needs Dashledge 0.33.0.",
+          "published": 1796328338
+        },
         {
           "version": "2.0.2",
           "path": "packages/plugin.dashledge.home-assistant/2.0.2.zip",
