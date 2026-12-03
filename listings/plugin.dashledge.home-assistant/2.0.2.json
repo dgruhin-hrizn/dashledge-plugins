@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.home-assistant",
+  "version": "2.0.2",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "home-assistant-v2.0.2",
+    "asset": "home-assistant-2.0.2.zip"
+  },
+  "sha256": "21ca3929cbd6bb4f39c27b0af0df7297cfe50cb6a0b0695560dceb770421ad9a",
+  "summary": "Home Assistant rooms as tabs, a Favorites tab of rooms and groups you make, and your scenes: lights, climate, media and switches.",
+  "notes": "Light and volume sliders follow your finger on the Edge, and dragging one no longer swipes to another page. Tap a slider to set it where you tap. With Dashledge 0.33.1, dragging up or down over a slider scrolls the list. Needs Dashledge 0.33.0.",
+  "screenshots": [
+    "favorites.jpg",
+    "compact-rooms.png"
+  ]
+}
