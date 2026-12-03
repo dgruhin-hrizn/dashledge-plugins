@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.home-assistant",
+  "version": "2.0.3",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "home-assistant-v2.0.3",
+    "asset": "home-assistant-2.0.3.zip"
+  },
+  "sha256": "d368ecad162df89dd8bf470334b37cf6eeefc62b14231516c408af94283211f8",
+  "summary": "Home Assistant rooms as tabs, a Favorites tab of rooms and groups you make, and your scenes: lights, climate, media and switches.",
+  "notes": "Taps and slider changes show at once. A switch or light flips the moment you tap it, and a slider stays where you let go instead of jumping back. If Home Assistant refuses or nothing changes within 8 seconds, the control goes back to what Home Assistant reports. Needs Dashledge 0.33.0.",
+  "screenshots": [
+    "favorites.jpg",
+    "compact-rooms.png"
+  ]
+}
