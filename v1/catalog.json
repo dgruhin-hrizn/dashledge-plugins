@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 52,
-  "generated": 1796307764,
-  "expires": 1798899764,
+  "sequence": 53,
+  "generated": 1796311785,
+  "expires": 1798903785,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -2192,20 +2192,100 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/home-assistant",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.home-assistant/2.0.0.svg",
+        "path": "icons/plugin.dashledge.home-assistant/2.0.1.svg",
         "sha256": "cb549adebfa968ed7d121edea49fabe66da147086d6a3fe2e43b1068b807adfe"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.home-assistant/2.0.0-1.jpg",
+          "path": "screenshots/plugin.dashledge.home-assistant/2.0.1-1.jpg",
           "sha256": "d4b4a0a16bb21ddda5be85eff931f291d1cfd9153a241499d8be942ba6ac81ee"
         },
         {
-          "path": "screenshots/plugin.dashledge.home-assistant/2.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.home-assistant/2.0.1-2.png",
           "sha256": "3cc29866c3ddbd5209d8fdf3b337cd95c5db985be69ab2d29fbb94f63433fe8a"
         }
       ],
       "versions": [
+        {
+          "version": "2.0.1",
+          "path": "packages/plugin.dashledge.home-assistant/2.0.1.zip",
+          "sha256": "8db5a924d71b777b8177b2e23e5761750e76d9559434c7c785691009df2dde44",
+          "size": 104861,
+          "minAppVersion": "0.33.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "call"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/image/serve/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "api/image_proxy/*"
+            },
+            {
+              "kind": "image",
+              "value": "api/media_player_proxy/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*/*/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Scrolling no longer opens Add to group. On the Edge a scroll could last past the hold, so any scroll now cancels it, and a hold takes about a second. Add to group and Hide are also in each thing's details, by tap. Rooms in the rail no longer react to a hold; pin a room with Pin on its tab. Needs Dashledge 0.33.0.",
+          "published": 1796311785
+        },
         {
           "version": "2.0.0",
           "path": "packages/plugin.dashledge.home-assistant/2.0.0.zip",
