@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.home-assistant",
+  "version": "2.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "home-assistant-v2.0.1",
+    "asset": "home-assistant-2.0.1.zip"
+  },
+  "sha256": "8db5a924d71b777b8177b2e23e5761750e76d9559434c7c785691009df2dde44",
+  "summary": "Home Assistant rooms as tabs, a Favorites tab of rooms and groups you make, and your scenes: lights, climate, media and switches.",
+  "notes": "Scrolling no longer opens Add to group. On the Edge a scroll could last past the hold, so any scroll now cancels it, and a hold takes about a second. Add to group and Hide are also in each thing's details, by tap. Rooms in the rail no longer react to a hold; pin a room with Pin on its tab. Needs Dashledge 0.33.0.",
+  "screenshots": [
+    "favorites.jpg",
+    "compact-rooms.png"
+  ]
+}
