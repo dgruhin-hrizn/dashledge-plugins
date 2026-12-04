@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.sonos",
+  "version": "1.1.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "sonos-v1.1.0",
+    "asset": "sonos-1.1.0.zip"
+  },
+  "sha256": "5bc3762afcd0b06f4bc9eea3a6e3d3bc67f1cee02fd5c135bff65d2a6748b63d",
+  "summary": "Every room on your Sonos system: now playing, grouping, volume, queue, favorites, search and sound settings, all on your network.",
+  "notes": "Adds Search. Needs Dashledge 0.35.0. Search TuneIn radio with no account, or sign in to Spotify once and search its songs, albums, artists and playlists. Matches appear beside the keyboard as you type; tap one to play it in the room you're controlling. Your Spotify sign-in stays in Dashledge and is never shown to the plugin.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
