@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 56,
-  "generated": 1796359370,
-  "expires": 1798951370,
+  "sequence": 57,
+  "generated": 1796395219,
+  "expires": 1798987219,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -4795,25 +4795,233 @@
       "id": "plugin.dashledge.sonos",
       "publisher": "dgruhin-hrizn",
       "title": "Sonos",
-      "summary": "Every room on your Sonos system: now playing, grouping, room-by-room volume, queue, favorites and sound settings, all on your network.",
+      "summary": "Every room on your Sonos system: now playing, grouping, volume, queue, favorites, search and sound settings, all on your network.",
       "category": "Music & media",
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/sonos",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.sonos/1.0.0.svg",
+        "path": "icons/plugin.dashledge.sonos/1.1.0.svg",
         "sha256": "3d7407396334f8de07787ebaaee9ef45f5eb8fb18587672e47e4321169dba474"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.sonos/1.0.0-1.jpg",
+          "path": "screenshots/plugin.dashledge.sonos/1.1.0-1.jpg",
           "sha256": "0f2878fe5cc84afb09ccbe40c16b94fbfd03b195a96b77924cca4f10eb792fa9"
         },
         {
-          "path": "screenshots/plugin.dashledge.sonos/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.sonos/1.1.0-2.png",
           "sha256": "a4d1a75b09e017282f08f393aa206bf0cb8c40e42042896bdf7262947ebab736"
         }
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "path": "packages/plugin.dashledge.sonos/1.1.0.zip",
+          "sha256": "5bc3762afcd0b06f4bc9eea3a6e3d3bc67f1cee02fd5c135bff65d2a6748b63d",
+          "size": 104504,
+          "minAppVersion": "0.35.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "apply"
+            },
+            {
+              "kind": "command",
+              "value": "group"
+            },
+            {
+              "kind": "command",
+              "value": "play"
+            },
+            {
+              "kind": "command",
+              "value": "queueEdit"
+            },
+            {
+              "kind": "command",
+              "value": "read"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "save"
+            },
+            {
+              "kind": "command",
+              "value": "setAlarm"
+            },
+            {
+              "kind": "command",
+              "value": "setSound"
+            },
+            {
+              "kind": "command",
+              "value": "sleep"
+            },
+            {
+              "kind": "command",
+              "value": "transport"
+            },
+            {
+              "kind": "command",
+              "value": "volume"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "discover",
+              "value": "_sonos._tcp:1400 (http, ws)"
+            },
+            {
+              "kind": "host",
+              "value": "https://cdn-profiles.tunein.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://cdn-radiotime-logos.tunein.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://e-cdns-images.dzcdn.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://i.scdn.co"
+            },
+            {
+              "kind": "host",
+              "value": "https://is1-ssl.mzstatic.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://is2-ssl.mzstatic.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://is3-ssl.mzstatic.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://is4-ssl.mzstatic.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://is5-ssl.mzstatic.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://legato.radiotime.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://lh3.googleusercontent.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://lrclib.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://m.media-amazon.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://resources.tidal.com"
+            },
+            {
+              "kind": "image",
+              "value": "getaa"
+            },
+            {
+              "kind": "image",
+              "value": "https://cdn-profiles.tunein.com/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://cdn-radiotime-logos.tunein.com/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://e-cdns-images.dzcdn.net/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://i.scdn.co/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://is1-ssl.mzstatic.com/image/thumb/*/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://is2-ssl.mzstatic.com/image/thumb/*/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://is3-ssl.mzstatic.com/image/thumb/*/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://is4-ssl.mzstatic.com/image/thumb/*/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://is5-ssl.mzstatic.com/image/thumb/*/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://lh3.googleusercontent.com/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://m.media-amazon.com/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://resources.tidal.com/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "musicService",
+              "value": "12 Spotify https://spotify-v5.ws.sonos.com/smapi"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "music.services"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Adds Search. Needs Dashledge 0.35.0. Search TuneIn radio with no account, or sign in to Spotify once and search its songs, albums, artists and playlists. Matches appear beside the keyboard as you type; tap one to play it in the room you're controlling. Your Spotify sign-in stays in Dashledge and is never shown to the plugin.",
+          "published": 1796395219
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.sonos/1.0.0.zip",
