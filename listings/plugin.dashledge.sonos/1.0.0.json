@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.sonos",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "sonos-v1.0.0",
+    "asset": "sonos-1.0.0.zip"
+  },
+  "sha256": "2248f150c9fc47f0faf60dfa9ff691649d2445bc7a5fd4ab7de45aa8c363ffcd",
+  "summary": "Every room on your Sonos system: now playing, grouping, room-by-room volume, queue, favorites and sound settings, all on your network.",
+  "notes": "First release. Needs Dashledge 0.34.0, which finds the speakers on your network with no setup and no account. Every room and group: now playing with the cover's colours, grouping, each room's volume, the queue (slide a track to remove it), favorites, playlists, browsing, TV and line-in, sound settings with profiles and presets, the sleep timer, alarms, lyrics and a StandBy clock. Hold a room for quick actions, or slide the cover to skip.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
