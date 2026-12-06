@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 57,
-  "generated": 1796395219,
-  "expires": 1798987219,
+  "sequence": 58,
+  "generated": 1796571979,
+  "expires": 1799163979,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -13,28 +13,72 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/adguard-home",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.adguard-home/1.0.0.svg",
+        "path": "icons/plugin.dashledge.adguard-home/1.0.1.svg",
         "sha256": "32815352467bd91eb86dd54652b4a6e846f8fba9a2e2cab3e33cba51e117c5ab"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.adguard-home/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.adguard-home/1.0.1-1.png",
           "sha256": "f7904c8107c42b7eb9d692b1e95098dd481c884c996d24596d0ed9dcf25da11d"
         },
         {
-          "path": "screenshots/plugin.dashledge.adguard-home/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.adguard-home/1.0.1-2.png",
           "sha256": "96254b81e674505a6ffc95e079796e88ea9a50138ef542d4aeb7c3b13bf8529c"
         },
         {
-          "path": "screenshots/plugin.dashledge.adguard-home/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.adguard-home/1.0.1-3.png",
           "sha256": "2918df8c3cd83f8e55faa05428a0e9ab4a556ccd6612856e68cad1f046bd7970"
         },
         {
-          "path": "screenshots/plugin.dashledge.adguard-home/1.0.0-4.png",
+          "path": "screenshots/plugin.dashledge.adguard-home/1.0.1-4.png",
           "sha256": "7364a891defa19dc608af622e64da1a56beaa1d776933ff8304e144259f3115b"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.adguard-home/1.0.1.zip",
+          "sha256": "af05b04e81da61aefc9cd45d2b82f755ca4d69053a3ba5e6f079e42396b2872a",
+          "size": 85491,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "basic"
+            },
+            {
+              "kind": "command",
+              "value": "pause"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "resume"
+            },
+            {
+              "kind": "connections",
+              "value": "4"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Connection help and the refused-password message say \"this computer\" instead of \"this Mac\", now that Dashledge also runs on Windows and Linux.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.adguard-home/1.0.0.zip",
@@ -85,33 +129,161 @@
       "id": "plugin.dashledge.audiobookshelf",
       "publisher": "dgruhin-hrizn",
       "title": "ChapterCue",
-      "summary": "An audiobook player for Audiobookshelf: your library, series and authors, and chapters, bookmarks, speed and sleep, played on this Mac.",
+      "summary": "An audiobook player for Audiobookshelf: your library, series and authors, and chapters, bookmarks, speed and sleep, played right here.",
       "category": "Music & media",
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/audiobookshelf",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.audiobookshelf/2.0.0.svg",
+        "path": "icons/plugin.dashledge.audiobookshelf/2.0.1.svg",
         "sha256": "5043d5c436467542e91d573e1b33d3447ee9d0d37bba43c0d1b7d0c3c267be12"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-1.jpg",
+          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.1-1.jpg",
           "sha256": "9808d36a31035490673278f9b22fc2b0e229578524b754b443499bd029fc27a7"
         },
         {
-          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-2.jpg",
+          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.1-2.jpg",
           "sha256": "41f5d4f4bbe18d11f4ed5c950cd419701a590354b2e736cb262aed206eb8bcce"
         },
         {
-          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-3.jpg",
+          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.1-3.jpg",
           "sha256": "1e2a7f363c0b6ee0f31329f607d120b75c14b94e93d2b72767a109456a1f16bb"
         },
         {
-          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.0-4.png",
+          "path": "screenshots/plugin.dashledge.audiobookshelf/2.0.1-4.png",
           "sha256": "28ba406a76f720a90621ca98ec9aad4c2e754807343ff3f3ade749efca503e68"
         }
       ],
       "versions": [
+        {
+          "version": "2.0.1",
+          "path": "packages/plugin.dashledge.audiobookshelf/2.0.1.zip",
+          "sha256": "19ce7e0e2e4b6d2646a5357e05565f8b1a9553af948508630f494210dd1f9af9",
+          "size": 106155,
+          "minAppVersion": "0.31.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "authors"
+            },
+            {
+              "kind": "command",
+              "value": "bookmark"
+            },
+            {
+              "kind": "command",
+              "value": "bookmarks"
+            },
+            {
+              "kind": "command",
+              "value": "books"
+            },
+            {
+              "kind": "command",
+              "value": "browse"
+            },
+            {
+              "kind": "command",
+              "value": "editBookmark"
+            },
+            {
+              "kind": "command",
+              "value": "finish"
+            },
+            {
+              "kind": "command",
+              "value": "history"
+            },
+            {
+              "kind": "command",
+              "value": "nextInSeries"
+            },
+            {
+              "kind": "command",
+              "value": "prepare"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "related"
+            },
+            {
+              "kind": "command",
+              "value": "restore"
+            },
+            {
+              "kind": "command",
+              "value": "series"
+            },
+            {
+              "kind": "command",
+              "value": "stream"
+            },
+            {
+              "kind": "command",
+              "value": "transcript"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/authors/*/image"
+            },
+            {
+              "kind": "image",
+              "value": "api/items/*/cover"
+            },
+            {
+              "kind": "media",
+              "value": "api/items/*/file/*"
+            },
+            {
+              "kind": "media",
+              "value": "hls/*/*"
+            },
+            {
+              "kind": "permission",
+              "value": "audio"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Says \"here\" and \"this computer\" instead of \"this Mac\", now that Dashledge also runs on Windows and Linux: \"Playing here\", \"Paused here\" and the connection form. Audiobookshelf's Sessions page lists the player as Dashledge, not as an Apple Mac.",
+          "published": 1796571979
+        },
         {
           "version": "2.0.0",
           "path": "packages/plugin.dashledge.audiobookshelf/2.0.0.zip",
@@ -431,20 +603,84 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/caseta",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.caseta/1.0.0.svg",
+        "path": "icons/plugin.dashledge.caseta/1.0.1.svg",
         "sha256": "1698491529f6a6a1c5aa2370f53c08c64794481858926595686d29ce508223b1"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.caseta/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.caseta/1.0.1-1.png",
           "sha256": "f6e82464dafd6c14dc41f365e02cafc0cf60591f4e4f52dc76ca596df7994a98"
         },
         {
-          "path": "screenshots/plugin.dashledge.caseta/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.caseta/1.0.1-2.png",
           "sha256": "ea2445bb65409338cbf70fc0d44d988cb4d327eb1a3248955d5b16ee2348c3a7"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.caseta/1.0.1.zip",
+          "sha256": "0bb625ce9177e4e89f18e6d376342120f8691bcaee555b1ae2e86542b92b795f",
+          "size": 25645,
+          "minAppVersion": "0.22.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "lutron-leap"
+            },
+            {
+              "kind": "command",
+              "value": "press"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "scene"
+            },
+            {
+              "kind": "command",
+              "value": "setFan"
+            },
+            {
+              "kind": "command",
+              "value": "setLevel"
+            },
+            {
+              "kind": "command",
+              "value": "shade"
+            },
+            {
+              "kind": "command",
+              "value": "toggle"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The pairing steps say \"this computer\" instead of \"this Mac\", now that Dashledge also runs on Windows and Linux.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.caseta/1.0.0.zip",
@@ -597,24 +833,68 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/clubhouse",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.clubhouse/1.0.0.svg",
+        "path": "icons/plugin.dashledge.clubhouse/1.0.1.svg",
         "sha256": "b7d8cadd038ea5aa3dc9c6e776a55aac923b7b4e411787a9765018af345a44a5"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.clubhouse/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.clubhouse/1.0.1-1.png",
           "sha256": "9da760c88838603a916df754c790ea13edd871d1c0c134938a109724aca7b4c4"
         },
         {
-          "path": "screenshots/plugin.dashledge.clubhouse/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.clubhouse/1.0.1-2.png",
           "sha256": "d9b5e3be5ccd16b91cf13e1b184a72a30683a0a50c0130f8b2844a487d2a1775"
         },
         {
-          "path": "screenshots/plugin.dashledge.clubhouse/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.clubhouse/1.0.1-3.png",
           "sha256": "875782385559ed7db62d46e79dc4be2f5196c507e0624d0aef638afce22bf4c2"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.clubhouse/1.0.1.zip",
+          "sha256": "b7951e77fdb28d67668d978b2dee73470eb9a3da215eaadb09a2d858a6efe8e0",
+          "size": 31925,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "card"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Says \"your computer's time zone\" instead of \"your Mac's\", now that Dashledge also runs on Windows and Linux. Its sans-serif fonts now fall back to the system's sans-serif, so off the Mac that text no longer turns into the browser's default serif.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.clubhouse/1.0.0.zip",
@@ -670,28 +950,120 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/crease",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.crease/1.0.0.svg",
+        "path": "icons/plugin.dashledge.crease/1.0.1.svg",
         "sha256": "775f878062133c5df9c5e1e56f032fe06ad534778aef2871b72779b6b5eb5b49"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.crease/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.crease/1.0.1-1.png",
           "sha256": "b7d72163f1b43bde525ec17da781dc9426616cf8582a55973bc97d3bca381fc5"
         },
         {
-          "path": "screenshots/plugin.dashledge.crease/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.crease/1.0.1-2.png",
           "sha256": "e1de6d0581ed4248adac2fb0fe7ce05c8e06ed6cab81232aeb20e17167584065"
         },
         {
-          "path": "screenshots/plugin.dashledge.crease/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.crease/1.0.1-3.png",
           "sha256": "c0409f2b10a24b8b9567fb656fa080fa57f94728486e96704fb02a52d8515689"
         },
         {
-          "path": "screenshots/plugin.dashledge.crease/1.0.0-4.png",
+          "path": "screenshots/plugin.dashledge.crease/1.0.1-4.png",
           "sha256": "f2b9cd571abea0e4974b7d49d4d5ce87c76cc86e98a405ca8a03864bacc51770"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.crease/1.0.1.zip",
+          "sha256": "cf0ad6b8596a194df55000e89c5cf6f9395c98599ae982f7bc8db9ae77585636",
+          "size": 39991,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/nll/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/nll/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/pll/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/pll/500/scoreboard/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The README says which fonts stand in on Windows and Linux, now that Dashledge also runs there.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.crease/1.0.0.zip",
@@ -795,10 +1167,62 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/crowdsec",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.crowdsec/1.4.0.svg",
+        "path": "icons/plugin.dashledge.crowdsec/1.4.1.svg",
         "sha256": "ffce729aab83abf484af5ac8e3580903c799c7c86d13fac80941d4b3b6d9ebb5"
       },
       "versions": [
+        {
+          "version": "1.4.1",
+          "path": "packages/plugin.dashledge.crowdsec/1.4.1.zip",
+          "sha256": "c968b14a347c189c79a75ad4fed5a00e42a5d5167ee533778ca17efd448be226",
+          "size": 343157,
+          "minAppVersion": "0.12.2",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"login\":{\"body\":\"json\",\"fields\":{\"machine_id\":\"{user}\",\"password\":\"{key}\"},\"path\":\"v1/watchers/login\",\"session\":{\"format\":\"Bearer {token}\",\"header\":\"Authorization\",\"token\":\"/token\"}}}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "set-home"
+            },
+            {
+              "kind": "command",
+              "value": "unban"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "speech"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Says \"this computer\" instead of \"this Mac\", now that Dashledge also runs on Windows and Linux: the time zone button and the connection steps. The spoken DEFCON option says it needs Dashledge's voice, which is on the Mac only for now.",
+          "published": 1796571979
+        },
         {
           "version": "1.4.0",
           "path": "packages/plugin.dashledge.crowdsec/1.4.0.zip",
@@ -947,24 +1371,64 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/deuce",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.deuce/1.0.0.svg",
+        "path": "icons/plugin.dashledge.deuce/1.0.1.svg",
         "sha256": "789c4d7980a87ffaf3046a9c7789ac10befde03775a802798682fdd815bdbbd4"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.deuce/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.deuce/1.0.1-1.png",
           "sha256": "baaae422dbe345378725793f016a799906a274db9c576473f66b4f39b5fac1ba"
         },
         {
-          "path": "screenshots/plugin.dashledge.deuce/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.deuce/1.0.1-2.png",
           "sha256": "9f23e35038e23d9f00e05952cc741c55a01cb1db10d139bf6ccbc6abfe809910"
         },
         {
-          "path": "screenshots/plugin.dashledge.deuce/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.deuce/1.0.1-3.png",
           "sha256": "431c173ab3cdbfc5e47658f3fbb10e664014c2a766ee85d6b615a9499d2d936d"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.deuce/1.0.1.zip",
+          "sha256": "a249677d39b8fe78a0f0e9123cf24d307b866609b0ec3123560d09e7f62ec8b8",
+          "size": 32560,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The README says which fonts stand in on Windows and Linux, now that Dashledge also runs there.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.deuce/1.0.0.zip",
@@ -1016,10 +1480,130 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/dispatcharr",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.dispatcharr/1.0.2.svg",
+        "path": "icons/plugin.dashledge.dispatcharr/1.0.3.svg",
         "sha256": "9204aeb401fadcae974677dad189870a931f575c0f1d9410be23b04ee432ca92"
       },
       "versions": [
+        {
+          "version": "1.0.3",
+          "path": "packages/plugin.dashledge.dispatcharr/1.0.3.zip",
+          "sha256": "18c783f1d102a39bb2dffcc2bad3f3a62f06f2947be489ae46181ca1851022d7",
+          "size": 86518,
+          "minAppVersion": "0.12.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-API-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "cancelRecording"
+            },
+            {
+              "kind": "command",
+              "value": "catalog"
+            },
+            {
+              "kind": "command",
+              "value": "details"
+            },
+            {
+              "kind": "command",
+              "value": "guide"
+            },
+            {
+              "kind": "command",
+              "value": "nextStream"
+            },
+            {
+              "kind": "command",
+              "value": "record"
+            },
+            {
+              "kind": "command",
+              "value": "refreshGuide"
+            },
+            {
+              "kind": "command",
+              "value": "refreshPlaylists"
+            },
+            {
+              "kind": "command",
+              "value": "remember"
+            },
+            {
+              "kind": "command",
+              "value": "stopChannel"
+            },
+            {
+              "kind": "command",
+              "value": "stopClient"
+            },
+            {
+              "kind": "command",
+              "value": "stopRecording"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://logos.json.schedulesdirect.org"
+            },
+            {
+              "kind": "image",
+              "value": "api/channels/logos/*/cache"
+            },
+            {
+              "kind": "image",
+              "value": "api/epg/programs/*/poster"
+            },
+            {
+              "kind": "image",
+              "value": "https://logos.json.schedulesdirect.org/stationLogos/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "tv proxy/ts/stream/{channel}?output_format={format}&skip_redirect=true (http)"
+            },
+            {
+              "kind": "stream",
+              "value": "tv-profile proxy/ts/stream/{channel}?output_format={format}&output_profile={profile}&skip_redirect=true (http)"
+            }
+          ],
+          "notes": "The reasons a picture isn't playing say \"this computer\" or \"here\" instead of \"this Mac\", since Dashledge runs on Windows and Linux too.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.2",
           "path": "packages/plugin.dashledge.dispatcharr/1.0.2.zip",
@@ -1391,28 +1975,92 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/docker",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.docker/1.1.0.svg",
+        "path": "icons/plugin.dashledge.docker/1.1.1.svg",
         "sha256": "61e67d20c89c73a4376984140cddf75b90a2821315faba582b1210f3b302d4e6"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.docker/1.1.0-1.jpg",
+          "path": "screenshots/plugin.dashledge.docker/1.1.1-1.jpg",
           "sha256": "26250f72edc766c063770c2015a72328a2b7540672471b2d0ac8be82a7f45928"
         },
         {
-          "path": "screenshots/plugin.dashledge.docker/1.1.0-2.jpg",
+          "path": "screenshots/plugin.dashledge.docker/1.1.1-2.jpg",
           "sha256": "073980fd565a7eb6e58db797d2a62dc8dd5ddd6dc0b60f5e603c212100f37823"
         },
         {
-          "path": "screenshots/plugin.dashledge.docker/1.1.0-3.jpg",
+          "path": "screenshots/plugin.dashledge.docker/1.1.1-3.jpg",
           "sha256": "490e4eaa921ce18ce4eef13ccc47a3a438085d6d0e58c2d22eab31563364dcec"
         },
         {
-          "path": "screenshots/plugin.dashledge.docker/1.1.0-4.png",
+          "path": "screenshots/plugin.dashledge.docker/1.1.1-4.png",
           "sha256": "a40b2effd4ca8c83a5ca60a234ae086fb10fee1a2e05446428483e8cb1771ac4"
         }
       ],
       "versions": [
+        {
+          "version": "1.1.1",
+          "path": "packages/plugin.dashledge.docker/1.1.1.zip",
+          "sha256": "c3ab3427a2f1e0bd37536a0cb4eb2b65d2181d2fb8ac4b1f33df9f68cc9fdb9b",
+          "size": 111969,
+          "minAppVersion": "0.30.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "reverse-proxy: basic"
+            },
+            {
+              "kind": "auth",
+              "value": "socket-proxy: none"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "restart"
+            },
+            {
+              "kind": "command",
+              "value": "start"
+            },
+            {
+              "kind": "command",
+              "value": "stop"
+            },
+            {
+              "kind": "connectionType",
+              "value": "reverse-proxy"
+            },
+            {
+              "kind": "connectionType",
+              "value": "socket-proxy"
+            },
+            {
+              "kind": "connections",
+              "value": "4"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Setup steps and this README work on any system: they say \"this computer\" instead of \"this Mac\", and say how to run the command and find the computer's address on Windows and Linux.",
+          "published": 1796571979
+        },
         {
           "version": "1.1.0",
           "path": "packages/plugin.dashledge.docker/1.1.0.zip",
@@ -1771,10 +2419,86 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/frigate",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.frigate/1.0.2.svg",
+        "path": "icons/plugin.dashledge.frigate/1.0.3.svg",
         "sha256": "bde5a66127a0f11546066efd2fdf64ce19112b1c9104fecf2d6632b246c11a86"
       },
       "versions": [
+        {
+          "version": "1.0.3",
+          "path": "packages/plugin.dashledge.frigate/1.0.3.zip",
+          "sha256": "d2481e1802b8f0c4758befd55645f4b7ca8dfeaee237a9a1fa27e786558fc3de",
+          "size": 36755,
+          "minAppVersion": "0.11.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "open: none"
+            },
+            {
+              "kind": "auth",
+              "value": "signin: {\"login\":{\"body\":\"json\",\"fields\":{\"password\":\"{key}\",\"user\":\"{user}\"},\"path\":\"api/login\",\"session\":\"cookie\"}}"
+            },
+            {
+              "kind": "command",
+              "value": "focus"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "open"
+            },
+            {
+              "kind": "connectionType",
+              "value": "signin"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/*/latest.jpg"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "live live/mse/api/ws?src={stream}"
+            }
+          ],
+          "notes": "The connection form and this page say \"this computer\" instead of \"this Mac\", and a self-signed certificate is pasted in the connection's **CA certificate** field instead of trusted in Keychain Access, so it works on Windows and Linux too.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.2",
           "path": "packages/plugin.dashledge.frigate/1.0.2.zip",
@@ -2014,28 +2738,84 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/gainline",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.gainline/1.0.0.svg",
+        "path": "icons/plugin.dashledge.gainline/1.0.1.svg",
         "sha256": "688129f9f10463289a8eee425280e3a0138bd8eea6dac374e47a3d539792c0c3"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.gainline/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.gainline/1.0.1-1.png",
           "sha256": "67650c3996e9a37fb5b016d3c177ed4ec80f8fe8d66069c1498271030a741da3"
         },
         {
-          "path": "screenshots/plugin.dashledge.gainline/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.gainline/1.0.1-2.png",
           "sha256": "5b2acf5d1026bb4f20f54e3f3e4206983be2bc78599bef2103f13a0acf1793a9"
         },
         {
-          "path": "screenshots/plugin.dashledge.gainline/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.gainline/1.0.1-3.png",
           "sha256": "39d8d11d27bb60a54b52a2378aeef554491b5e99e51b8c15129f84efceeb2007"
         },
         {
-          "path": "screenshots/plugin.dashledge.gainline/1.0.0-4.png",
+          "path": "screenshots/plugin.dashledge.gainline/1.0.1-4.png",
           "sha256": "accda7ff700c08ff5a264737bcf83d7ef7dfb4f52a86068aaebd85e50c170bce"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.gainline/1.0.1.zip",
+          "sha256": "ae75e0a4f0ac25a05165d4e2b6975daa4607833928134ce147bae3408be739f4",
+          "size": 33131,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The README says which fonts stand in on Windows and Linux, now that Dashledge also runs there.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.gainline/1.0.0.zip",
@@ -2192,20 +2972,100 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/home-assistant",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.home-assistant/2.0.3.svg",
+        "path": "icons/plugin.dashledge.home-assistant/2.0.4.svg",
         "sha256": "cb549adebfa968ed7d121edea49fabe66da147086d6a3fe2e43b1068b807adfe"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.home-assistant/2.0.3-1.jpg",
+          "path": "screenshots/plugin.dashledge.home-assistant/2.0.4-1.jpg",
           "sha256": "d4b4a0a16bb21ddda5be85eff931f291d1cfd9153a241499d8be942ba6ac81ee"
         },
         {
-          "path": "screenshots/plugin.dashledge.home-assistant/2.0.3-2.png",
+          "path": "screenshots/plugin.dashledge.home-assistant/2.0.4-2.png",
           "sha256": "3cc29866c3ddbd5209d8fdf3b337cd95c5db985be69ab2d29fbb94f63433fe8a"
         }
       ],
       "versions": [
+        {
+          "version": "2.0.4",
+          "path": "packages/plugin.dashledge.home-assistant/2.0.4.zip",
+          "sha256": "8ff963d3c48fc9b17f5b193b619e4ff7c41ef9c9bb3beab87046f153f9322386",
+          "size": 107012,
+          "minAppVersion": "0.33.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "call"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/image/serve/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "api/image_proxy/*"
+            },
+            {
+              "kind": "image",
+              "value": "api/media_player_proxy/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*/*/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The connection form and this page say \"this computer\" instead of \"this Mac\", since Dashledge runs on Windows and Linux too.",
+          "published": 1796571979
+        },
         {
           "version": "2.0.3",
           "path": "packages/plugin.dashledge.home-assistant/2.0.3.zip",
@@ -2838,20 +3698,64 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/ollama",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.ollama/1.0.0.svg",
+        "path": "icons/plugin.dashledge.ollama/1.0.1.svg",
         "sha256": "b16b986e0caa3ec261e0c0b5722501f09475a0bb08f671fdd30fb06cd28b40d7"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.ollama/1.0.0-1.jpg",
+          "path": "screenshots/plugin.dashledge.ollama/1.0.1-1.jpg",
           "sha256": "8e4cdb05f95e8f3a4a0b2813bee4e8fd8eeae8b02b3ea27d6ba16e34af2a6e31"
         },
         {
-          "path": "screenshots/plugin.dashledge.ollama/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.ollama/1.0.1-2.png",
           "sha256": "1a1d42ffc71c65c4bbc99152c857e270f2db4006a907fa78d431fa746dc5aa55"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.ollama/1.0.1.zip",
+          "sha256": "cc5a0c3328c96fa081ac92ae66cf73076c7c86fbe89bee6504544d8003e43b6d",
+          "size": 39769,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "keep"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "stop"
+            },
+            {
+              "kind": "connections",
+              "value": "8"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "This page says \"this computer\" instead of \"this Mac\", and which type stands in on Windows and Linux.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.ollama/1.0.0.zip",
@@ -2907,24 +3811,80 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/pavilion",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.pavilion/1.0.0.svg",
+        "path": "icons/plugin.dashledge.pavilion/1.0.1.svg",
         "sha256": "f9b2bc344584811634c749cde054cdb61230a6a1498951a5be4aaed10d341718"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.pavilion/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.pavilion/1.0.1-1.png",
           "sha256": "e942d2ccb5c1c1248ec1bbad1c8ebb1edb388184b5b51411858c54f94074ab00"
         },
         {
-          "path": "screenshots/plugin.dashledge.pavilion/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.pavilion/1.0.1-2.png",
           "sha256": "afcc38ea27490abe98ae077eb5aba50ae004a62b3ae3771a73131d4d7c02618f"
         },
         {
-          "path": "screenshots/plugin.dashledge.pavilion/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.pavilion/1.0.1-3.png",
           "sha256": "7b5acf894b33e856d8a062c49b61da974ef0c04d72551174940b48e56b47dece"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.pavilion/1.0.1.zip",
+          "sha256": "82b299ccc65aa20287beb95c4628212a8f32949435fb5de70aad3d37293f8690",
+          "size": 28443,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/cricket/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "This page says which type stands in on Windows and Linux.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.pavilion/1.0.0.zip",
@@ -2992,20 +3952,80 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/pihole",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.pihole/1.0.0.svg",
+        "path": "icons/plugin.dashledge.pihole/1.0.1.svg",
         "sha256": "21f5e94823a734855e2774e81028cdabe69ca1a69f6444a0d3a06bfb7bc14257"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.pihole/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.pihole/1.0.1-1.png",
           "sha256": "b65e1807f64dcedb78f629bb14a53c7b6d0bc28a8b7c2cbd884d0d10a5db0a4a"
         },
         {
-          "path": "screenshots/plugin.dashledge.pihole/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.pihole/1.0.1-2.png",
           "sha256": "95083dff68ad61b67714b0d9c6296c3975a17d6d45b76880c9efd856697b5199"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.pihole/1.0.1.zip",
+          "sha256": "eda59b8d113d7e498c9ea9ffb67b20291642851a03e0b1e5dce05c30d638d808",
+          "size": 66813,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "open: none"
+            },
+            {
+              "kind": "auth",
+              "value": "password: {\"login\":{\"body\":\"json\",\"fields\":{\"password\":\"{key}\"},\"path\":\"api/auth\",\"session\":{\"header\":\"X-FTL-SID\",\"token\":\"/session/sid\"}}}"
+            },
+            {
+              "kind": "command",
+              "value": "pause"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "resume"
+            },
+            {
+              "kind": "connectionType",
+              "value": "open"
+            },
+            {
+              "kind": "connectionType",
+              "value": "password"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The connection form and this page say \"this computer\" instead of \"this Mac\", since Dashledge runs on Windows and Linux too.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.pihole/1.0.0.zip",
@@ -3077,28 +4097,120 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/pitchside",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.pitchside/1.0.1.svg",
+        "path": "icons/plugin.dashledge.pitchside/1.0.2.svg",
         "sha256": "a7839220d8934247eedf2445ab14ce8b238e66ed0c3b191f0db4343a7f21cecc"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.pitchside/1.0.1-1.png",
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.2-1.png",
           "sha256": "f151830bf5e94e028ebdbf4323e38b13c0f509b05aa63270f557215e69c0f562"
         },
         {
-          "path": "screenshots/plugin.dashledge.pitchside/1.0.1-2.png",
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.2-2.png",
           "sha256": "990a0122068af9bcb49fb32059a25517824d6440a6c9df5f1c6d9848d7ab7d48"
         },
         {
-          "path": "screenshots/plugin.dashledge.pitchside/1.0.1-3.png",
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.2-3.png",
           "sha256": "529b76da3178e2ef3158baf00e158f4cda5b42f651281f331cff791cac33fd90"
         },
         {
-          "path": "screenshots/plugin.dashledge.pitchside/1.0.1-4.png",
+          "path": "screenshots/plugin.dashledge.pitchside/1.0.2-4.png",
           "sha256": "e67ff20b289567be85c0e267eda4737ecb81b7cefda0c87baff7653f2082e4fb"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.2",
+          "path": "packages/plugin.dashledge.pitchside/1.0.2.zip",
+          "sha256": "22a68c80a221a2d17ab4a7cbb1d74b1cff97dcdee298e4bd9bb464dfbebde97f",
+          "size": 42035,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/leaguelogos/soccer/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/soccer/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.mp4"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "This page says which type stands in on Windows and Linux.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.1",
           "path": "packages/plugin.dashledge.pitchside/1.0.1.zip",
@@ -4240,24 +5352,108 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/sideout",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.sideout/1.0.0.svg",
+        "path": "icons/plugin.dashledge.sideout/1.0.1.svg",
         "sha256": "794433aeee043a9aa6255c8dcac5c2b6a0a2dadf91ac6ad25772a8e5ca846ac8"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.sideout/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.sideout/1.0.1-1.png",
           "sha256": "1fb380cb08464cff9e31e1b54a368d957fc3bbbb7027b75ae2bb422f347143c3"
         },
         {
-          "path": "screenshots/plugin.dashledge.sideout/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.sideout/1.0.1-2.png",
           "sha256": "4e9c90e8190379d5f76e69d965db81b9dca929cb4888549ced4c1e4d20714820"
         },
         {
-          "path": "screenshots/plugin.dashledge.sideout/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.sideout/1.0.1-3.png",
           "sha256": "ce488cc79e86c1362b9d4efb2bbf6e551aa5f1be3756b28efc47599a77bbe4fe"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.sideout/1.0.1.zip",
+          "sha256": "3bb733265ff1a19343f25e0c9e8b4a66a41951a1d15255eb6c26bdef4161544c",
+          "size": 36461,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.mp4"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "This page says which type stands in on Windows and Linux.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.sideout/1.0.0.zip",
@@ -4353,28 +5549,88 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/siren",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.siren/1.0.0.svg",
+        "path": "icons/plugin.dashledge.siren/1.0.1.svg",
         "sha256": "85d558bb8a45c8897bfeac048a01a01a928f02bdb6578d9f3d936ca28639de05"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.siren/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.siren/1.0.1-1.png",
           "sha256": "c754ce2bc26fd244b1fdc2e8413828a2f32b30cdf3e23017f65b03d5b51cb95c"
         },
         {
-          "path": "screenshots/plugin.dashledge.siren/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.siren/1.0.1-2.png",
           "sha256": "ff9a7836e425f09794a40ec072b878fc6e827d8082b19470a91e1554bc6f4efe"
         },
         {
-          "path": "screenshots/plugin.dashledge.siren/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.siren/1.0.1-3.png",
           "sha256": "2290a2bcd3653d633ca0ffffd589b6759c835163223f18fa55efe872b7e59fb5"
         },
         {
-          "path": "screenshots/plugin.dashledge.siren/1.0.0-4.png",
+          "path": "screenshots/plugin.dashledge.siren/1.0.1-4.png",
           "sha256": "4c29eb70daf757e08fea377ba748ed0bbe38a93125eff1aa40589225640eb88f"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.siren/1.0.1.zip",
+          "sha256": "d31a638f006706ce481b2f14ab1fd764304b2e82da5f968694e52a2fae2bc315",
+          "size": 37017,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/afl/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/afl/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "This page says kick-offs show in your computer's time zone, and which type stands in on Windows and Linux.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.siren/1.0.0.zip",
@@ -4446,10 +5702,78 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/snmp",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.snmp/1.0.0.svg",
+        "path": "icons/plugin.dashledge.snmp/1.0.1.svg",
         "sha256": "5bdf4919a4a7f32741b060e8a32911ebea2f4baffb96b20f3cabc35125d8ff31"
       },
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.snmp/1.0.1.zip",
+          "sha256": "2ce5d642f91e875f18356c6217f528934ab2afc05370467aaed11e2a6c04fc14",
+          "size": 22015,
+          "minAppVersion": "0.20.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "snmp-community"
+            },
+            {
+              "kind": "auth",
+              "value": "v3: snmp-usm"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "v2c"
+            },
+            {
+              "kind": "connectionType",
+              "value": "v3"
+            },
+            {
+              "kind": "connections",
+              "value": "8"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "snmp"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "snmp",
+              "value": "1.3.6.1.2.1"
+            },
+            {
+              "kind": "snmp",
+              "value": "1.3.6.1.4.1"
+            }
+          ],
+          "notes": "The setup steps say \"this computer\" in place of \"this Mac\", since Dashledge runs on Windows and Linux too.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.snmp/1.0.0.zip",
@@ -4529,10 +5853,62 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/sonarr",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.sonarr/1.2.3.svg",
+        "path": "icons/plugin.dashledge.sonarr/1.2.4.svg",
         "sha256": "ff6cbcf5a3ce1904a9815dedfc4ad6aedd19747913b2fd492f8341ed8cb58dae"
       },
       "versions": [
+        {
+          "version": "1.2.4",
+          "path": "packages/plugin.dashledge.sonarr/1.2.4.zip",
+          "sha256": "e0d2713ab11313d17f1911cbc64560279ff159c9cc25344fd04edcf2f12dec78",
+          "size": 40897,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "search"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/v3/mediacover/*/fanart*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "api/v3/mediacover/*/poster*.jpg"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "This page says Coming up follows this computer's time zone.",
+          "published": 1796571979
+        },
         {
           "version": "1.2.3",
           "path": "packages/plugin.dashledge.sonarr/1.2.3.zip",
@@ -4795,25 +6171,233 @@
       "id": "plugin.dashledge.sonos",
       "publisher": "dgruhin-hrizn",
       "title": "Sonos",
-      "summary": "Every room on your Sonos system: now playing, grouping, volume, queue, favorites, search and sound settings, all on your network.",
+      "summary": "Every room on your Sonos system: now playing, grouping, room-by-room volume, queue, favorites and sound settings, all on your network.",
       "category": "Music & media",
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/sonos",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.sonos/1.1.0.svg",
+        "path": "icons/plugin.dashledge.sonos/1.1.1.svg",
         "sha256": "3d7407396334f8de07787ebaaee9ef45f5eb8fb18587672e47e4321169dba474"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.sonos/1.1.0-1.jpg",
+          "path": "screenshots/plugin.dashledge.sonos/1.1.1-1.jpg",
           "sha256": "0f2878fe5cc84afb09ccbe40c16b94fbfd03b195a96b77924cca4f10eb792fa9"
         },
         {
-          "path": "screenshots/plugin.dashledge.sonos/1.1.0-2.png",
+          "path": "screenshots/plugin.dashledge.sonos/1.1.1-2.png",
           "sha256": "a4d1a75b09e017282f08f393aa206bf0cb8c40e42042896bdf7262947ebab736"
         }
       ],
       "versions": [
+        {
+          "version": "1.1.1",
+          "path": "packages/plugin.dashledge.sonos/1.1.1.zip",
+          "sha256": "353c976efef050ab53a8ff513d58e7c2a47157163551c2930824b5812f0cae20",
+          "size": 104611,
+          "minAppVersion": "0.35.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "apply"
+            },
+            {
+              "kind": "command",
+              "value": "group"
+            },
+            {
+              "kind": "command",
+              "value": "play"
+            },
+            {
+              "kind": "command",
+              "value": "queueEdit"
+            },
+            {
+              "kind": "command",
+              "value": "read"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "save"
+            },
+            {
+              "kind": "command",
+              "value": "setAlarm"
+            },
+            {
+              "kind": "command",
+              "value": "setSound"
+            },
+            {
+              "kind": "command",
+              "value": "sleep"
+            },
+            {
+              "kind": "command",
+              "value": "transport"
+            },
+            {
+              "kind": "command",
+              "value": "volume"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "discover",
+              "value": "_sonos._tcp:1400 (http, ws)"
+            },
+            {
+              "kind": "host",
+              "value": "https://cdn-profiles.tunein.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://cdn-radiotime-logos.tunein.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://e-cdns-images.dzcdn.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://i.scdn.co"
+            },
+            {
+              "kind": "host",
+              "value": "https://is1-ssl.mzstatic.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://is2-ssl.mzstatic.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://is3-ssl.mzstatic.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://is4-ssl.mzstatic.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://is5-ssl.mzstatic.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://legato.radiotime.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://lh3.googleusercontent.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://lrclib.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://m.media-amazon.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://resources.tidal.com"
+            },
+            {
+              "kind": "image",
+              "value": "getaa"
+            },
+            {
+              "kind": "image",
+              "value": "https://cdn-profiles.tunein.com/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://cdn-radiotime-logos.tunein.com/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://e-cdns-images.dzcdn.net/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://i.scdn.co/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://is1-ssl.mzstatic.com/image/thumb/*/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://is2-ssl.mzstatic.com/image/thumb/*/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://is3-ssl.mzstatic.com/image/thumb/*/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://is4-ssl.mzstatic.com/image/thumb/*/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://is5-ssl.mzstatic.com/image/thumb/*/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://lh3.googleusercontent.com/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://m.media-amazon.com/*/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "https://resources.tidal.com/*/*/*/*/*/*/*"
+            },
+            {
+              "kind": "musicService",
+              "value": "12 Spotify https://spotify-v5.ws.sonos.com/smapi"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "music.services"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The Spotify sign-in card and this page say \"this computer\" in place of \"this Mac\", and the setup notes cover the Windows firewall prompt.",
+          "published": 1796571979
+        },
         {
           "version": "1.1.0",
           "path": "packages/plugin.dashledge.sonos/1.1.0.zip",
@@ -5567,20 +7151,56 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/synology",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.synology/1.0.0.svg",
+        "path": "icons/plugin.dashledge.synology/1.0.1.svg",
         "sha256": "e1aeca59eb07b5954d4660c2850eb49a60bc4a07a5f6d95d4547742f4c7cdec7"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.synology/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.synology/1.0.1-1.png",
           "sha256": "335800083c57f6bafd92b0fa3d1f4566551c8d03deeda9c75b09b08a26491631"
         },
         {
-          "path": "screenshots/plugin.dashledge.synology/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.synology/1.0.1-2.png",
           "sha256": "0114564ec94b4ba17ed9e81c9b186510fc5ad7790379d68286f882a07327da72"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.synology/1.0.1.zip",
+          "sha256": "7f62d6e560153bcf5866773a353142ed384f6483c985478adef6771f5966dfec",
+          "size": 71715,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"login\":{\"body\":\"form\",\"fields\":{\"account\":\"{user}\",\"api\":\"SYNO.API.Auth\",\"format\":\"cookie\",\"method\":\"login\",\"passwd\":\"{key}\",\"session\":\"Dashledge\",\"version\":\"6\"},\"path\":\"webapi/entry.cgi\",\"session\":\"cookie\"}}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "When DSM ends the session because the address changed, the message says \"this computer\" in place of \"this Mac\".",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.synology/1.0.0.zip",
@@ -6042,28 +7662,72 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/victory-lane",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.victory-lane/1.0.0.svg",
+        "path": "icons/plugin.dashledge.victory-lane/1.0.1.svg",
         "sha256": "2d06708523e8b71459604e26c7a679c1abfdff96b61caf203541335d925c5ef6"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.victory-lane/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.victory-lane/1.0.1-1.png",
           "sha256": "f418bfeb0eb5dc7188f36f4638bc96f056d45e1469e626a1ce7d756119feadda"
         },
         {
-          "path": "screenshots/plugin.dashledge.victory-lane/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.victory-lane/1.0.1-2.png",
           "sha256": "167f725fab11a66b9c6b3d8b0bc6963d7aee3bac5f44e16bb91b6a326c2cda1b"
         },
         {
-          "path": "screenshots/plugin.dashledge.victory-lane/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.victory-lane/1.0.1-3.png",
           "sha256": "dbf07f7b5f5145a7ac1893e61e200e7352c96ac6082042cb4f9b99a1152a7dec"
         },
         {
-          "path": "screenshots/plugin.dashledge.victory-lane/1.0.0-4.png",
+          "path": "screenshots/plugin.dashledge.victory-lane/1.0.1-4.png",
           "sha256": "eae8701dbb2524bf5f1e214b4186d39cc8b10c092e7d2355d4a0ad5cfa3e40d8"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.victory-lane/1.0.1.zip",
+          "sha256": "206bdfb81cd09cded30ac136cd952909aadd0045b14c68a1571dca60b9fa6840",
+          "size": 27148,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://sports.core.api.espn.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "This page says which type stands in on Windows and Linux.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.victory-lane/1.0.0.zip",
@@ -6119,28 +7783,80 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/walkout",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.walkout/1.0.0.svg",
+        "path": "icons/plugin.dashledge.walkout/1.0.1.svg",
         "sha256": "9009c3d44e16249a4beaacead5f5195297de8ad49f3316ad3e9d6ea74eb2fc15"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.walkout/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.walkout/1.0.1-1.png",
           "sha256": "b4e37d34a27e0cb437b3d34deaa2e0b5006822dc4b7418e8005e71eb9007a992"
         },
         {
-          "path": "screenshots/plugin.dashledge.walkout/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.walkout/1.0.1-2.png",
           "sha256": "3d651c6589807f625a5dd40ff63a2598b232b7684446eb40ecccf7a6c268167c"
         },
         {
-          "path": "screenshots/plugin.dashledge.walkout/1.0.0-3.png",
+          "path": "screenshots/plugin.dashledge.walkout/1.0.1-3.png",
           "sha256": "892763fd1e54e00770d50d365f971577ee58518f1114ac240c73eb20a9312229"
         },
         {
-          "path": "screenshots/plugin.dashledge.walkout/1.0.0-4.png",
+          "path": "screenshots/plugin.dashledge.walkout/1.0.1-4.png",
           "sha256": "b33c58374b31c99b116c0605101d9b6b1d4aafd0f051f4d076864f29696275ac"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.walkout/1.0.1.zip",
+          "sha256": "8d6c53316f005abd939fe6a608da9ce42afd9c8a58d4074c1f9059fd7da9790b",
+          "size": 26351,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/headshots/mma/players/full/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/countries/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "This page says which type stands in on Windows and Linux.",
+          "published": 1796571979
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.walkout/1.0.0.zip",
