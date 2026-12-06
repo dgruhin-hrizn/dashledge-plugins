@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.synology",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "synology-v1.0.1",
+    "asset": "synology-1.0.1.zip"
+  },
+  "sha256": "7f62d6e560153bcf5866773a353142ed384f6483c985478adef6771f5966dfec",
+  "summary": "Your Synology NAS at a glance: how full each volume is, CPU, memory, network, drive health and temperatures, and DSM updates.",
+  "notes": "When DSM ends the session because the address changed, the message says \"this computer\" in place of \"this Mac\".",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

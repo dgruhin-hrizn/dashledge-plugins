@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.walkout",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "walkout-v1.0.1",
+    "asset": "walkout-1.0.1.zip"
+  },
+  "sha256": "8d6c53316f005abd939fe6a608da9ce42afd9c8a58d4074c1f9059fd7da9790b",
+  "summary": "Fight night: UFC and PFL cards with a countdown, live rounds, results by method and the tale of the tape.",
+  "notes": "This page says which type stands in on Windows and Linux.",
+  "screenshots": [
+    "fight-week.png",
+    "live.png",
+    "results.png",
+    "tile.png"
+  ]
+}

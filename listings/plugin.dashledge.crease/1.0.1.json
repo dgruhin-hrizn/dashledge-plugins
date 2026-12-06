@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.crease",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "crease-v1.0.1",
+    "asset": "crease-1.0.1.zip"
+  },
+  "sha256": "cf0ad6b8596a194df55000e89c5cf6f9395c98599ae982f7bc8db9ae77585636",
+  "summary": "Live lacrosse: the PLL, the NLL and NCAA men's and women's, with quarters, polls, standings and highlights.",
+  "notes": "The README says which fonts stand in on Windows and Linux, now that Dashledge also runs there.",
+  "screenshots": [
+    "pll-live.png",
+    "nll-night.png",
+    "sideline-paper.png",
+    "tile.png"
+  ]
+}

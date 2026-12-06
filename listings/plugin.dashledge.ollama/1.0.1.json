@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.ollama",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "ollama-v1.0.1",
+    "asset": "ollama-1.0.1.zip"
+  },
+  "sha256": "cc5a0c3328c96fa081ac92ae66cf73076c7c86fbe89bee6504544d8003e43b6d",
+  "summary": "What each of your Ollama servers has loaded, its memory on GPU and CPU and when it unloads, beside the models installed there.",
+  "notes": "This page says \"this computer\" instead of \"this Mac\", and which type stands in on Windows and Linux.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}

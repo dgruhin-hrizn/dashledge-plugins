@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.victory-lane",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "victory-lane-v1.0.1",
+    "asset": "victory-lane-1.0.1.zip"
+  },
+  "sha256": "206bdfb81cd09cded30ac136cd952909aadd0045b14c68a1571dca60b9fa6840",
+  "summary": "IndyCar and NASCAR from a free public sports feed: countdown to green, the running order in big car numbers, results and points.",
+  "notes": "This page says which type stands in on Windows and Linux.",
+  "screenshots": [
+    "countdown.png",
+    "live.png",
+    "indy-500.png",
+    "tile.png"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.caseta",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "caseta-v1.0.1",
+    "asset": "caseta-1.0.1.zip"
+  },
+  "sha256": "0bb625ce9177e4e89f18e6d376342120f8691bcaee555b1ae2e86542b92b795f",
+  "summary": "Your Caseta home by room, drawn as its dimmers, switches and Pico remotes: press them like the real ones, plus scenes and fans.",
+  "notes": "The pairing steps say \"this computer\" instead of \"this Mac\", now that Dashledge also runs on Windows and Linux.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}
