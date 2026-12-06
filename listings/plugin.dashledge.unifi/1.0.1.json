@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.unifi",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "unifi-v1.0.1",
+    "asset": "unifi-1.0.1.zip"
+  },
+  "sha256": "888bb439eb260788597f9eab5dc9ace8777195cdae4f2d420f504e4f8c8ba964",
+  "summary": "Your UniFi internet link and throughput, every gateway, switch and access point, and how many clients are on.",
+  "notes": "A console whose device list leaves out the gateway feature, such as a UDM Pro Max on UniFi Network 11.1, is read as the gateway again, so Internet Activity shows its rates.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}
