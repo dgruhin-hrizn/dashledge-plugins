@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 59,
-  "generated": 1796599559,
-  "expires": 1799191559,
+  "sequence": 60,
+  "generated": 1796599606,
+  "expires": 1799191606,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -7519,20 +7519,60 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/unifi",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.unifi/1.0.0.svg",
+        "path": "icons/plugin.dashledge.unifi/1.0.1.svg",
         "sha256": "1048569b34f6fcab5de493476c0c002c028e963aa917a9fbf7abd10a36bb1dd3"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.unifi/1.0.0-1.png",
+          "path": "screenshots/plugin.dashledge.unifi/1.0.1-1.png",
           "sha256": "2a77985670f98e2475b7fc6315ad7dbee0156acee1873dbf8245c45a0eeadc5a"
         },
         {
-          "path": "screenshots/plugin.dashledge.unifi/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.unifi/1.0.1-2.png",
           "sha256": "6b790be446243719b8da2ee7aca798f0ecd3b921effd5c7a26d3622ead48799b"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.unifi/1.0.1.zip",
+          "sha256": "888bb439eb260788597f9eab5dc9ace8777195cdae4f2d420f504e4f8c8ba964",
+          "size": 34984,
+          "minAppVersion": "0.11.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-API-KEY\"}"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "A console whose device list leaves out the gateway feature, such as a UDM Pro Max on UniFi Network 11.1, is read as the gateway again, so Internet Activity shows its rates.",
+          "published": 1796599606
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.unifi/1.0.0.zip",
