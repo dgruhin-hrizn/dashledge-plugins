@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 58,
-  "generated": 1796571979,
-  "expires": 1799163979,
+  "sequence": 59,
+  "generated": 1796599559,
+  "expires": 1799191559,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -2972,20 +2972,100 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/home-assistant",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.home-assistant/2.0.4.svg",
+        "path": "icons/plugin.dashledge.home-assistant/2.0.5.svg",
         "sha256": "cb549adebfa968ed7d121edea49fabe66da147086d6a3fe2e43b1068b807adfe"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.home-assistant/2.0.4-1.jpg",
+          "path": "screenshots/plugin.dashledge.home-assistant/2.0.5-1.jpg",
           "sha256": "d4b4a0a16bb21ddda5be85eff931f291d1cfd9153a241499d8be942ba6ac81ee"
         },
         {
-          "path": "screenshots/plugin.dashledge.home-assistant/2.0.4-2.png",
+          "path": "screenshots/plugin.dashledge.home-assistant/2.0.5-2.png",
           "sha256": "3cc29866c3ddbd5209d8fdf3b337cd95c5db985be69ab2d29fbb94f63433fe8a"
         }
       ],
       "versions": [
+        {
+          "version": "2.0.5",
+          "path": "packages/plugin.dashledge.home-assistant/2.0.5.zip",
+          "sha256": "e72168f3c4bf21885e62e58120acb485da2ef1b7b8724613491c2cb3fcc22634",
+          "size": 107921,
+          "minAppVersion": "0.33.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "call"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/image/serve/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "api/image_proxy/*"
+            },
+            {
+              "kind": "image",
+              "value": "api/media_player_proxy/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*/*"
+            },
+            {
+              "kind": "image",
+              "value": "local/*/*/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Rooms show on homes with thousands of entities, where Home Assistant's 256 KB template limit left the widget without rooms. If Home Assistant still refuses them, the header says Rooms didn't load.",
+          "published": 1796599559
+        },
         {
           "version": "2.0.4",
           "path": "packages/plugin.dashledge.home-assistant/2.0.4.zip",
