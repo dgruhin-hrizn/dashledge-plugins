@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.home-assistant",
+  "version": "2.0.4",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "home-assistant-v2.0.4",
+    "asset": "home-assistant-2.0.4.zip"
+  },
+  "sha256": "8ff963d3c48fc9b17f5b193b619e4ff7c41ef9c9bb3beab87046f153f9322386",
+  "summary": "Home Assistant rooms as tabs, a Favorites tab of rooms and groups you make, and your scenes: lights, climate, media and switches.",
+  "notes": "The connection form and this page say \"this computer\" instead of \"this Mac\", since Dashledge runs on Windows and Linux too.",
+  "screenshots": [
+    "favorites.jpg",
+    "compact-rooms.png"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.sideout",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "sideout-v1.0.1",
+    "asset": "sideout-1.0.1.zip"
+  },
+  "sha256": "3bb733265ff1a19343f25e0c9e8b4a66a41951a1d15255eb6c26bdef4161544c",
+  "summary": "NCAA volleyball: live set scores, the AVCA Top 25, the NCAA bracket and your teams, on a hardwood, sand or arena court.",
+  "notes": "This page says which type stands in on Windows and Linux.",
+  "screenshots": [
+    "sideout-hardwood.png",
+    "sideout-sand.png",
+    "sideout-arena-night.png"
+  ]
+}

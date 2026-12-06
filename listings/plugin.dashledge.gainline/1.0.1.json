@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.gainline",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "gainline-v1.0.1",
+    "asset": "gainline-1.0.1.zip"
+  },
+  "sha256": "ae75e0a4f0ac25a05165d4e2b6975daa4607833928134ce147bae3408be739f4",
+  "summary": "Live rugby union and league: Six Nations, Premiership, URC, Top 14, Super Rugby, NRL and more, with sin-bins and tables.",
+  "notes": "The README says which fonts stand in on Windows and Linux, now that Dashledge also runs there.",
+  "screenshots": [
+    "chalk.png",
+    "clubhouse.png",
+    "rugby-league.png",
+    "tile.png"
+  ]
+}

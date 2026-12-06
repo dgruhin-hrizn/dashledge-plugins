@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.pihole",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "pihole-v1.0.1",
+    "asset": "pihole-1.0.1.zip"
+  },
+  "sha256": "eda59b8d113d7e498c9ea9ffb67b20291642851a03e0b1e5dce05c30d638d808",
+  "summary": "Whether your Pi-hole is blocking, its queries and blocks over 24 hours, top blocked domains and clients, and a pause button.",
+  "notes": "The connection form and this page say \"this computer\" instead of \"this Mac\", since Dashledge runs on Windows and Linux too.",
+  "screenshots": [
+    "edge.png",
+    "compact.png"
+  ]
+}

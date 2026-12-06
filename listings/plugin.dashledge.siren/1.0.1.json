@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.siren",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "siren-v1.0.1",
+    "asset": "siren-1.0.1.zip"
+  },
+  "sha256": "d31a638f006706ce481b2f14ab1fd764304b2e82da5f968694e52a2fae2bc315",
+  "summary": "Live AFL scores from a free public feed: scores as goals.behinds (total), the quarter and margin, each round's fixtures and the ladder.",
+  "notes": "This page says kick-offs show in your computer's time zone, and which type stands in on Windows and Linux.",
+  "screenshots": [
+    "live.png",
+    "full-time.png",
+    "off-season.png",
+    "tile.png"
+  ]
+}

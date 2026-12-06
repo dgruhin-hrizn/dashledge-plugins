@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.pavilion",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "pavilion-v1.0.1",
+    "asset": "pavilion-1.0.1.zip"
+  },
+  "sha256": "82b299ccc65aa20287beb95c4628212a8f32949435fb5de70aad3d37293f8690",
+  "summary": "Live cricket on a pavilion scoreboard: Tests, ODIs, T20Is, the IPL, Big Bash, The Hundred and county cricket.",
+  "notes": "This page says which type stands in on Windows and Linux.",
+  "screenshots": [
+    "pavilion-results.png",
+    "pavilion-scoreboard.png",
+    "pavilion-scorecard.png"
+  ]
+}

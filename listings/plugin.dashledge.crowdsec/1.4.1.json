@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.crowdsec",
+  "version": "1.4.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "crowdsec-v1.4.1",
+    "asset": "crowdsec-1.4.1.zip"
+  },
+  "sha256": "c968b14a347c189c79a75ad4fed5a00e42a5d5167ee533778ca17efd448be226",
+  "summary": "Live attacks on your servers from CrowdSec: a glowing threat map, a Cold War board with a DEFCON level, and top attackers and bans.",
+  "notes": "Says \"this computer\" instead of \"this Mac\", now that Dashledge also runs on Windows and Linux: the time zone button and the connection steps. The spoken DEFCON option says it needs Dashledge's voice, which is on the Mac only for now."
+}

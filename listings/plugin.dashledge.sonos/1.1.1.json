@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.sonos",
+  "version": "1.1.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "sonos-v1.1.1",
+    "asset": "sonos-1.1.1.zip"
+  },
+  "sha256": "353c976efef050ab53a8ff513d58e7c2a47157163551c2930824b5812f0cae20",
+  "summary": "Every room on your Sonos system: now playing, grouping, room-by-room volume, queue, favorites and sound settings, all on your network.",
+  "notes": "The Spotify sign-in card and this page say \"this computer\" in place of \"this Mac\", and the setup notes cover the Windows firewall prompt.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}

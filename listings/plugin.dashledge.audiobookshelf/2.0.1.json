@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.audiobookshelf",
+  "version": "2.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "audiobookshelf-v2.0.1",
+    "asset": "audiobookshelf-2.0.1.zip"
+  },
+  "sha256": "19ce7e0e2e4b6d2646a5357e05565f8b1a9553af948508630f494210dd1f9af9",
+  "summary": "An audiobook player for Audiobookshelf: your library, series and authors, and chapters, bookmarks, speed and sleep, played right here.",
+  "notes": "Says \"here\" and \"this computer\" instead of \"this Mac\", now that Dashledge also runs on Windows and Linux: \"Playing here\", \"Paused here\" and the connection form. Audiobookshelf's Sessions page lists the player as Dashledge, not as an Apple Mac.",
+  "screenshots": [
+    "chaptercue-now.jpg",
+    "chaptercue-library.jpg",
+    "chaptercue-book.jpg",
+    "compact.png"
+  ]
+}

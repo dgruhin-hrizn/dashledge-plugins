@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.clubhouse",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "clubhouse-v1.0.1",
+    "asset": "clubhouse-1.0.1.zip"
+  },
+  "sha256": "b7951e77fdb28d67668d978b2dee73470eb9a3da215eaadb09a2d858a6efe8e0",
+  "summary": "Live golf leaderboards for the PGA Tour, LPGA, LIV and DP World Tour, with the cut line, tee times and players you follow.",
+  "notes": "Says \"your computer's time zone\" instead of \"your Mac's\", now that Dashledge also runs on Windows and Linux. Its sans-serif fonts now fall back to the system's sans-serif, so off the Mac that text no longer turns into the browser's default serif.",
+  "screenshots": [
+    "clubhouse-board.png",
+    "clubhouse-dusk.png",
+    "clubhouse-yardage.png"
+  ]
+}

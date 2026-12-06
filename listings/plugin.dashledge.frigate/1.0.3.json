@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.frigate",
+  "version": "1.0.3",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "frigate-v1.0.3",
+    "asset": "frigate-1.0.3.zip"
+  },
+  "sha256": "d2481e1802b8f0c4758befd55645f4b7ca8dfeaee237a9a1fa27e786558fc3de",
+  "summary": "Live video from your Frigate cameras: one full size or several in a grid, with detections. Optionally on an old CRT security monitor.",
+  "notes": "The connection form and this page say \"this computer\" instead of \"this Mac\", and a self-signed certificate is pasted in the connection's **CA certificate** field instead of trusted in Keychain Access, so it works on Windows and Linux too."
+}

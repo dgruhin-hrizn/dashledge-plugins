@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.pitchside",
+  "version": "1.0.2",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "pitchside-v1.0.2",
+    "asset": "pitchside-1.0.2.zip"
+  },
+  "sha256": "22a68c80a221a2d17ab4a7cbb1d74b1cff97dcdee298e4bd9bb464dfbebde97f",
+  "summary": "Live football scores: Premier League, LaLiga, Bundesliga, Serie A, Ligue 1, MLS and Europe, with tables and highlights.",
+  "notes": "This page says which type stands in on Windows and Linux.",
+  "screenshots": [
+    "matchday.png",
+    "match-centre-1.0.1.png",
+    "table.png",
+    "tile.png"
+  ]
+}

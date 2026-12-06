@@ -1,0 +1,13 @@
+{
+  "id": "plugin.dashledge.dispatcharr",
+  "version": "1.0.3",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "dispatcharr-v1.0.3",
+    "asset": "dispatcharr-1.0.3.zip"
+  },
+  "sha256": "18c783f1d102a39bb2dffcc2bad3f3a62f06f2947be489ae46181ca1851022d7",
+  "summary": "Live TV from your Dispatcharr: one channel or two side by side, the channel guide, who's watching what, and controls to manage streams.",
+  "notes": "The reasons a picture isn't playing say \"this computer\" or \"here\" instead of \"this Mac\", since Dashledge runs on Windows and Linux too."
+}

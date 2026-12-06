@@ -1,0 +1,19 @@
+{
+  "id": "plugin.dashledge.adguard-home",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "adguard-home-v1.0.1",
+    "asset": "adguard-home-1.0.1.zip"
+  },
+  "sha256": "af05b04e81da61aefc9cd45d2b82f755ca4d69053a3ba5e6f079e42396b2872a",
+  "summary": "AdGuard Home's protection with timed pauses, its 24-hour queries and blocks, top domains and clients, upstreams and query log.",
+  "notes": "Connection help and the refused-password message say \"this computer\" instead of \"this Mac\", now that Dashledge also runs on Windows and Linux.",
+  "screenshots": [
+    "edge.png",
+    "classic.png",
+    "paused.png",
+    "tile.png"
+  ]
+}

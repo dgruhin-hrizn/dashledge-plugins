@@ -1,0 +1,18 @@
+{
+  "id": "plugin.dashledge.deuce",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "deuce-v1.0.1",
+    "asset": "deuce-1.0.1.zip"
+  },
+  "sha256": "a249677d39b8fe78a0f0e9123cf24d307b866609b0ec3123560d09e7f62ec8b8",
+  "summary": "Live ATP and WTA tennis: an umpire's scoreboard, the order of play by court, results and the players you follow.",
+  "notes": "The README says which fonts stand in on Windows and Linux, now that Dashledge also runs there.",
+  "screenshots": [
+    "deuce-centre-court.png",
+    "deuce-scoreboard.png",
+    "deuce-draw-sheet.png"
+  ]
+}
