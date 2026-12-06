@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.home-assistant",
+  "version": "2.0.5",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "home-assistant-v2.0.5",
+    "asset": "home-assistant-2.0.5.zip"
+  },
+  "sha256": "e72168f3c4bf21885e62e58120acb485da2ef1b7b8724613491c2cb3fcc22634",
+  "summary": "Home Assistant rooms as tabs, a Favorites tab of rooms and groups you make, and your scenes: lights, climate, media and switches.",
+  "notes": "Rooms show on homes with thousands of entities, where Home Assistant's 256 KB template limit left the widget without rooms. If Home Assistant still refuses them, the header says Rooms didn't load.",
+  "screenshots": [
+    "favorites.jpg",
+    "compact-rooms.png"
+  ]
+}
