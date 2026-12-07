@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.unraid",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "unraid-v1.0.0",
+    "asset": "unraid-1.0.0.zip"
+  },
+  "sha256": "4450e2f14e2f88fc6ef1f7370c89041155e532ede199469efc491e3c7c664b96",
+  "summary": "Your Unraid server’s array, disk health and running containers, with CPU, memory, disk I/O and network trends.",
+  "notes": "First release. It replaces the Unraid widget built into Dashledge, with the same design, and reads the Unraid Management Agent through a connector instead of a collector. Container icons come from a bundled set, not the server.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
