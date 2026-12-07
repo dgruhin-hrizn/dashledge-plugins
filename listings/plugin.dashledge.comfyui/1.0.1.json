@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.comfyui",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "comfyui-v1.0.1",
+    "asset": "comfyui-1.0.1.zip"
+  },
+  "sha256": "9a8414838275cd9f6210a43a3374118d5ad7d0fdf3c0a9ad9d84d3fe4ac5927c",
+  "summary": "ComfyUI render queues and worker activity, live sampler previews, finished images, and GPU load from Dashledge Host Helper.",
+  "notes": "The GPU's runtime line (device, allocator, Torch, temperature, power) stays on one line and ends with an ellipsis when it doesn't fit, so it no longer pushes the Host RAM row out of the card.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
