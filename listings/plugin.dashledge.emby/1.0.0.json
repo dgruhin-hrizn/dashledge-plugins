@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.emby",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "emby-v1.0.0",
+    "asset": "emby-1.0.0.zip"
+  },
+  "sha256": "73259ffdb46a7cef4718535b385d8dc6c02330f29d2465b552faa7d54ec89e2e",
+  "summary": "Who's watching on your Emby server, with posters, stream detail, the week's most watched and what was recently added.",
+  "notes": "First release, replacing the Emby widget built into Dashledge, with its design: the poster wall of who's watching with stream details, the bitrate trend, running tasks, the week's most watched, update release notes, and the recently added ticker. Reads Emby through a connector instead of a collector. Adds **Show who's watching**, on by default. Needs Dashledge 0.44.0.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
