@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 65,
-  "generated": 1796659549,
-  "expires": 1799251549,
+  "sequence": 66,
+  "generated": 1796680931,
+  "expires": 1799272931,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -4547,6 +4547,63 @@
           ],
           "notes": "First release. Needs Dashledge 0.28.1, whose connection Test asks Plex for JSON. Laid out as Plex Web: Now Playing as its Dashboard's cards, with who is watching and Plex's stream detail lines (Direct Play, Direct Stream or Transcode, video, audio, subtitles, container and location) and progress in Plex's orange, beside its home hubs: Continue Watching from On Deck, then a Recently Added poster row per library. Dark, as Plex Web is, whatever Dashledge's theme. Each placement chooses the kinds of media it lists and whether user names show.",
           "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.proxmox",
+      "publisher": "dgruhin-hrizn",
+      "title": "Proxmox",
+      "summary": "Your Proxmox VE cluster at a glance: running VMs, CPU and memory with a ten-minute trend, and every node’s health.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/proxmox",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.proxmox/1.0.1.svg",
+        "sha256": "70a75e48f418175e08a3b4c3ec6cbf692477b564015eaa1bed8f4ca3b2363d07"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.proxmox/1.0.1-1.jpg",
+          "sha256": "156d24a5c74cfdec5a8ce3720478e84f996b1a95fc26326006648b5dd4e45959"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.proxmox/1.0.1-2.png",
+          "sha256": "e3a6d732dd0f8c9a4ed7290d0f1126647c5e79a729ac023c500fcfa5781fa955"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.proxmox/1.0.1.zip",
+          "sha256": "4530854531ecd867f82d6e6bc4e17cd2a1355e059020daa8d5884a06cac10863",
+          "size": 19216,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "pve-token"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release in the Plugin Directory. It replaces the Proxmox widget built into Dashledge, with the same design, and reads the cluster through a connector. GPU load over SSH is dropped: pair Dashledge Host Helper on the GPU machine with the System plugin instead.",
+          "published": 1796680931
         }
       ]
     },
