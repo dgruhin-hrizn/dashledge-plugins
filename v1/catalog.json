@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 63,
-  "generated": 1796656954,
-  "expires": 1799248954,
+  "sequence": 64,
+  "generated": 1796658992,
+  "expires": 1799250992,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -7316,6 +7316,67 @@
           ],
           "notes": "First release. Volumes first, with how full each is, its RAID type and health; CPU, memory and network with filled charts; each drive's health and temperature; the model, DSM version, uptime and any DSM update. Drawn in DSM's look, light and dark, with Storage Manager's status words and an **Appearance** setting.",
           "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.system",
+      "publisher": "dgruhin-hrizn",
+      "title": "System",
+      "summary": "A Mac or Linux machine’s CPU, memory, disks and network, live, read from Dashledge Host Helper running on it.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/system",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.system/1.0.0.svg",
+        "sha256": "40fea3266f64803de1dbe77fc085af8f30ba065280cec5526623523d6b564b1d"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.system/1.0.0-1.jpg",
+          "sha256": "431a6b3c88d57713f52e8839eb79043e4b7124764f6daf962e5bdc233c6bd263"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.system/1.0.0-2.png",
+          "sha256": "bf8ce90079fbf06039996ef8ff303abbf7a6ddd5f1df0517c8bf15662370bfd2"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.system/1.0.0.zip",
+          "sha256": "a591ea4842065726e748dcd5a437ee20ebb5d60b8971d3b70a6db5a795e03d2a",
+          "size": 19509,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. A machine's CPU, memory, disks and network from Dashledge Host Helper's API version 1. Paste the pairing code `dashledge-helper pair` prints to connect.",
+          "published": 1796658992
         }
       ]
     },
