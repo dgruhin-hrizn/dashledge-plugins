@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.weather",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "weather-v1.0.0",
+    "asset": "weather-1.0.0.zip"
+  },
+  "sha256": "ac1dfde0b6074f1c8ed4c11b1d59e14d4690a9865e4768035628b06193342a03",
+  "summary": "Current conditions, the next 24 hours and 7 days from Open-Meteo, for a place you choose. No account or key.",
+  "notes": "First release as a plugin. It's the bundled Weather widget, with the same look, settings and sizes, now fetching from Open-Meteo through a connector. The sky behind the falling rain, snow and stars is now a still image painted once per change, not CSS gradients. The text stays readable in the light theme, and a forecast that couldn't refresh offers **Try again**.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
