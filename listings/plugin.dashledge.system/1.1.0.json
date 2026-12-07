@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.system",
+  "version": "1.1.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "system-v1.1.0",
+    "asset": "system-1.1.0.zip"
+  },
+  "sha256": "81857ad077b03ec0788700216c3ab9b7aab32d5e246350c3e41df58181033bc6",
+  "summary": "Mac and Linux machines’ CPU, memory, GPU, temperatures, disks and network, live, from Dashledge Host Helper on each.",
+  "notes": "Several machines in one placement: add a connection for each, then choose them under Machines. Each gets a card. The GPU's load, memory, temperature and power, and the machine's temperatures, fans, power and battery, from Host Helper's v1/gpu and v1/sensors. A helper without them still shows the rest. The description no longer says Windows, which Host Helper doesn't support yet.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
