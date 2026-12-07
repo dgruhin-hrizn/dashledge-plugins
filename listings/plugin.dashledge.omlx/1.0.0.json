@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.omlx",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "omlx-v1.0.0",
+    "asset": "omlx-1.0.0.zip"
+  },
+  "sha256": "964d10be742d76694ad78ce5068e3d53de110a8d8d728ee10b3410aba8e1cc4d",
+  "summary": "Live decode speed, loaded models, memory and 7-day usage from your oMLX servers, with Load and Unload, and the Mac’s chip and GPU.",
+  "notes": "First release, ported from Dashledge's bundled oMLX widget 1.5.0. Live decode, models with Load and Unload, memory and 7-day usage for up to 20 oMLX servers, with the Mac's chip, cores and GPU load from Dashledge Host Helper.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
