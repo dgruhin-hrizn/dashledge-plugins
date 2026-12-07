@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 67,
-  "generated": 1796683980,
-  "expires": 1799275980,
+  "sequence": 68,
+  "generated": 1796684029,
+  "expires": 1799276029,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -938,6 +938,103 @@
           ],
           "notes": "First release.",
           "published": 1796216732
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.comfyui",
+      "publisher": "dgruhin-hrizn",
+      "title": "ComfyUI",
+      "summary": "ComfyUI render queues and worker activity, live sampler previews, finished images, and GPU load from Dashledge Host Helper.",
+      "category": "AI & development",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/comfyui",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.comfyui/1.0.1.svg",
+        "sha256": "bd3f7c1c352e0609be8526145b3e9210d2ae85084e8d85bc163c01f2b560317d"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.comfyui/1.0.1-1.jpg",
+          "sha256": "b210cda661fbb9f5684aaa33994bb97a2c444c312dbd8f14d1ce45a1be417971"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.comfyui/1.0.1-2.png",
+          "sha256": "ea8a0b2d995d5dd933affcba740c2df383952c16cbf89e8c5c6402f22e3f3304"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.comfyui/1.0.1.zip",
+          "sha256": "9a8414838275cd9f6210a43a3374118d5ad7d0fdf3c0a9ad9d84d3fe4ac5927c",
+          "size": 32707,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connectionType",
+              "value": "comfyui"
+            },
+            {
+              "kind": "connectionType",
+              "value": "helper"
+            },
+            {
+              "kind": "connections",
+              "value": "8"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "view?type=output"
+            },
+            {
+              "kind": "link",
+              "value": "https://github.com"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "live ws"
+            }
+          ],
+          "notes": "The GPU's runtime line (device, allocator, Torch, temperature, power) stays on one line and ends with an ellipsis when it doesn't fit, so it no longer pushes the Host RAM row out of the card.",
+          "published": 1796684029
         }
       ]
     },
@@ -3960,6 +4057,87 @@
           ],
           "notes": "First release. Loaded models per server with their size, GPU and CPU split, context and unload countdown, installed models with capabilities, size, family and age, Stop and Keep loaded, several servers per placement, and three looks, Dashboard (memory over the last hour, resident models with activity, tiles), Library and Terminal, each light and dark.",
           "published": 1796233813
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.omlx",
+      "publisher": "dgruhin-hrizn",
+      "title": "oMLX",
+      "summary": "Live decode speed, loaded models, memory and 7-day usage from your oMLX servers, with Load and Unload, and the Mac’s chip and GPU.",
+      "category": "AI & development",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/omlx",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.omlx/1.0.0.svg",
+        "sha256": "9ce6b7b341f06a4d05fec7704d28d6565cff431b39c6f04e1f705f8651ff9257"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.omlx/1.0.0-1.jpg",
+          "sha256": "6c2476dfe786752896fc13bd9382cf9d84288100ce1a6b299f011d34225317ad"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.omlx/1.0.0-2.png",
+          "sha256": "764febeb5651b7f2501adb0b829cbe361052dbc7de6023e56652979f1b29cd08"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.omlx/1.0.0.zip",
+          "sha256": "964d10be742d76694ad78ce5068e3d53de110a8d8d728ee10b3410aba8e1cc4d",
+          "size": 46597,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "auth",
+              "value": "helper: bearer"
+            },
+            {
+              "kind": "auth",
+              "value": "omlx: bearer"
+            },
+            {
+              "kind": "command",
+              "value": "load"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "unload"
+            },
+            {
+              "kind": "connectionType",
+              "value": "helper"
+            },
+            {
+              "kind": "connectionType",
+              "value": "omlx"
+            },
+            {
+              "kind": "connections",
+              "value": "20"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release, ported from Dashledge's bundled oMLX widget 1.5.0. Live decode, models with Load and Unload, memory and 7-day usage for up to 20 oMLX servers, with the Mac's chip, cores and GPU load from Dashledge Host Helper.",
+          "published": 1796684029
         }
       ]
     },
@@ -7461,25 +7639,69 @@
       "id": "plugin.dashledge.system",
       "publisher": "dgruhin-hrizn",
       "title": "System",
-      "summary": "A Mac or Linux machine’s CPU, memory, disks and network, live, read from Dashledge Host Helper running on it.",
+      "summary": "Mac and Linux machines’ CPU, memory, GPU, temperatures, disks and network, live, from Dashledge Host Helper on each.",
       "category": "Servers & storage",
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/system",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.system/1.0.0.svg",
+        "path": "icons/plugin.dashledge.system/1.1.0.svg",
         "sha256": "40fea3266f64803de1dbe77fc085af8f30ba065280cec5526623523d6b564b1d"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.system/1.0.0-1.jpg",
-          "sha256": "431a6b3c88d57713f52e8839eb79043e4b7124764f6daf962e5bdc233c6bd263"
+          "path": "screenshots/plugin.dashledge.system/1.1.0-1.jpg",
+          "sha256": "d4ab1e3c84225b32aa96e04c6beb432f88523bc8c43acd81c36f824dce41a0c0"
         },
         {
-          "path": "screenshots/plugin.dashledge.system/1.0.0-2.png",
-          "sha256": "bf8ce90079fbf06039996ef8ff303abbf7a6ddd5f1df0517c8bf15662370bfd2"
+          "path": "screenshots/plugin.dashledge.system/1.1.0-2.png",
+          "sha256": "6a3422a730747a6353a6e942ddb16fe3a9e7c6e3cca6490d7f4fa68c34b138b4"
         }
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "path": "packages/plugin.dashledge.system/1.1.0.zip",
+          "sha256": "81857ad077b03ec0788700216c3ab9b7aab32d5e246350c3e41df58181033bc6",
+          "size": 32029,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "8"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Several machines in one placement: add a connection for each, then choose them under Machines. Each gets a card. The GPU's load, memory, temperature and power, and the machine's temperatures, fans, power and battery, from Host Helper's v1/gpu and v1/sensors. A helper without them still shows the rest. The description no longer says Windows, which Host Helper doesn't support yet.",
+          "published": 1796684029
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.system/1.0.0.zip",
@@ -7811,6 +8033,63 @@
           ],
           "notes": "First release. The internet link's health and throughput, every UniFi device with offline devices and firmware updates flagged, and the wired and wireless client count, for the site each placement chooses.",
           "published": 1796170387
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.unraid",
+      "publisher": "dgruhin-hrizn",
+      "title": "Unraid",
+      "summary": "Your Unraid server’s array, disk health and running containers, with CPU, memory, disk I/O and network trends.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/unraid",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.unraid/1.0.0.svg",
+        "sha256": "87a1148059ef0af5eecc5c07f05de46114229af76dc130ec8088c94873622ecc"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.unraid/1.0.0-1.jpg",
+          "sha256": "5094c0b0e7ce933fdfba8499563b4b054cd21a09e37f081de662aeba891d7223"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.unraid/1.0.0-2.png",
+          "sha256": "877d17f620047399a3ea831c6a21a77f7e8f23cda4a09bec9188738dff81b72c"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.unraid/1.0.0.zip",
+          "sha256": "4450e2f14e2f88fc6ef1f7370c89041155e532ede199469efc491e3c7c664b96",
+          "size": 34821,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release. It replaces the Unraid widget built into Dashledge, with the same design, and reads the Unraid Management Agent through a connector instead of a collector. Container icons come from a bundled set, not the server.",
+          "published": 1796684029
         }
       ]
     },
@@ -8227,6 +8506,67 @@
           ],
           "notes": "First release: the poster with countdown and running order, live rounds, results by method with judges' cards, the tale of the tape, and hidden results.",
           "published": 1796186059
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.weather",
+      "publisher": "dgruhin-hrizn",
+      "title": "Weather",
+      "summary": "Current conditions, the next 24 hours and 7 days from Open-Meteo, for a place you choose. No account or key.",
+      "category": "Productivity",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/weather",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.weather/1.0.0.svg",
+        "sha256": "e6fdc4882f04b048991d7b0628df9dd26c7dbf534b711d49f5f2f5910dd533c2"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.weather/1.0.0-1.jpg",
+          "sha256": "69db964e8bdaf5b90af0238a9cc64ff8b2453658009b07e99fbf1f6dc6537b79"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.weather/1.0.0-2.png",
+          "sha256": "e53350418ddcbac71fb5a02095b8089039ce1cb672d3f2cc8f2007f4971d146a"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.weather/1.0.0.zip",
+          "sha256": "ac1dfde0b6074f1c8ed4c11b1d59e14d4690a9865e4768035628b06193342a03",
+          "size": 28849,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://api.open-meteo.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://geocoding-api.open-meteo.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release as a plugin. It's the bundled Weather widget, with the same look, settings and sizes, now fetching from Open-Meteo through a connector. The sky behind the falling rain, snow and stars is now a still image painted once per change, not CSS gradients. The text stays readable in the light theme, and a forecast that couldn't refresh offers **Try again**.",
+          "published": 1796684029
         }
       ]
     },
