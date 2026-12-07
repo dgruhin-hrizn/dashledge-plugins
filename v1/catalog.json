@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 66,
-  "generated": 1796680931,
-  "expires": 1799272931,
+  "sequence": 67,
+  "generated": 1796683980,
+  "expires": 1799275980,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -2407,6 +2407,87 @@
           ],
           "notes": "First release: SABnzbd, NZBGet and qBittorrent in one placement, with pause and resume per client and per download.",
           "published": 1795857365
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.emby",
+      "publisher": "dgruhin-hrizn",
+      "title": "Emby",
+      "summary": "Who's watching on your Emby server, with posters, stream detail, the week's most watched and what was recently added.",
+      "category": "Music & media",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/emby",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.emby/1.0.0.svg",
+        "sha256": "6cd73d2c887c3bbcd9558aa144d1f016aef3689bfec5dc0f603a01a04334daa7"
+      },
+      "screenshots": [
+        {
+          "path": "screenshots/plugin.dashledge.emby/1.0.0-1.jpg",
+          "sha256": "125a72269ccfdb9b2f0446d5ff70b1d5157cc142807a8cc72a3272fb1d2ea9f1"
+        },
+        {
+          "path": "screenshots/plugin.dashledge.emby/1.0.0-2.png",
+          "sha256": "fcdeff2fc4a67119f786ce4b80d66cee6022fe5db9ea3af713841bd7ae2431a5"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.emby/1.0.0.zip",
+          "sha256": "73259ffdb46a7cef4718535b385d8dc6c02330f29d2465b552faa7d54ec89e2e",
+          "size": 44851,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "emby-token"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://api.github.com"
+            },
+            {
+              "kind": "image",
+              "value": "Items/*/Images/Backdrop/0"
+            },
+            {
+              "kind": "image",
+              "value": "Items/*/Images/Primary"
+            },
+            {
+              "kind": "image",
+              "value": "Users/*/Images/Primary"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "First release, replacing the Emby widget built into Dashledge, with its design: the poster wall of who's watching with stream details, the bitrate trend, running tasks, the week's most watched, update release notes, and the recently added ticker. Reads Emby through a connector instead of a collector. Adds **Show who's watching**, on by default. Needs Dashledge 0.44.0.",
+          "published": 1796683980
         }
       ]
     },
