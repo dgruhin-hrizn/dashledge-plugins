@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 60,
-  "generated": 1796599606,
-  "expires": 1799191606,
+  "sequence": 61,
+  "generated": 1796605550,
+  "expires": 1799197550,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -8098,6 +8098,49 @@
           ],
           "notes": "First Marketplace release of the example widget.",
           "published": 1795796446
+        }
+      ]
+    },
+    {
+      "id": "plugin.dashledge.webpage",
+      "publisher": "dgruhin-hrizn",
+      "title": "Web page",
+      "summary": "A live web page on the Edge: Grafana, Home Assistant, a router or NAS admin page. Tap, scroll, type and sign in by touch.",
+      "category": "Productivity",
+      "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/webpage",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.dashledge.webpage/1.0.0.svg",
+        "sha256": "b18331a376ed84f002536f1b305b76abeee9d9df32a9368d9a14e1d00463a8b1"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.dashledge.webpage/1.0.0.zip",
+          "sha256": "202a25090b0580142f3eae4af2d262c2ef256dc135fbfce88cf0050c4a64e574",
+          "size": 6866,
+          "minAppVersion": "0.43.0",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "tier": "view",
+          "grants": [
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "permission",
+              "value": "webview"
+            }
+          ],
+          "notes": "First release. A web page you choose, by touch on the Edge, with zoom, timed reload and a bar for Back, Forward, Home, Reload, Esc and the keyboard. On macOS and Windows. Needs Dashledge 0.43.0 or later.",
+          "published": 1796605550
         }
       ]
     },
