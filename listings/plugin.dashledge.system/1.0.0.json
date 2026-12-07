@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.system",
+  "version": "1.0.0",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "system-v1.0.0",
+    "asset": "system-1.0.0.zip"
+  },
+  "sha256": "a591ea4842065726e748dcd5a437ee20ebb5d60b8971d3b70a6db5a795e03d2a",
+  "summary": "A Mac or Linux machine’s CPU, memory, disks and network, live, read from Dashledge Host Helper running on it.",
+  "notes": "First release. A machine's CPU, memory, disks and network from Dashledge Host Helper's API version 1. Paste the pairing code `dashledge-helper pair` prints to connect.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
