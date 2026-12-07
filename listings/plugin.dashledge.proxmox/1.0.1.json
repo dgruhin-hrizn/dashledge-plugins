@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.proxmox",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "proxmox-v1.0.1",
+    "asset": "proxmox-1.0.1.zip"
+  },
+  "sha256": "4530854531ecd867f82d6e6bc4e17cd2a1355e059020daa8d5884a06cac10863",
+  "summary": "Your Proxmox VE cluster at a glance: running VMs, CPU and memory with a ten-minute trend, and every node’s health.",
+  "notes": "First release in the Plugin Directory. It replaces the Proxmox widget built into Dashledge, with the same design, and reads the cluster through a connector. GPU load over SSH is dropped: pair Dashledge Host Helper on the GPU machine with the System plugin instead.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
