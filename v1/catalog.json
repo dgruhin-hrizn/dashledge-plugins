@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 64,
-  "generated": 1796658992,
-  "expires": 1799250992,
+  "sequence": 65,
+  "generated": 1796659549,
+  "expires": 1799251549,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -8171,20 +8171,48 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/webpage",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.webpage/1.0.0.svg",
+        "path": "icons/plugin.dashledge.webpage/1.0.1.svg",
         "sha256": "b18331a376ed84f002536f1b305b76abeee9d9df32a9368d9a14e1d00463a8b1"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.webpage/1.0.0-1.jpg",
+          "path": "screenshots/plugin.dashledge.webpage/1.0.1-1.jpg",
           "sha256": "a365bb45d92f106d9a27dde80793ce2eb9fbd177534e0a0fa134aa349deef781"
         },
         {
-          "path": "screenshots/plugin.dashledge.webpage/1.0.0-2.png",
+          "path": "screenshots/plugin.dashledge.webpage/1.0.1-2.png",
           "sha256": "148381aacbb5c06bdc2414c93d68446c894e0b59a83192fed55bc55023f506f7"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.webpage/1.0.1.zip",
+          "sha256": "d029fcaa9118e05f6177570e99f8e5c789222f23f8b71c6f17cb6d73b52e8b87",
+          "size": 7443,
+          "minAppVersion": "0.43.0",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "tier": "view",
+          "grants": [
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "permission",
+              "value": "webview"
+            }
+          ],
+          "notes": "The bar says what each button did, and why when one can't: the keyboard needs a text field tapped in the page first, and a reload waits a moment after the last one.",
+          "published": 1796659549
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.webpage/1.0.0.zip",
