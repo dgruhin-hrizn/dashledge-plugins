@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 69,
-  "generated": 1796693046,
-  "expires": 1799285046,
+  "sequence": 70,
+  "generated": 1796696186,
+  "expires": 1799288186,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -4069,20 +4069,76 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/omlx",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.omlx/1.0.0.svg",
-        "sha256": "9ce6b7b341f06a4d05fec7704d28d6565cff431b39c6f04e1f705f8651ff9257"
+        "path": "icons/plugin.dashledge.omlx/1.0.1.svg",
+        "sha256": "398777b9c82ae66b37f76de6edefd20b7ff6b85153209fa62904a425801a7c9e"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.omlx/1.0.0-1.jpg",
-          "sha256": "6c2476dfe786752896fc13bd9382cf9d84288100ce1a6b299f011d34225317ad"
+          "path": "screenshots/plugin.dashledge.omlx/1.0.1-1.jpg",
+          "sha256": "efb1683c1e9e57850a78a957a98f70b33bbac29bcb49c7387aef4313b5f8a904"
         },
         {
-          "path": "screenshots/plugin.dashledge.omlx/1.0.0-2.png",
-          "sha256": "764febeb5651b7f2501adb0b829cbe361052dbc7de6023e56652979f1b29cd08"
+          "path": "screenshots/plugin.dashledge.omlx/1.0.1-2.png",
+          "sha256": "b59a9e76b2c768080a8119591a04b942933676ffc8f52fa070c23ecf9a2804e4"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.omlx/1.0.1.zip",
+          "sha256": "a3225f694b54daac70b4aa5a833475d492c46891d8ae68c5b52d7430554acbe4",
+          "size": 50021,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "auth",
+              "value": "helper: bearer"
+            },
+            {
+              "kind": "auth",
+              "value": "omlx: bearer"
+            },
+            {
+              "kind": "command",
+              "value": "load"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "unload"
+            },
+            {
+              "kind": "connectionType",
+              "value": "helper"
+            },
+            {
+              "kind": "connectionType",
+              "value": "omlx"
+            },
+            {
+              "kind": "connections",
+              "value": "20"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The bundled widget's look is back: oMLX's logo in the header and the Plugin Directory, and the gradients on the page, the live decode card, the panels and the model cards, now in your text and highlight colours.",
+          "published": 1796696186
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.omlx/1.0.0.zip",
