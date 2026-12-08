@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 70,
-  "generated": 1796696186,
-  "expires": 1799288186,
+  "sequence": 71,
+  "generated": 1796731513,
+  "expires": 1799323513,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -950,20 +950,92 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/comfyui",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.comfyui/1.0.1.svg",
-        "sha256": "bd3f7c1c352e0609be8526145b3e9210d2ae85084e8d85bc163c01f2b560317d"
+        "path": "icons/plugin.dashledge.comfyui/1.0.2.svg",
+        "sha256": "6e798cc5474f3af23192ac4d79b530e283235adf0237f2423e5b1b25ce685968"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.comfyui/1.0.1-1.jpg",
-          "sha256": "b210cda661fbb9f5684aaa33994bb97a2c444c312dbd8f14d1ce45a1be417971"
+          "path": "screenshots/plugin.dashledge.comfyui/1.0.2-1.jpg",
+          "sha256": "cb6b6ebb563c7a89e199b0a214d41a9a13d867c4354162d9aef8eacda96e8dea"
         },
         {
-          "path": "screenshots/plugin.dashledge.comfyui/1.0.1-2.png",
-          "sha256": "ea8a0b2d995d5dd933affcba740c2df383952c16cbf89e8c5c6402f22e3f3304"
+          "path": "screenshots/plugin.dashledge.comfyui/1.0.2-2.png",
+          "sha256": "a5f2b795f1e87648aa367adb3aec6b11c58dd94d9cf2672dcdc4a938d9dc7218"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.2",
+          "path": "packages/plugin.dashledge.comfyui/1.0.2.zip",
+          "sha256": "5ed5b5261d5361d4cd0309ad45244597685dc33b4e482eba3b2b78d26f9ca3af",
+          "size": 47524,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connectionType",
+              "value": "comfyui"
+            },
+            {
+              "kind": "connectionType",
+              "value": "helper"
+            },
+            {
+              "kind": "connections",
+              "value": "8"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "view?type=output"
+            },
+            {
+              "kind": "link",
+              "value": "https://github.com"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "live ws"
+            }
+          ],
+          "notes": "The bundled widget's logos are back: ComfyUI's logo in the header and the Plugin Directory, NVIDIA's wordmark and the CUDA badge on an NVIDIA GPU, and Apple's mark on Apple silicon (on a Mac; elsewhere the panel says Apple).",
+          "published": 1796731513
+        },
         {
           "version": "1.0.1",
           "path": "packages/plugin.dashledge.comfyui/1.0.1.zip",
@@ -2516,20 +2588,76 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/emby",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.emby/1.0.0.svg",
-        "sha256": "6cd73d2c887c3bbcd9558aa144d1f016aef3689bfec5dc0f603a01a04334daa7"
+        "path": "icons/plugin.dashledge.emby/1.0.1.svg",
+        "sha256": "a6f99264faf463eea1aefef0b7fc5ba8eeb418fc31a9d6a7dec73c3f853e0ed4"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.emby/1.0.0-1.jpg",
-          "sha256": "125a72269ccfdb9b2f0446d5ff70b1d5157cc142807a8cc72a3272fb1d2ea9f1"
+          "path": "screenshots/plugin.dashledge.emby/1.0.1-1.jpg",
+          "sha256": "a454cf8ed8a531492fc38d1e18a99025f1fac6b762ca20d5d7bb2a87ef36680f"
         },
         {
-          "path": "screenshots/plugin.dashledge.emby/1.0.0-2.png",
-          "sha256": "fcdeff2fc4a67119f786ce4b80d66cee6022fe5db9ea3af713841bd7ae2431a5"
+          "path": "screenshots/plugin.dashledge.emby/1.0.1-2.png",
+          "sha256": "990aac6f7350cd8719594f97a86b038ddd198b891e5cfb82d69975a2d640661b"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.emby/1.0.1.zip",
+          "sha256": "0d2207250b1e645f293094d34b5032c3e3566ffd0131b5cc570633ee74a3fafc",
+          "size": 50645,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "emby-token"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://api.github.com"
+            },
+            {
+              "kind": "image",
+              "value": "Items/*/Images/Backdrop/0"
+            },
+            {
+              "kind": "image",
+              "value": "Items/*/Images/Primary"
+            },
+            {
+              "kind": "image",
+              "value": "Users/*/Images/Primary"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The built-in widget's look is back: Emby's logo as the icon, the green diamond and **emby** wordmark in the header, the page's green glow, the gradients on the cards, playback bars, rail and ranking, and the ticker's faded edges. The ones behind anything that moves are painted once into pictures, so the view stays smooth.",
+          "published": 1796731513
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.emby/1.0.0.zip",
@@ -4874,20 +5002,52 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/proxmox",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.proxmox/1.0.1.svg",
-        "sha256": "70a75e48f418175e08a3b4c3ec6cbf692477b564015eaa1bed8f4ca3b2363d07"
+        "path": "icons/plugin.dashledge.proxmox/1.0.2.svg",
+        "sha256": "8fe618dbbc3aeed2f90ff394dd4f297d4016130094b5c5e4a4fb01f6535efafe"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.proxmox/1.0.1-1.jpg",
-          "sha256": "156d24a5c74cfdec5a8ce3720478e84f996b1a95fc26326006648b5dd4e45959"
+          "path": "screenshots/plugin.dashledge.proxmox/1.0.2-1.jpg",
+          "sha256": "564845db0d2917bc80de0c5cfd5f63f4ab394ac2575889430832067afc6daa5f"
         },
         {
-          "path": "screenshots/plugin.dashledge.proxmox/1.0.1-2.png",
-          "sha256": "e3a6d732dd0f8c9a4ed7290d0f1126647c5e79a729ac023c500fcfa5781fa955"
+          "path": "screenshots/plugin.dashledge.proxmox/1.0.2-2.png",
+          "sha256": "a6e8eebf611559117b3f8779945073040f51aa5e9dc0e4f47808fea484770f31"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.2",
+          "path": "packages/plugin.dashledge.proxmox/1.0.2.zip",
+          "sha256": "34b41994a9ba278f84a2c0eecbd4f89fa21c1a016ac6b38d90d84257801f9e5c",
+          "size": 25319,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "pve-token"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The built-in widget's look is back: Proxmox's logo in the header and the Plugin Directory, and the gradients on the trend panel, under the CPU trend and on the node cards, now in your highlight colour. A short, tall placement hides the trend again, as the built-in widget did: a stray comment had switched that rule off.",
+          "published": 1796731513
+        },
         {
           "version": "1.0.1",
           "path": "packages/plugin.dashledge.proxmox/1.0.1.zip",
@@ -8101,20 +8261,52 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/unraid",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.unraid/1.0.1.svg",
-        "sha256": "87a1148059ef0af5eecc5c07f05de46114229af76dc130ec8088c94873622ecc"
+        "path": "icons/plugin.dashledge.unraid/1.0.2.svg",
+        "sha256": "05984fd471cb081fb988ebd5e12c4bd52fef726764b9527bfecbddf0e5edc647"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.unraid/1.0.1-1.jpg",
-          "sha256": "796efef8972503ab2011a422f4821ace4fee6abe9bdbdf952f9924e73650ff5d"
+          "path": "screenshots/plugin.dashledge.unraid/1.0.2-1.jpg",
+          "sha256": "f99256741d53cefe53e8aed51da63d56ef95e74dab9fad04e6560fc50c9f05c2"
         },
         {
-          "path": "screenshots/plugin.dashledge.unraid/1.0.1-2.png",
-          "sha256": "22fb3a6e9d2cfc1e3b612df6048fe4b1e0a45572621f593b25b9c3b2f2282964"
+          "path": "screenshots/plugin.dashledge.unraid/1.0.2-2.png",
+          "sha256": "515dbc126318c8aa52e065315fe217d2bde763af2891acd4903f92977bc0d0f0"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.2",
+          "path": "packages/plugin.dashledge.unraid/1.0.2.zip",
+          "sha256": "2dfe1373f021bb3d4936a67adde77f70a18431b6d2dae3e2afb5b83a7bda586d",
+          "size": 35598,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "Unraid's own logo is back in the header and the Plugin Directory, as in the bundled widget.",
+          "published": 1796731513
+        },
         {
           "version": "1.0.1",
           "path": "packages/plugin.dashledge.unraid/1.0.1.zip",
