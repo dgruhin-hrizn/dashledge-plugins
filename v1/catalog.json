@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 68,
-  "generated": 1796684029,
-  "expires": 1799276029,
+  "sequence": 69,
+  "generated": 1796693046,
+  "expires": 1799285046,
   "plugins": [
     {
       "id": "plugin.dashledge.adguard-home",
@@ -8045,20 +8045,52 @@
       "homepage": "https://github.com/dgruhin-hrizn/dashledge-official-plugins/tree/main/plugins/unraid",
       "license": "MIT",
       "icon": {
-        "path": "icons/plugin.dashledge.unraid/1.0.0.svg",
+        "path": "icons/plugin.dashledge.unraid/1.0.1.svg",
         "sha256": "87a1148059ef0af5eecc5c07f05de46114229af76dc130ec8088c94873622ecc"
       },
       "screenshots": [
         {
-          "path": "screenshots/plugin.dashledge.unraid/1.0.0-1.jpg",
-          "sha256": "5094c0b0e7ce933fdfba8499563b4b054cd21a09e37f081de662aeba891d7223"
+          "path": "screenshots/plugin.dashledge.unraid/1.0.1-1.jpg",
+          "sha256": "796efef8972503ab2011a422f4821ace4fee6abe9bdbdf952f9924e73650ff5d"
         },
         {
-          "path": "screenshots/plugin.dashledge.unraid/1.0.0-2.png",
-          "sha256": "877d17f620047399a3ea831c6a21a77f7e8f23cda4a09bec9188738dff81b72c"
+          "path": "screenshots/plugin.dashledge.unraid/1.0.1-2.png",
+          "sha256": "22fb3a6e9d2cfc1e3b612df6048fe4b1e0a45572621f593b25b9c3b2f2282964"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.dashledge.unraid/1.0.1.zip",
+          "sha256": "511564780a9687e953fb6968b700198b32b0c4161d6a106b4cfbd566660bf451",
+          "size": 35274,
+          "minAppVersion": "0.44.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "notes": "The Docker list shows only the rows that fit whole. At the full Edge its last row no longer runs under the **Highest CPU usage** line; tap **Docker** for every container.",
+          "published": 1796693046
+        },
         {
           "version": "1.0.0",
           "path": "packages/plugin.dashledge.unraid/1.0.0.zip",
