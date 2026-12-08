@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.unraid",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "unraid-v1.0.1",
+    "asset": "unraid-1.0.1.zip"
+  },
+  "sha256": "511564780a9687e953fb6968b700198b32b0c4161d6a106b4cfbd566660bf451",
+  "summary": "Your Unraid server’s array, disk health and running containers, with CPU, memory, disk I/O and network trends.",
+  "notes": "The Docker list shows only the rows that fit whole. At the full Edge its last row no longer runs under the **Highest CPU usage** line; tap **Docker** for every container.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
