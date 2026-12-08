@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.comfyui",
+  "version": "1.0.2",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "comfyui-v1.0.2",
+    "asset": "comfyui-1.0.2.zip"
+  },
+  "sha256": "5ed5b5261d5361d4cd0309ad45244597685dc33b4e482eba3b2b78d26f9ca3af",
+  "summary": "ComfyUI render queues and worker activity, live sampler previews, finished images, and GPU load from Dashledge Host Helper.",
+  "notes": "The bundled widget's logos are back: ComfyUI's logo in the header and the Plugin Directory, NVIDIA's wordmark and the CUDA badge on an NVIDIA GPU, and Apple's mark on Apple silicon (on a Mac; elsewhere the panel says Apple).",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
