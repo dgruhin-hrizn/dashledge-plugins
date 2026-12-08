@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.unraid",
+  "version": "1.0.2",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "unraid-v1.0.2",
+    "asset": "unraid-1.0.2.zip"
+  },
+  "sha256": "2dfe1373f021bb3d4936a67adde77f70a18431b6d2dae3e2afb5b83a7bda586d",
+  "summary": "Your Unraid server’s array, disk health and running containers, with CPU, memory, disk I/O and network trends.",
+  "notes": "Unraid's own logo is back in the header and the Plugin Directory, as in the bundled widget.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}

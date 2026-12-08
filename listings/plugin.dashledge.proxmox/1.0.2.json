@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.proxmox",
+  "version": "1.0.2",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "proxmox-v1.0.2",
+    "asset": "proxmox-1.0.2.zip"
+  },
+  "sha256": "34b41994a9ba278f84a2c0eecbd4f89fa21c1a016ac6b38d90d84257801f9e5c",
+  "summary": "Your Proxmox VE cluster at a glance: running VMs, CPU and memory with a ten-minute trend, and every node’s health.",
+  "notes": "The built-in widget's look is back: Proxmox's logo in the header and the Plugin Directory, and the gradients on the trend panel, under the CPU trend and on the node cards, now in your highlight colour. A short, tall placement hides the trend again, as the built-in widget did: a stray comment had switched that rule off.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.emby",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "emby-v1.0.1",
+    "asset": "emby-1.0.1.zip"
+  },
+  "sha256": "0d2207250b1e645f293094d34b5032c3e3566ffd0131b5cc570633ee74a3fafc",
+  "summary": "Who's watching on your Emby server, with posters, stream detail, the week's most watched and what was recently added.",
+  "notes": "The built-in widget's look is back: Emby's logo as the icon, the green diamond and **emby** wordmark in the header, the page's green glow, the gradients on the cards, playback bars, rail and ranking, and the ticker's faded edges. The ones behind anything that moves are painted once into pictures, so the view stays smooth.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
