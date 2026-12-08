@@ -1,0 +1,17 @@
+{
+  "id": "plugin.dashledge.omlx",
+  "version": "1.0.1",
+  "publisher": "dgruhin-hrizn",
+  "source": {
+    "repo": "dgruhin-hrizn/dashledge-official-plugins",
+    "tag": "omlx-v1.0.1",
+    "asset": "omlx-1.0.1.zip"
+  },
+  "sha256": "a3225f694b54daac70b4aa5a833475d492c46891d8ae68c5b52d7430554acbe4",
+  "summary": "Live decode speed, loaded models, memory and 7-day usage from your oMLX servers, with Load and Unload, and the Mac’s chip and GPU.",
+  "notes": "The bundled widget's look is back: oMLX's logo in the header and the Plugin Directory, and the gradients on the page, the live decode card, the panels and the model cards, now in your text and highlight colours.",
+  "screenshots": [
+    "edge.jpg",
+    "compact.png"
+  ]
+}
