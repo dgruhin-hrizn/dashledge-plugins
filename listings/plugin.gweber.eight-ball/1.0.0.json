@@ -1,0 +1,10 @@
+{
+  "id": "plugin.gweber.eight-ball",
+  "version": "1.0.0",
+  "publisher": "gweber",
+  "source": {"repo": "gweber/dashledge-eight-ball", "tag": "v1.0.0", "asset": "eight-ball-1.0.0.zip"},
+  "sha256": "1740f37f5ee44548024686b232490b2e74b41d5b6769a30e2a6905925513d306",
+  "summary": "Think of a question and tap: the ball shakes, rolls over and an answer floats up through the ink.",
+  "screenshots": ["idle.jpg", "answer.jpg", "tile.jpg"],
+  "notes": "First release. No network, no connection; the only permission is the widget's own settings."
+}
